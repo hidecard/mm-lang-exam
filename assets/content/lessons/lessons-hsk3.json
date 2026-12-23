@@ -1,0 +1,4140 @@
+{
+ "packId": "china-lessons-hsk3",
+ "track": "china",
+ "title": "China HSK3 Lessons (Burmese explanation)",
+ "lessons": [
+  {
+   "id": "china-hsk3-01",
+   "track": "china",
+   "unit": "把 ဝါကျ",
+   "order": 1,
+   "title": "The 把 Construction (1)",
+   "titleMm": "把 (bǎ) ဝါကျ အခြေခံ",
+   "level": "HSK3",
+   "objectivesMm": [
+    "把 ဝါကျ၏ အခြေခံပုံစံ သိမည်",
+    "ပစ္စည်းကို ရွှေ့ပြောင်း�/ပြောင်းလဲသော လုပ်ဆောင်ချက်တွင် 把 သုံးနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "把 ပုံစံ",
+     "bodyMm": "ပုံစံက ကြိယာတည်း + 把 + ပစ္စည်း + ကြိယာ + ရလဒ်/နေရာ ဖြစ်သည်။ ပစ္စည်းသည် တိကျသိရှိပြီးသား ဖြစ်ရပြီး ကြိယာတစ်ခုတည်း သက်သက်ဖြင့် မပြီးရပါ။ 请把书放在桌子上။ စာအုပ်ကို စားပွဲပေါ်တွင် ထားပါ။",
+     "examples": [
+      {
+       "target": "请把书放在桌子上。",
+       "reading": "qǐng bǎ shū fàng zài zhuōzi shang.",
+       "meaningMm": "စာအုပ်ကို စားပွဲပေါ်မှာ ထားပေးပါ။"
+      },
+      {
+       "target": "他把门关上了。",
+       "reading": "tā bǎ mén guān shàng le.",
+       "meaningMm": "သူ တံခါး ပိတ်လိုက်ပြီ။"
+      },
+      {
+       "target": "我把作业做完了。",
+       "reading": "wǒ bǎ zuòyè zuò wán le.",
+       "meaningMm": "ကျွန်တော် အိမ်စာ ပြီးအောင်လုပ်ပြီးပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "သာမန်ဝါကျနှင့် ကွာခြားချက်",
+     "bodyMm": "သာမန်ဝါကျ 我吃完了饭 က လုပ်ဆောင်ချက်ကို ပြောပြီး 把 ဝါကျ 我把饭吃完了 က ပစ္စည်း (ထမင်း) ကို ဘာဖြစ်သွားကြောင်း အလေးပေးသည်။ ပစ္စည်းအပေါ် သက်ရောက်မှုရှိမှသာ 把 သုံးသည်။",
+     "examples": [
+      {
+       "target": "我吃完了饭。",
+       "reading": "wǒ chī wán le fàn.",
+       "meaningMm": "ထမင်း စားပြီးပြီ။"
+      },
+      {
+       "target": "我把饭吃完了。",
+       "reading": "wǒ bǎ fàn chī wán le.",
+       "meaningMm": "ထမင်းကို ကုန်အောင် စားပြီးပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "ငြင်းဆိုနှင့် မေးခွန်း",
+     "bodyMm": "ငြင်းဆိုစကားလုံး 没/别 ကို 把 ရှေ့တွင် ထားရသည်။ 他没把作业做完。 သူ အိမ်စာ မပြီးသေးဘူး။",
+     "examples": [
+      {
+       "target": "他没把作业做完。",
+       "reading": "tā méi bǎ zuòyè zuò wán.",
+       "meaningMm": "သူ အိမ်စာ မပြီးသေးဘူး။"
+      },
+      {
+       "target": "别把书放在这儿。",
+       "reading": "bié bǎ shū fàng zài zhèr.",
+       "meaningMm": "စာအုပ်ကို ဒီမှာ မထားပါနှင့်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "把",
+     "reading": "bǎ",
+     "meaningMm": "ကို (ပစ္စည်းအလေးပေး)"
+    },
+    {
+     "word": "放",
+     "reading": "fàng",
+     "meaningMm": "ထားသည်"
+    },
+    {
+     "word": "关",
+     "reading": "guān",
+     "meaningMm": "ပိတ်သည်"
+    },
+    {
+     "word": "开",
+     "reading": "kāi",
+     "meaningMm": "ဖွင့်သည်"
+    },
+    {
+     "word": "作业",
+     "reading": "zuòyè",
+     "meaningMm": "အိမ်စာ"
+    },
+    {
+     "word": "做完",
+     "reading": "zuò wán",
+     "meaningMm": "ပြီးအောင်လုပ်သည်"
+    },
+    {
+     "word": "拿",
+     "reading": "ná",
+     "meaningMm": "ကိုင်သည်/ယူသည်"
+    },
+    {
+     "word": "给",
+     "reading": "gěi",
+     "meaningMm": "ပေးသည်"
+    },
+    {
+     "word": "送",
+     "reading": "sòng",
+     "meaningMm": "ပို့သည်"
+    },
+    {
+     "word": "洗",
+     "reading": "xǐ",
+     "meaningMm": "ဆေးသည်"
+    },
+    {
+     "word": "干净",
+     "reading": "gānjìng",
+     "meaningMm": "သန့်ရှင်းသော"
+    },
+    {
+     "word": "整理",
+     "reading": "zhěnglǐ",
+     "meaningMm": "စီစဉ်သည်/ရှင်းသည်"
+    },
+    {
+     "word": "房间",
+     "reading": "fángjiān",
+     "meaningMm": "အခန်း"
+    },
+    {
+     "word": "东西",
+     "reading": "dōngxi",
+     "meaningMm": "ပစ္စည်း"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "请把窗户打开，好吗？",
+     "reading": "qǐng bǎ chuānghu dǎkāi, hǎo ma?",
+     "meaningMm": "ပြတင်းပေါက် ဖွင့်ပေးလို့ ရမလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "好的。把书也放在桌子上吧。",
+     "reading": "hǎo de. bǎ shū yě fàng zài zhuōzi shang ba.",
+     "meaningMm": "ကောင်းပြီ။ စာအုပ်လည်း စားပွဲပေါ် ထားလိုက်ပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "你把作业做完了吗？",
+     "reading": "nǐ bǎ zuòyè zuò wán le ma?",
+     "meaningMm": "အိမ်စာ ပြီးအောင် လုပ်ပြီးပြီလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "还没做完。",
+     "reading": "hái méi zuò wán.",
+     "meaningMm": "မပြီးသေးဘူး။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "请把书___桌子上。 (စာအုပ်ကို စားပွဲပေါ် ထားပါ)",
+     "options": [
+      "放",
+      "在放",
+      "放了在",
+      "放在"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "把 ဝါကျတွင် ကြိယာနောက် ရလဒ်/နေရာ လိုအပ်သည်။ 放在...上 ဖြစ်သည်။"
+    },
+    {
+     "prompt": "“放” (fàng) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ပိတ်သည်",
+      "ထားသည်",
+      "ဖွင့်သည်",
+      "အိမ်စာ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“放” (fàng) က “ထားသည်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“作业” (အိမ်စာ) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "kāi",
+      "zuò wán",
+      "zuòyè",
+      "ná"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“作业” ကို zuòyè ဟု ဖတ်ပြီး “အိမ်စာ” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“他把门关上了。” (tā bǎ mén guān shàng le.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ကျွန်တော် အိမ်စာ ပြီးအောင်လုပ်ပြီးပြီ။",
+      "ထမင်း စားပြီးပြီ။",
+      "ထမင်းကို ကုန်အောင် စားပြီးပြီ။",
+      "သူ တံခါး ပိတ်လိုက်ပြီ။"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“他把门关上了。” (tā bǎ mén guān shàng le.) က “သူ တံခါး ပိတ်လိုက်ပြီ။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “好的。把书也放在桌子上吧。” (hǎo de. bǎ shū yě fàng zài zhuōzi shang ba.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ကောင်းပြီ။ စာအုပ်လည်း စားပွဲပေါ် ထားလိုက်ပါ။",
+      "အိမ်စာ ပြီးအောင် လုပ်ပြီးပြီလား?",
+      "မပြီးသေးဘူး။",
+      "ပြတင်းပေါက် ဖွင့်ပေးလို့ ရမလား?"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“好的。把书也放在桌子上吧。” (hǎo de. bǎ shū yě fàng zài zhuōzi shang ba.) က “ကောင်းပြီ။ စာအုပ်လည်း စားပွဲပေါ် ထားလိုက်ပါ။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "把",
+    "grammar"
+   ]
+  },
+  {
+   "id": "china-hsk3-02",
+   "track": "china",
+   "unit": "把 ဝါကျ",
+   "order": 2,
+   "title": "The 把 Construction (2)",
+   "titleMm": "把 ဝါကျ အဆင့်မြင့် အသုံးများ",
+   "level": "HSK3",
+   "objectivesMm": [
+    "把...给...၊ 把...成... ပုံစံများ သုံးနိုင်မည်",
+    "把 ဝါကျတွင် ကြိယာနောက် အစိတ်အပိုင်းများ ရွေးနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "ပေးခြင်း/ရွှေ့ခြင်း",
+     "bodyMm": "把 + ပစ္စည်း + ကြိယာ + 给 + လူ ပုံစံဖြင့် ပစ္စည်းလွှဲပြောင်းမှုကို ပြောသည်။ 请把书给我。 စာအုပ်ကို ကျွန်တော့်အား ပေးပါ။",
+     "examples": [
+      {
+       "target": "请把书给我。",
+       "reading": "qǐng bǎ shū gěi wǒ.",
+       "meaningMm": "စာအုပ်ကို ကျွန်တော့်ကို ပေးပါ။"
+      },
+      {
+       "target": "他把礼物送给了老师。",
+       "reading": "tā bǎ lǐwù sòng gěi le lǎoshī.",
+       "meaningMm": "သူ လက်ဆောင်ကို ဆရာမအား ပေးခဲ့တယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "ပြောင်းလဲခြင်း",
+     "bodyMm": "把...翻译成... ...အဖြစ် ဘာသာပြန်သည်၊ 把...变成... ...အဖြစ် ပြောင်းသည် ပုံစံများ သုံးသည်။",
+     "examples": [
+      {
+       "target": "请把这句话翻译成缅甸语。",
+       "reading": "qǐng bǎ zhè jù huà fānyì chéng Miǎndiànyǔ.",
+       "meaningMm": "ဒီဝါကျကို မြန်မာဘာသာသို့ ပြန်ပေးပါ။"
+      },
+      {
+       "target": "他把房间整理干净了。",
+       "reading": "tā bǎ fángjiān zhěnglǐ gānjìng le.",
+       "meaningMm": "သူ အခန်းကို သန့်ရှင်းအောင် ရှင်းပြီးပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "ကြိယာနောက် အစိတ်အပိုင်း",
+     "bodyMm": "把 ဝါကျတွင် ကြိယာနောက်၌ 了၊ ရလဒ် (完/好/干净)၊ နေရာ (在...上)၊ ဦးတည်ချက် (来/去) တစ်ခုခု ပါရမည်။ ကြိယာသက်သက်ဖြင့် မပြီးရပါ။",
+     "examples": [
+      {
+       "target": "我把衣服洗好了。",
+       "reading": "wǒ bǎ yīfu xǐ hǎo le.",
+       "meaningMm": "အဝတ် လျှော်ပြီးပြီ။"
+      },
+      {
+       "target": "她把手机拿来了。",
+       "reading": "tā bǎ shǒujī ná lái le.",
+       "meaningMm": "သူမ ဖုန်း ယူလာပြီ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "翻译",
+     "reading": "fānyì",
+     "meaningMm": "ဘာသာပြန်သည်"
+    },
+    {
+     "word": "成",
+     "reading": "chéng",
+     "meaningMm": "အဖြစ် ဖြစ်လာသည်"
+    },
+    {
+     "word": "句",
+     "reading": "jù",
+     "meaningMm": "ဝါကျ (အရေအတွက်)"
+    },
+    {
+     "word": "话",
+     "reading": "huà",
+     "meaningMm": "စကား"
+    },
+    {
+     "word": "礼物",
+     "reading": "lǐwù",
+     "meaningMm": "လက်ဆောင်"
+    },
+    {
+     "word": "送给",
+     "reading": "sòng gěi",
+     "meaningMm": "ပေးပို့သည်"
+    },
+    {
+     "word": "洗好",
+     "reading": "xǐ hǎo",
+     "meaningMm": "လျှော်ပြီးသည်"
+    },
+    {
+     "word": "拿来",
+     "reading": "ná lái",
+     "meaningMm": "ယူလာသည်"
+    },
+    {
+     "word": "带去",
+     "reading": "dài qù",
+     "meaningMm": "ယူသွားသည်"
+    },
+    {
+     "word": "写好",
+     "reading": "xiě hǎo",
+     "meaningMm": "ရေးပြီးသည်"
+    },
+    {
+     "word": "记住",
+     "reading": "jì zhù",
+     "meaningMm": "မှတ်မိသည်"
+    },
+    {
+     "word": "忘记",
+     "reading": "wàngjì",
+     "meaningMm": "မေ့သည်"
+    },
+    {
+     "word": "检查",
+     "reading": "jiǎnchá",
+     "meaningMm": "စစ်ဆေးသည်"
+    },
+    {
+     "word": "完成",
+     "reading": "wánchéng",
+     "meaningMm": "ပြီးမြောက်သည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "你能把这句话翻译成汉语吗？",
+     "reading": "nǐ néng bǎ zhè jù huà fānyì chéng Hànyǔ ma?",
+     "meaningMm": "ဒီဝါကျကို တရုတ်ဘာသာသို့ ပြန်ပေးနိုင်မလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "可以。我把作业写好就翻译。",
+     "reading": "kěyǐ. wǒ bǎ zuòyè xiě hǎo jiù fānyì.",
+     "meaningMm": "ရတယ်။ အိမ်စာ ရေးပြီးရင် ပြန်ပေးမယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "谢谢。把书也给我吧。",
+     "reading": "xièxie. bǎ shū yě gěi wǒ ba.",
+     "meaningMm": "ကျေးဇူးပါ။ စာအုပ်လည်း ပေးပါ။"
+    },
+    {
+     "speaker": "B",
+     "target": "给你。",
+     "reading": "gěi nǐ.",
+     "meaningMm": "ရော့၊ ယူပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "မှန်သော 把 ဝါကျက ဘယ်ဟာလဲ?",
+     "options": [
+      "把我书看完。",
+      "我看把书完。",
+      "我把书看。",
+      "我把书看完了。"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "把 ဝါကျတွင် ကြိယာနောက် ရလဒ် (完) လိုအပ်သည်။"
+    },
+    {
+     "prompt": "“句” (jù) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "စကား",
+      "လက်ဆောင်",
+      "ဝါကျ (အရေအတွက်)",
+      "ပေးပို့သည်"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“句” (jù) က “ဝါကျ (အရေအတွက်)” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“送给” (ပေးပို့သည်) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "lǐwù",
+      "xǐ hǎo",
+      "ná lái",
+      "sòng gěi"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“送给” ကို sòng gěi ဟု ဖတ်ပြီး “ပေးပို့သည်” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“请把这句话翻译成缅甸语。” (qǐng bǎ zhè jù huà fānyì chéng Miǎndiànyǔ.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ဒီဝါကျကို မြန်မာဘာသာသို့ ပြန်ပေးပါ။",
+      "သူ အခန်းကို သန့်ရှင်းအောင် ရှင်းပြီးပြီ။",
+      "အဝတ် လျှော်ပြီးပြီ။",
+      "သူမ ဖုန်း ယူလာပြီ။"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“请把这句话翻译成缅甸语。” (qǐng bǎ zhè jù huà fānyì chéng Miǎndiànyǔ.) က “ဒီဝါကျကို မြန်မာဘာသာသို့ ပြန်ပေးပါ။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “谢谢。把书也给我吧。” (xièxie. bǎ shū yě gěi wǒ ba.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ရော့၊ ယူပါ။",
+      "ကျေးဇူးပါ။ စာအုပ်လည်း ပေးပါ။",
+      "ဒီဝါကျကို တရုတ်ဘာသာသို့ ပြန်ပေးနိုင်မလား?",
+      "ရတယ်။ အိမ်စာ ရေးပြီးရင် ပြန်ပေးမယ်။"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“谢谢。把书也给我吧。” (xièxie. bǎ shū yě gěi wǒ ba.) က “ကျေးဇူးပါ။ စာအုပ်လည်း ပေးပါ။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "把",
+    "grammar"
+   ]
+  },
+  {
+   "id": "china-hsk3-03",
+   "track": "china",
+   "unit": "被 ဝါကျ",
+   "order": 3,
+   "title": "Passive with 被",
+   "titleMm": "ခံရမှုပြ 被 (bèi) ဝါကျ",
+   "level": "HSK3",
+   "objectivesMm": [
+    "被 ဝါကျ၏ ပုံစံ သိမည်",
+    "မလိုလားအပ်သော ဖြစ်ရပ်များတွင် 被 သုံးနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "被 ပုံစံ",
+     "bodyMm": "ပုံစံက ခံရသူ + 被 + ပြုလုပ်သူ + ကြိယာ + ရလဒ် ဖြစ်သည်။ ပြုလုပ်သူကို ချန်ထားနိုင်သည်။ 我的书被他拿走了。 ကျွန်တော့်စာအုပ်ကို သူ ယူသွားပြီ။",
+     "examples": [
+      {
+       "target": "我的书被他拿走了。",
+       "reading": "wǒ de shū bèi tā ná zǒu le.",
+       "meaningMm": "ကျွန်တော့်စာအုပ်ကို သူ ယူသွားပြီ။"
+      },
+      {
+       "target": "门被风吹开了。",
+       "reading": "mén bèi fēng chuī kāi le.",
+       "meaningMm": "တံခါးကို လေ တိုက်ဖွင့်သွားပြီ။"
+      },
+      {
+       "target": "蛋糕被吃完了。",
+       "reading": "dàngāo bèi chī wán le.",
+       "meaningMm": "ကိတ်မုန့် စားကုန်သွားပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အသုံးပြုသော အခြေအနေ",
+     "bodyMm": "被 ဝါကျကို အများအားဖြင့် မလိုလားအပ်သော သို့မဟုတ် မမျှော်လင့်သော ဖြစ်ရပ်များတွင် သုံးသည်။ ချီးမွမ်းခြင်းအတွက် သုံးခဲသည်။",
+     "examples": [
+      {
+       "target": "我的手机被偷了。",
+       "reading": "wǒ de shǒujī bèi tōu le.",
+       "meaningMm": "ကျွန်တော့်ဖုန်း အခိုးခံရပြီ။"
+      },
+      {
+       "target": "他被老师批评了。",
+       "reading": "tā bèi lǎoshī pīpíng le.",
+       "meaningMm": "သူ ဆရာမ၏ ဝေဖန်ခြင်း ခံရပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "ငြင်းဆိုခြင်း",
+     "bodyMm": "ငြင်းဆိုစကားလုံးကို 被 ရှေ့တွင် ထားသည်။ 书没被拿走。 စာအုပ် အယူမခံရဘူး။",
+     "examples": [
+      {
+       "target": "书没被拿走。",
+       "reading": "shū méi bèi ná zǒu.",
+       "meaningMm": "စာအုပ် အယူမခံရဘူး။"
+      },
+      {
+       "target": "他没被批评。",
+       "reading": "tā méi bèi pīpíng.",
+       "meaningMm": "သူ ဝေဖန်ခြင်း မခံရဘူး။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "被",
+     "reading": "bèi",
+     "meaningMm": "ခံရသည် (passive)"
+    },
+    {
+     "word": "拿走",
+     "reading": "ná zǒu",
+     "meaningMm": "ယူသွားသည်"
+    },
+    {
+     "word": "吹",
+     "reading": "chuī",
+     "meaningMm": "တိုက်သည် (လေ)"
+    },
+    {
+     "word": "偷",
+     "reading": "tōu",
+     "meaningMm": "ခိုးသည်"
+    },
+    {
+     "word": "批评",
+     "reading": "pīpíng",
+     "meaningMm": "ဝေဖန်သည်"
+    },
+    {
+     "word": "蛋糕",
+     "reading": "dàngāo",
+     "meaningMm": "ကိတ်မုန့်"
+    },
+    {
+     "word": "窗户",
+     "reading": "chuānghu",
+     "meaningMm": "ပြတင်းပေါက်"
+    },
+    {
+     "word": "打破",
+     "reading": "dǎ pò",
+     "meaningMm": "ရိုက်ခွဲသည်"
+    },
+    {
+     "word": "淋湿",
+     "reading": "lín shī",
+     "meaningMm": "မိုးစိုသည်"
+    },
+    {
+     "word": "发现",
+     "reading": "fāxiàn",
+     "meaningMm": "တွေ့ရှိသည်"
+    },
+    {
+     "word": "选",
+     "reading": "xuǎn",
+     "meaningMm": "ရွေးချယ်သည်"
+    },
+    {
+     "word": "表扬",
+     "reading": "biǎoyáng",
+     "meaningMm": "ချီးမွမ်းသည်"
+    },
+    {
+     "word": "影响",
+     "reading": "yǐngxiǎng",
+     "meaningMm": "သက်ရောက်သည်"
+    },
+    {
+     "word": "解决",
+     "reading": "jiějué",
+     "meaningMm": "ဖြေရှင်းသည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "你的书呢？",
+     "reading": "nǐ de shū ne?",
+     "meaningMm": "စာအုပ် ဘယ်မှာလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "被弟弟拿走了。",
+     "reading": "bèi dìdi ná zǒu le.",
+     "meaningMm": "ညီလေး ယူသွားပြီ။"
+    },
+    {
+     "speaker": "A",
+     "target": "窗户怎么开了？",
+     "reading": "chuānghu zěnme kāi le?",
+     "meaningMm": "ပြတင်းပေါက် ဘာလို့ ပွင့်နေတာလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "被风吹开了。",
+     "reading": "bèi fēng chuī kāi le.",
+     "meaningMm": "လေ တိုက်ဖွင့်သွားတာ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "我的手机___偷了。 (ဖုန်း အခိုးခံရပြီ)",
+     "options": [
+      "给",
+      "把",
+      "被",
+      "让"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "ခံရမှုပြ ဝါကျအတွက် 被 ကို သုံးသည်။"
+    },
+    {
+     "prompt": "“偷” (tōu) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ဝေဖန်သည်",
+      "ကိတ်မုန့်",
+      "ပြတင်းပေါက်",
+      "ခိုးသည်"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“偷” (tōu) က “ခိုးသည်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“窗户” (ပြတင်းပေါက်) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "chuānghu",
+      "dàngāo",
+      "dǎ pò",
+      "lín shī"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“窗户” ကို chuānghu ဟု ဖတ်ပြီး “ပြတင်းပေါက်” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“我的手机被偷了。” (wǒ de shǒujī bèi tōu le.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "သူ ဆရာမ၏ ဝေဖန်ခြင်း ခံရပြီ။",
+      "ကျွန်တော့်ဖုန်း အခိုးခံရပြီ။",
+      "စာအုပ် အယူမခံရဘူး။",
+      "သူ ဝေဖန်ခြင်း မခံရဘူး။"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“我的手机被偷了。” (wǒ de shǒujī bèi tōu le.) က “ကျွန်တော့်ဖုန်း အခိုးခံရပြီ။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “被风吹开了。” (bèi fēng chuī kāi le.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "စာအုပ် ဘယ်မှာလဲ?",
+      "ညီလေး ယူသွားပြီ။",
+      "လေ တိုက်ဖွင့်သွားတာ။",
+      "ပြတင်းပေါက် ဘာလို့ ပွင့်နေတာလဲ?"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“被风吹开了。” (bèi fēng chuī kāi le.) က “လေ တိုက်ဖွင့်သွားတာ။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "被",
+    "passive"
+   ]
+  },
+  {
+   "id": "china-hsk3-04",
+   "track": "china",
+   "unit": "အခြေအနေပြ",
+   "order": 4,
+   "title": "Ongoing State with 着",
+   "titleMm": "အခြေအနေပြ 着 (zhe)",
+   "level": "HSK3",
+   "objectivesMm": [
+    "着 ဖြင့် ဆက်လက်ဖြစ်နေသော အခြေအနေ ပြောနိုင်မည်",
+    "着 ဖြင့် လုပ်ဆောင်ချက်နောက်ခံ ပြောနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "အခြေအနေ 着",
+     "bodyMm": "ကြိယာနောက်တွင် 着 zhe ထားလျှင် အခြေအနေ ဆက်လက်တည်ရှိနေကြောင်း ပြောသည်။ 门开着。 တံခါး ပွင့်နေသည်။ 墙上挂着一幅画。 နံရံတွင် ပုံတစ်ပုံ ချိတ်ထားသည်။",
+     "examples": [
+      {
+       "target": "门开着。",
+       "reading": "mén kāi zhe.",
+       "meaningMm": "တံခါး ပွင့်နေတယ်။"
+      },
+      {
+       "target": "墙上挂着一幅画。",
+       "reading": "qiáng shang guà zhe yì fú huà.",
+       "meaningMm": "နံရံမှာ ပုံတစ်ပုံ ချိတ်ထားတယ်။"
+      },
+      {
+       "target": "他穿着红衣服。",
+       "reading": "tā chuān zhe hóng yīfu.",
+       "meaningMm": "သူ အနီရောင်အဝတ် ဝတ်ထားတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "နောက်ခံ လုပ်ဆောင်ချက်",
+     "bodyMm": "ကြိယာ1 + 着 + ကြိယာ2 ပုံစံဖြင့် ပထမလုပ်ဆောင်ချက်ကို နောက်ခံအဖြစ် ပြောသည်။ 他笑着说。 သူ ရယ်ရင်း ပြောသည်။",
+     "examples": [
+      {
+       "target": "他笑着说。",
+       "reading": "tā xiào zhe shuō.",
+       "meaningMm": "သူ ရယ်ရင်း ပြောတယ်။"
+      },
+      {
+       "target": "她站着看书。",
+       "reading": "tā zhàn zhe kàn shū.",
+       "meaningMm": "သူမ မတ်တပ်ရပ်ရင်း စာဖတ်တယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "在...呢 နှင့် ကွာခြားချက်",
+     "bodyMm": "在 + ကြိယာ + 呢 က လုပ်ဆောင်ချက် ပြုလုပ်နေဆဲကို ပြောပြီး 着 က ရလဒ်အခြေအနေ တည်ရှိနေခြင်းကို ပြောသည်။ 他在开门 (ဖွင့်နေဆဲ) နှင့် 门开着 (ပွင့်နေသည်) ကွာခြားသည်။",
+     "examples": [
+      {
+       "target": "他在开门。",
+       "reading": "tā zài kāi mén.",
+       "meaningMm": "သူ တံခါး ဖွင့်နေတယ်။"
+      },
+      {
+       "target": "门开着呢。",
+       "reading": "mén kāi zhe ne.",
+       "meaningMm": "တံခါး ပွင့်နေတယ်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "着",
+     "reading": "zhe",
+     "meaningMm": "နေသည် (အခြေအနေ)"
+    },
+    {
+     "word": "挂",
+     "reading": "guà",
+     "meaningMm": "ချိတ်သည်"
+    },
+    {
+     "word": "墙",
+     "reading": "qiáng",
+     "meaningMm": "နံရံ"
+    },
+    {
+     "word": "幅",
+     "reading": "fú",
+     "meaningMm": "ပုံ (အရေအတွက်)"
+    },
+    {
+     "word": "画",
+     "reading": "huà",
+     "meaningMm": "ပုံ"
+    },
+    {
+     "word": "穿",
+     "reading": "chuān",
+     "meaningMm": "ဝတ်သည်"
+    },
+    {
+     "word": "站",
+     "reading": "zhàn",
+     "meaningMm": "ရပ်သည်"
+    },
+    {
+     "word": "坐",
+     "reading": "zuò",
+     "meaningMm": "ထိုင်သည်"
+    },
+    {
+     "word": "躺",
+     "reading": "tǎng",
+     "meaningMm": "လှဲသည်"
+    },
+    {
+     "word": "拿着",
+     "reading": "ná zhe",
+     "meaningMm": "ကိုင်ထားသည်"
+    },
+    {
+     "word": "带着",
+     "reading": "dài zhe",
+     "meaningMm": "ယူထားသည်/ပါလာသည်"
+    },
+    {
+     "word": "笑着",
+     "reading": "xiào zhe",
+     "meaningMm": "ရယ်ရင်း"
+    },
+    {
+     "word": "忙着",
+     "reading": "máng zhe",
+     "meaningMm": "အလုပ်များနေသည်"
+    },
+    {
+     "word": "等着",
+     "reading": "děng zhe",
+     "meaningMm": "စောင့်နေသည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "墙上挂着什么？",
+     "reading": "qiáng shang guà zhe shénme?",
+     "meaningMm": "နံရံမှာ ဘာချိတ်ထားလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "挂着一幅画。",
+     "reading": "guà zhe yì fú huà.",
+     "meaningMm": "ပုံတစ်ပုံ ချိတ်ထားတယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "他穿着什么衣服？",
+     "reading": "tā chuān zhe shénme yīfu?",
+     "meaningMm": "သူ ဘာအဝတ် ဝတ်ထားလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "他穿着白衣服，拿着一本书。",
+     "reading": "tā chuān zhe bái yīfu, ná zhe yì běn shū.",
+     "meaningMm": "အဖြူရောင်အဝတ် ဝတ်ထားပြီး စာအုပ်တစ်အုပ် ကိုင်ထားတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "门开___。 (တံခါး ပွင့်နေသည်)",
+     "options": [
+      "了",
+      "着",
+      "过",
+      "的"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "ဆက်လက်တည်ရှိနေသော အခြေအနေအတွက် 着 သုံးသည်။"
+    },
+    {
+     "prompt": "“画” (huà) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ပုံ",
+      "ဝတ်သည်",
+      "ရပ်သည်",
+      "ထိုင်သည်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“画” (huà) က “ပုံ” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“坐” (ထိုင်သည်) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "zhàn",
+      "zuò",
+      "tǎng",
+      "ná zhe"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“坐” ကို zuò ဟု ဖတ်ပြီး “ထိုင်သည်” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“她站着看书。” (tā zhàn zhe kàn shū.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "သူ တံခါး ဖွင့်နေတယ်။",
+      "တံခါး ပွင့်နေတယ်။",
+      "သူမ မတ်တပ်ရပ်ရင်း စာဖတ်တယ်။",
+      "နံရံမှာ ပုံတစ်ပုံ ချိတ်ထားတယ်။"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“她站着看书。” (tā zhàn zhe kàn shū.) က “သူမ မတ်တပ်ရပ်ရင်း စာဖတ်တယ်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “墙上挂着什么？” (qiáng shang guà zhe shénme?) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ပုံတစ်ပုံ ချိတ်ထားတယ်။",
+      "သူ ဘာအဝတ် ဝတ်ထားလဲ?",
+      "အဖြူရောင်အဝတ် ဝတ်ထားပြီး စာအုပ်တစ်အုပ် ကိုင်ထားတယ်။",
+      "နံရံမှာ ဘာချိတ်ထားလဲ?"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“墙上挂着什么？” (qiáng shang guà zhe shénme?) က “နံရံမှာ ဘာချိတ်ထားလဲ?” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "着",
+    "state"
+   ]
+  },
+  {
+   "id": "china-hsk3-05",
+   "track": "china",
+   "unit": "ဖြည့်စွက်စကားလုံးများ",
+   "order": 5,
+   "title": "Complements: 地 and 得",
+   "titleMm": "地 (de) နှင့် 得 (de) ဖြည့်စွက်ပုံစံများ",
+   "level": "HSK3",
+   "objectivesMm": [
+    "地 ဖြင့် ကြိယာကို ဖော်ပြနိုင်မည်",
+    "得 ဖြင့် လုပ်ဆောင်ချက် အရည်အသွေး ပြောနိုင်မည်",
+    "的 地 得 သုံးခု ခွဲခြားနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "地 ကြိယာဖော်ပြချက်",
+     "bodyMm": "နာမဝိသေသန/ဖော်ပြချက် + 地 + ကြိယာ ပုံစံ သုံးသည်။ 他高兴地笑了。 သူ ပျော်ရွှင်စွာ ရယ်လိုက်သည်။",
+     "examples": [
+      {
+       "target": "他高兴地笑了。",
+       "reading": "tā gāoxìng de xiào le.",
+       "meaningMm": "သူ ပျော်ရွှင်စွာ ရယ်လိုက်တယ်။"
+      },
+      {
+       "target": "她认真地学习。",
+       "reading": "tā rènzhēn de xuéxí.",
+       "meaningMm": "သူမ ဂရုတစိုက် သင်ယူတယ်။"
+      },
+      {
+       "target": "请慢慢地说。",
+       "reading": "qǐng mànman de shuō.",
+       "meaningMm": "ဖြည်းဖြည်းချင်း ပြောပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "得 အရည်အသွေး",
+     "bodyMm": "ကြိယာ + 得 + ဖော်ပြချက် ပုံစံဖြင့် လုပ်ဆောင်ချက် မည်မျှကောင်းကြောင်း ပြောသည်။ 他说得很好。 သူ ကောင်းကောင်း ပြောနိုင်တယ်။ ပစ္စည်းပါလျှင် ကြိယာကို ထပ်ရသည်။ 他说汉语说得很好။",
+     "examples": [
+      {
+       "target": "他说得很好。",
+       "reading": "tā shuō de hěn hǎo.",
+       "meaningMm": "သူ ကောင်းကောင်း ပြောနိုင်တယ်။"
+      },
+      {
+       "target": "她跑得很快。",
+       "reading": "tā pǎo de hěn kuài.",
+       "meaningMm": "သူမ မြန်မြန် ပြေးနိုင်တယ်။"
+      },
+      {
+       "target": "他说汉语说得很好。",
+       "reading": "tā shuō Hànyǔ shuō de hěn hǎo.",
+       "meaningMm": "သူ တရုတ်စကား ကောင်းကောင်း ပြောနိုင်တယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "的 地 得 ခွဲခြားခြင်း",
+     "bodyMm": "的 က နာမ်ရှေ့ (我的书)၊ 地 က ကြိယာရှေ့ (高兴地笑)၊ 得 က ကြိယာနောက် (说得好) ဖြစ်သည်။ အသံတူသော်လည်း နေရာကွာခြားသည်။",
+     "examples": [
+      {
+       "target": "我的书",
+       "reading": "wǒ de shū",
+       "meaningMm": "ကျွန်တော့်စာအုပ်"
+      },
+      {
+       "target": "高兴地笑",
+       "reading": "gāoxìng de xiào",
+       "meaningMm": "ပျော်ရွှင်စွာ ရယ်သည်"
+      },
+      {
+       "target": "说得好",
+       "reading": "shuō de hǎo",
+       "meaningMm": "ကောင်းကောင်း ပြောနိုင်သည်"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "地",
+     "reading": "de",
+     "meaningMm": "စွာ (ကြိယာဖော်ပြ)"
+    },
+    {
+     "word": "得",
+     "reading": "de",
+     "meaningMm": "နိုင်သည် (အရည်အသွေး)"
+    },
+    {
+     "word": "认真",
+     "reading": "rènzhēn",
+     "meaningMm": "ဂရုတစိုက်"
+    },
+    {
+     "word": "努力",
+     "reading": "nǔlì",
+     "meaningMm": "ကြိုးစားသည်"
+    },
+    {
+     "word": "慢慢",
+     "reading": "mànman",
+     "meaningMm": "ဖြည်းဖြည်းချင်း"
+    },
+    {
+     "word": "快快",
+     "reading": "kuàikuài",
+     "meaningMm": "မြန်မြန်"
+    },
+    {
+     "word": "清楚",
+     "reading": "qīngchu",
+     "meaningMm": "ရှင်းလင်းသော"
+    },
+    {
+     "word": "流利",
+     "reading": "liúlì",
+     "meaningMm": "ချောမွေ့သော (စကား)"
+    },
+    {
+     "word": "漂亮",
+     "reading": "piàoliang",
+     "meaningMm": "လှပသော"
+    },
+    {
+     "word": "整齐",
+     "reading": "zhěngqí",
+     "meaningMm": "သပ်ရပ်သော"
+    },
+    {
+     "word": "舒服",
+     "reading": "shūfu",
+     "meaningMm": "သက်တောင့်သက်သာ"
+    },
+    {
+     "word": "热情",
+     "reading": "rèqíng",
+     "meaningMm": "နွေးထွေးသော"
+    },
+    {
+     "word": "安静",
+     "reading": "ānjìng",
+     "meaningMm": "တိတ်ဆိတ်သော"
+    },
+    {
+     "word": "小心",
+     "reading": "xiǎoxīn",
+     "meaningMm": "သတိထားသည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "你的汉语说得真好！",
+     "reading": "nǐ de Hànyǔ shuō de zhēn hǎo!",
+     "meaningMm": "တရုတ်စကား တကယ်ကောင်းကောင်း ပြောနိုင်တာပဲ!"
+    },
+    {
+     "speaker": "B",
+     "target": "谢谢。我每天认真地学习。",
+     "reading": "xièxie. wǒ měitiān rènzhēn de xuéxí.",
+     "meaningMm": "ကျေးဇူးပါ။ နေ့တိုင်း ဂရုတစိုက် သင်ယူတယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "你写汉字写得怎么样？",
+     "reading": "nǐ xiě Hànzì xiě de zěnmeyàng?",
+     "meaningMm": "စာလုံး ရေးတာ ဘယ်လိုလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "写得不太好，还要努力。",
+     "reading": "xiě de bú tài hǎo, hái yào nǔlì.",
+     "meaningMm": "သိပ်မကောင်းသေးဘူး၊ ကြိုးစားရဦးမယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "他高兴___笑了。 (ပျော်ရွှင်စွာ ရယ်လိုက်တယ်)",
+     "options": [
+      "地",
+      "得",
+      "了",
+      "的"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "ကြိယာရှေ့ ဖော်ပြချက်အတွက် 地 ကို သုံးသည်။"
+    },
+    {
+     "prompt": "“快快” (kuàikuài) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ရှင်းလင်းသော",
+      "မြန်မြန်",
+      "ချောမွေ့သော (စကား)",
+      "လှပသော"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“快快” (kuàikuài) က “မြန်မြန်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“漂亮” (လှပသော) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "liúlì",
+      "zhěngqí",
+      "piàoliang",
+      "shūfu"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“漂亮” ကို piàoliang ဟု ဖတ်ပြီး “လှပသော” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“他说汉语说得很好。” (tā shuō Hànyǔ shuō de hěn hǎo.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ကျွန်တော့်စာအုပ်",
+      "ပျော်ရွှင်စွာ ရယ်သည်",
+      "ကောင်းကောင်း ပြောနိုင်သည်",
+      "သူ တရုတ်စကား ကောင်းကောင်း ပြောနိုင်တယ်။"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“他说汉语说得很好。” (tā shuō Hànyǔ shuō de hěn hǎo.) က “သူ တရုတ်စကား ကောင်းကောင်း ပြောနိုင်တယ်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “谢谢。我每天认真地学习。” (xièxie. wǒ měitiān rènzhēn de xuéxí.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ကျေးဇူးပါ။ နေ့တိုင်း ဂရုတစိုက် သင်ယူတယ်။",
+      "စာလုံး ရေးတာ ဘယ်လိုလဲ?",
+      "သိပ်မကောင်းသေးဘူး၊ ကြိုးစားရဦးမယ်။",
+      "တရုတ်စကား တကယ်ကောင်းကောင်း ပြောနိုင်တာပဲ!"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“谢谢。我每天认真地学习。” (xièxie. wǒ měitiān rènzhēn de xuéxí.) က “ကျေးဇူးပါ။ နေ့တိုင်း ဂရုတစိုက် သင်ယူတယ်။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "地",
+    "得",
+    "complements"
+   ]
+  },
+  {
+   "id": "china-hsk3-06",
+   "track": "china",
+   "unit": "ဖြည့်စွက်စကားလုံးများ",
+   "order": 6,
+   "title": "Result Complements",
+   "titleMm": "ရလဒ်ပြ ဖြည့်စွက်စကားလုံးများ",
+   "level": "HSK3",
+   "objectivesMm": [
+    "完 好 到 见 懂 စသည့် ရလဒ်ဖြည့်စွက်များ သုံးနိုင်မည်",
+    "ရလဒ်ဖြည့်စွက်၏ ငြင်းဆိုပုံ သိမည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "ရလဒ်ဖြည့်စွက် ဆိုသည်မှာ",
+     "bodyMm": "ကြိယာနောက်တွင် ရလဒ်ကိုပြသော စကားလုံး ထည့်သည်။ 看完 ကြည့်ပြီး၊ 做好 လုပ်ပြီး/ကောင်းအောင်လုပ်၊ 找到 ရှာတွေ့၊ 听懂 နားလည်သည် ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "我看完了这本书。",
+       "reading": "wǒ kàn wán le zhè běn shū.",
+       "meaningMm": "ဒီစာအုပ် ကြည့်ပြီးပြီ။"
+      },
+      {
+       "target": "我找到手机了。",
+       "reading": "wǒ zhǎo dào shǒujī le.",
+       "meaningMm": "ဖုန်း ရှာတွေ့ပြီ။"
+      },
+      {
+       "target": "我听懂了。",
+       "reading": "wǒ tīng dǒng le.",
+       "meaningMm": "နားလည်သွားပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အသုံးများသော ပေါင်းစပ်မှုများ",
+     "bodyMm": "吃完 စားပြီး၊ 喝完 သောက်ပြီး၊ 写好 ရေးပြီး၊ 学会 သင်ယူတတ်မြောက်၊ 看见 မြင်သည်၊ 听见 ကြားသည် ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "她学会了游泳。",
+       "reading": "tā xué huì le yóuyǒng.",
+       "meaningMm": "သူမ ရေကူး တတ်သွားပြီ။"
+      },
+      {
+       "target": "我看见他了。",
+       "reading": "wǒ kàn jiàn tā le.",
+       "meaningMm": "သူ့ကို မြင်လိုက်ပြီ။"
+      },
+      {
+       "target": "饭做好了。",
+       "reading": "fàn zuò hǎo le.",
+       "meaningMm": "ထမင်း ချက်ပြီးပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "ငြင်းဆိုခြင်း",
+     "bodyMm": "没 + ကြိယာ + ရလဒ် ပုံစံ သုံးပြီး 了 ဖြုတ်သည်။ 我没听懂。 နားမလည်ခဲ့ဘူး။",
+     "examples": [
+      {
+       "target": "我没听懂。",
+       "reading": "wǒ méi tīng dǒng.",
+       "meaningMm": "နားမလည်ခဲ့ဘူး။"
+      },
+      {
+       "target": "他没找到书。",
+       "reading": "tā méi zhǎo dào shū.",
+       "meaningMm": "သူ စာအုပ် မရှာတွေ့ခဲ့ဘူး။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "完",
+     "reading": "wán",
+     "meaningMm": "ပြီးဆုံးသည်"
+    },
+    {
+     "word": "好",
+     "reading": "hǎo",
+     "meaningMm": "ကောင်းအောင်/ပြီး"
+    },
+    {
+     "word": "到",
+     "reading": "dào",
+     "meaningMm": "ရောက်သည်/တွေ့သည်"
+    },
+    {
+     "word": "见",
+     "reading": "jiàn",
+     "meaningMm": "မြင်သည်"
+    },
+    {
+     "word": "懂",
+     "reading": "dǒng",
+     "meaningMm": "နားလည်သည်"
+    },
+    {
+     "word": "会",
+     "reading": "huì",
+     "meaningMm": "တတ်မြောက်သည်"
+    },
+    {
+     "word": "学会",
+     "reading": "xué huì",
+     "meaningMm": "သင်ယူတတ်မြောက်သည်"
+    },
+    {
+     "word": "看见",
+     "reading": "kàn jiàn",
+     "meaningMm": "မြင်သည်"
+    },
+    {
+     "word": "听见",
+     "reading": "tīng jiàn",
+     "meaningMm": "ကြားသည်"
+    },
+    {
+     "word": "找到",
+     "reading": "zhǎo dào",
+     "meaningMm": "ရှာတွေ့သည်"
+    },
+    {
+     "word": "听懂",
+     "reading": "tīng dǒng",
+     "meaningMm": "နားလည်သည် (ကြား၍)"
+    },
+    {
+     "word": "看懂",
+     "reading": "kàn dǒng",
+     "meaningMm": "နားလည်သည် (ဖတ်၍)"
+    },
+    {
+     "word": "记住",
+     "reading": "jì zhù",
+     "meaningMm": "မှတ်မိသည်"
+    },
+    {
+     "word": "准备好",
+     "reading": "zhǔnbèi hǎo",
+     "meaningMm": "ပြင်ဆင်ပြီးသည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "你听懂了吗？",
+     "reading": "nǐ tīng dǒng le ma?",
+     "meaningMm": "နားလည်သွားပြီလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "没听懂。请再说一遍。",
+     "reading": "méi tīng dǒng. qǐng zài shuō yí biàn.",
+     "meaningMm": "နားမလည်ခဲ့ဘူး။ နောက်တစ်ကြိမ် ပြောပေးပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "你找到手机了吗？",
+     "reading": "nǐ zhǎo dào shǒujī le ma?",
+     "meaningMm": "ဖုန်း ရှာတွေ့ပြီလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "找到了，在桌子上。",
+     "reading": "zhǎo dào le, zài zhuōzi shang.",
+     "meaningMm": "တွေ့ပြီ၊ စားပွဲပေါ်မှာ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "我没听___。 (နားမလည်ခဲ့ဘူး)",
+     "options": [
+      "见",
+      "到",
+      "懂",
+      "完"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "ကြား၍ နားလည်ခြင်းအတွက် 听懂 သုံးသည်။"
+    },
+    {
+     "prompt": "“学会” (xué huì) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "မြင်သည်",
+      "ကြားသည်",
+      "သင်ယူတတ်မြောက်သည်",
+      "ရှာတွေ့သည်"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“学会” (xué huì) က “သင်ယူတတ်မြောက်သည်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“找到” (ရှာတွေ့သည်) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "tīng jiàn",
+      "tīng dǒng",
+      "kàn dǒng",
+      "zhǎo dào"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“找到” ကို zhǎo dào ဟု ဖတ်ပြီး “ရှာတွေ့သည်” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“我没听懂。” (wǒ méi tīng dǒng.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "နားမလည်ခဲ့ဘူး။",
+      "သူ စာအုပ် မရှာတွေ့ခဲ့ဘူး။",
+      "ဒီစာအုပ် ကြည့်ပြီးပြီ။",
+      "ဖုန်း ရှာတွေ့ပြီ။"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“我没听懂。” (wǒ méi tīng dǒng.) က “နားမလည်ခဲ့ဘူး။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “你找到手机了吗？” (nǐ zhǎo dào shǒujī le ma?) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "တွေ့ပြီ၊ စားပွဲပေါ်မှာ။",
+      "ဖုန်း ရှာတွေ့ပြီလား?",
+      "နားလည်သွားပြီလား?",
+      "နားမလည်ခဲ့ဘူး။ နောက်တစ်ကြိမ် ပြောပေးပါ။"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“你找到手机了吗？” (nǐ zhǎo dào shǒujī le ma?) က “ဖုန်း ရှာတွေ့ပြီလား?” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "result-complement"
+   ]
+  },
+  {
+   "id": "china-hsk3-07",
+   "track": "china",
+   "unit": "ဖြည့်စွက်စကားလုံးများ",
+   "order": 7,
+   "title": "Potential Complements",
+   "titleMm": "နိုင်စွမ်းပြ ဖြည့်စွက်ပုံစံများ",
+   "level": "HSK3",
+   "objectivesMm": [
+    "ကြိယာ+得+ရလဒ် ဖြင့် ပြုလုပ်နိုင်ကြောင်း ပြောနိုင်မည်",
+    "ကြိယာ+不+ရလဒ် ဖြင့် မပြုလုပ်နိုင်ကြောင်း ပြောနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "နိုင်စွမ်းပုံစံ",
+     "bodyMm": "ကြိယာ + 得 + ရလဒ် က ပြုလုပ်နိုင်သည်၊ ကြိယာ + 不 + ရလဒ် က မပြုလုပ်နိုင်ဘူး ဟု အဓိပ္ပာယ်ရသည်။ 看得懂 ဖတ်၍နားလည်နိုင်သည်၊ 看不懂 ဖတ်၍နားမလည်နိုင်ဘူး။",
+     "examples": [
+      {
+       "target": "我看得懂汉字。",
+       "reading": "wǒ kàn de dǒng Hànzì.",
+       "meaningMm": "စာလုံး ဖတ်၍ နားလည်နိုင်တယ်။"
+      },
+      {
+       "target": "我看不懂。",
+       "reading": "wǒ kàn bù dǒng.",
+       "meaningMm": "ဖတ်၍ နားမလည်နိုင်ဘူး။"
+      },
+      {
+       "target": "你听得懂吗？",
+       "reading": "nǐ tīng de dǒng ma?",
+       "meaningMm": "ကြား၍ နားလည်နိုင်လား?"
+      }
+     ]
+    },
+    {
+     "headingMm": "အသုံးများသော ပုံစံများ",
+     "bodyMm": "吃得完 စားကုန်နိုင်သည်၊ 吃不完 စားမကုန်နိုင်ဘူး၊ 买得起 ဝယ်နိုင်သည် (ငွေကြေး)၊ 买不起 မဝယ်နိုင်ဘူး၊ 进得去 ဝင်နိုင်သည်၊ 进不去 မဝင်နိုင်ဘူး ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "太多了，我吃不完。",
+       "reading": "tài duō le, wǒ chī bù wán.",
+       "meaningMm": "အရမ်းများတယ်၊ စားမကုန်နိုင်ဘူး။"
+      },
+      {
+       "target": "这个太贵，我买不起。",
+       "reading": "zhège tài guì, wǒ mǎi bù qǐ.",
+       "meaningMm": "ဒါ အရမ်းဈေးကြီးတယ်၊ မဝယ်နိုင်ဘူး။"
+      }
+     ]
+    },
+    {
+     "headingMm": "能 နှင့် ကွာခြားချက်",
+     "bodyMm": "能 က အထွေထွေနိုင်စွမ်းကို ပြောပြီး နိုင်စွမ်းဖြည့်စွက်က သီးခြားရလဒ်ကို ရနိုင်မရနိုင် ပြောသည်။ 我能吃 (စားနိုင်တယ်) နှင့် 我吃不完 (ကုန်အောင် မစားနိုင်ဘူး) ကွာခြားသည်။",
+     "examples": [
+      {
+       "target": "我能吃。",
+       "reading": "wǒ néng chī.",
+       "meaningMm": "စားနိုင်တယ်။"
+      },
+      {
+       "target": "我吃不完。",
+       "reading": "wǒ chī bù wán.",
+       "meaningMm": "ကုန်အောင် မစားနိုင်ဘူး။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "看得懂",
+     "reading": "kàn de dǒng",
+     "meaningMm": "ဖတ်၍နားလည်နိုင်သည်"
+    },
+    {
+     "word": "看不懂",
+     "reading": "kàn bù dǒng",
+     "meaningMm": "ဖတ်၍နားမလည်နိုင်ဘူး"
+    },
+    {
+     "word": "听得懂",
+     "reading": "tīng de dǒng",
+     "meaningMm": "ကြား၍နားလည်နိုင်သည်"
+    },
+    {
+     "word": "吃不完",
+     "reading": "chī bù wán",
+     "meaningMm": "စားမကုန်နိုင်ဘူး"
+    },
+    {
+     "word": "买不起",
+     "reading": "mǎi bù qǐ",
+     "meaningMm": "မဝယ်နိုင်ဘူး"
+    },
+    {
+     "word": "进不去",
+     "reading": "jìn bú qù",
+     "meaningMm": "မဝင်နိုင်ဘူး"
+    },
+    {
+     "word": "出不来",
+     "reading": "chū bù lái",
+     "meaningMm": "မထွက်နိုင်ဘူး"
+    },
+    {
+     "word": "记得住",
+     "reading": "jì de zhù",
+     "meaningMm": "မှတ်မိနိုင်သည်"
+    },
+    {
+     "word": "记不住",
+     "reading": "jì bú zhù",
+     "meaningMm": "မှတ်မမိနိုင်ဘူး"
+    },
+    {
+     "word": "睡得着",
+     "reading": "shuì de zháo",
+     "meaningMm": "အိပ်ပျော်နိုင်သည်"
+    },
+    {
+     "word": "睡不着",
+     "reading": "shuì bù zháo",
+     "meaningMm": "အိပ်မပျော်နိုင်ဘူး"
+    },
+    {
+     "word": "来得及",
+     "reading": "lái de jí",
+     "meaningMm": "အချိန်မီနိုင်သည်"
+    },
+    {
+     "word": "来不及",
+     "reading": "lái bù jí",
+     "meaningMm": "အချိန်မမီနိုင်ဘူး"
+    },
+    {
+     "word": "受得了",
+     "reading": "shòu de liǎo",
+     "meaningMm": "ခံနိုင်သည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "这本书你看得懂吗？",
+     "reading": "zhè běn shū nǐ kàn de dǒng ma?",
+     "meaningMm": "ဒီစာအုပ် ဖတ်၍ နားလည်နိုင်လား?"
+    },
+    {
+     "speaker": "B",
+     "target": "看不懂，汉字太多了。",
+     "reading": "kàn bù dǒng, Hànzì tài duō le.",
+     "meaningMm": "နားမလည်နိုင်ဘူး၊ စာလုံး အရမ်းများတယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "饭太多了，我吃不完。",
+     "reading": "fàn tài duō le, wǒ chī bù wán.",
+     "meaningMm": "ထမင်း အရမ်းများတယ်၊ စားမကုန်နိုင်ဘူး။"
+    },
+    {
+     "speaker": "B",
+     "target": "没关系，慢慢吃。",
+     "reading": "méi guānxi, mànman chī.",
+     "meaningMm": "ကိစ္စမရှိဘူး၊ ဖြည်းဖြည်း စားပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "太多了，我吃___完。 (စားမကုန်နိုင်ဘူး)",
+     "options": [
+      "了",
+      "得",
+      "不",
+      "没"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "မပြုလုပ်နိုင်ခြင်းအတွက် ကြိယာ+不+ရလဒ် ပုံစံ သုံးသည်။"
+    },
+    {
+     "prompt": "“记得住” (jì de zhù) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "မှတ်မမိနိုင်ဘူး",
+      "အိပ်ပျော်နိုင်သည်",
+      "အိပ်မပျော်နိုင်ဘူး",
+      "မှတ်မိနိုင်သည်"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“记得住” (jì de zhù) က “မှတ်မိနိုင်သည်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“睡不着” (အိပ်မပျော်နိုင်ဘူး) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "shuì bù zháo",
+      "shuì de zháo",
+      "lái de jí",
+      "lái bù jí"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“睡不着” ကို shuì bù zháo ဟု ဖတ်ပြီး “အိပ်မပျော်နိုင်ဘူး” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“我看得懂汉字。” (wǒ kàn de dǒng Hànzì.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ဖတ်၍ နားမလည်နိုင်ဘူး။",
+      "စာလုံး ဖတ်၍ နားလည်နိုင်တယ်။",
+      "ကြား၍ နားလည်နိုင်လား?",
+      "အရမ်းများတယ်၊ စားမကုန်နိုင်ဘူး။"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“我看得懂汉字。” (wǒ kàn de dǒng Hànzì.) က “စာလုံး ဖတ်၍ နားလည်နိုင်တယ်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “没关系，慢慢吃。” (méi guānxi, mànman chī.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ဒီစာအုပ် ဖတ်၍ နားလည်နိုင်လား?",
+      "နားမလည်နိုင်ဘူး၊ စာလုံး အရမ်းများတယ်။",
+      "ကိစ္စမရှိဘူး၊ ဖြည်းဖြည်း စားပါ။",
+      "ထမင်း အရမ်းများတယ်၊ စားမကုန်နိုင်ဘူး။"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“没关系，慢慢吃。” (méi guānxi, mànman chī.) က “ကိစ္စမရှိဘူး၊ ဖြည်းဖြည်း စားပါ။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "potential-complement"
+   ]
+  },
+  {
+   "id": "china-hsk3-08",
+   "track": "china",
+   "unit": "ဆက်သွယ်စကားလုံးများ",
+   "order": 8,
+   "title": "If, As Soon As, Only If",
+   "titleMm": "အခြေအနေပြ 如果...就 / 一...就 / 只要...就",
+   "level": "HSK3",
+   "objectivesMm": [
+    "如果...就... ဖြင့် အခြေအနေပြ ဝါကျ ရေးနိုင်မည်",
+    "一...就... ဖြင့် ချက်ချင်းဖြစ်ပျက်မှု ပြောနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "如果...就... အခြေအနေ",
+     "bodyMm": "如果 rúguǒ ...လျှင်၊ 就 jiù ထိုအခါ ဖြစ်သည်။ 如果明天下雨，我就不去。 မနက်ဖြန် မိုးရွာလျှင် မသွားဘူး။",
+     "examples": [
+      {
+       "target": "如果明天下雨，我就不去。",
+       "reading": "rúguǒ míngtiān xià yǔ, wǒ jiù bú qù.",
+       "meaningMm": "မနက်ဖြန် မိုးရွာလျှင် မသွားဘူး။"
+      },
+      {
+       "target": "如果你来，我就很高兴。",
+       "reading": "rúguǒ nǐ lái, wǒ jiù hěn gāoxìng.",
+       "meaningMm": "သင် လာလျှင် ကျွန်တော် ပျော်မယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "一...就... ချက်ချင်းဖြစ်ပျက်မှု",
+     "bodyMm": "一 + ကြိယာ1 + 就 + ကြိယာ2 က ...သည်နှင့် ချက်ချင်း... ဟု အဓိပ္ပာယ်ရသည်။ 他一回家就睡觉。 သူ အိမ်ရောက်သည်နှင့် အိပ်သည်။",
+     "examples": [
+      {
+       "target": "他一回家就睡觉。",
+       "reading": "tā yì huí jiā jiù shuìjiào.",
+       "meaningMm": "သူ အိမ်ရောက်သည်နှင့် အိပ်တယ်။"
+      },
+      {
+       "target": "我一看书就想睡觉。",
+       "reading": "wǒ yí kàn shū jiù xiǎng shuìjiào.",
+       "meaningMm": "စာဖတ်သည်နှင့် အိပ်ချင်လာတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "只要...就... ...ရုံမျှဖြင့်",
+     "bodyMm": "只要 zhǐyào ...ရုံမျှဖြင့်၊ 就 ...မည် ဖြစ်သည်။ 只要努力，就能学会。 ကြိုးစားရုံမျှဖြင့် သင်ယူတတ်မြောက်နိုင်မည်။",
+     "examples": [
+      {
+       "target": "只要努力，就能学会。",
+       "reading": "zhǐyào nǔlì, jiù néng xué huì.",
+       "meaningMm": "ကြိုးစားရုံမျှဖြင့် တတ်မြောက်နိုင်မည်။"
+      },
+      {
+       "target": "只要你来，我就去。",
+       "reading": "zhǐyào nǐ lái, wǒ jiù qù.",
+       "meaningMm": "သင် လာရုံမျှဖြင့် ကျွန်တော် သွားမည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "如果",
+     "reading": "rúguǒ",
+     "meaningMm": "...လျှင်"
+    },
+    {
+     "word": "就",
+     "reading": "jiù",
+     "meaningMm": "ထိုအခါ/ချက်ချင်း"
+    },
+    {
+     "word": "只要",
+     "reading": "zhǐyào",
+     "meaningMm": "...ရုံမျှဖြင့်"
+    },
+    {
+     "word": "努力",
+     "reading": "nǔlì",
+     "meaningMm": "ကြိုးစားသည်"
+    },
+    {
+     "word": "学会",
+     "reading": "xué huì",
+     "meaningMm": "သင်ယူတတ်မြောက်သည်"
+    },
+    {
+     "word": "回家",
+     "reading": "huí jiā",
+     "meaningMm": "အိမ်ပြန်သည်"
+    },
+    {
+     "word": "下雨",
+     "reading": "xià yǔ",
+     "meaningMm": "မိုးရွာသည်"
+    },
+    {
+     "word": "晴天",
+     "reading": "qíngtiān",
+     "meaningMm": "နေသာသောနေ့"
+    },
+    {
+     "word": "阴天",
+     "reading": "yīntiān",
+     "meaningMm": "တိမ်ထူသောနေ့"
+    },
+    {
+     "word": "刮风",
+     "reading": "guā fēng",
+     "meaningMm": "လေတိုက်သည်"
+    },
+    {
+     "word": "下雪",
+     "reading": "xià xuě",
+     "meaningMm": "နှင်းကျသည်"
+    },
+    {
+     "word": "参加",
+     "reading": "cānjiā",
+     "meaningMm": "ပါဝင်သည်"
+    },
+    {
+     "word": "比赛",
+     "reading": "bǐsài",
+     "meaningMm": "ပြိုင်ပွဲ"
+    },
+    {
+     "word": "考试",
+     "reading": "kǎoshì",
+     "meaningMm": "စာမေးပွဲ"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "如果明天天气好，我们去公园吧。",
+     "reading": "rúguǒ míngtiān tiānqì hǎo, wǒmen qù gōngyuán ba.",
+     "meaningMm": "မနက်ဖြန် ရာသီဥတု ကောင်းလျှင် ပန်းခြံ သွားကြစို့။"
+    },
+    {
+     "speaker": "B",
+     "target": "好。如果下雨呢？",
+     "reading": "hǎo. rúguǒ xià yǔ ne?",
+     "meaningMm": "ကောင်းပြီ။ မိုးရွာလျှင်ရော?"
+    },
+    {
+     "speaker": "A",
+     "target": "如果下雨，我们就在家看电影。",
+     "reading": "rúguǒ xià yǔ, wǒmen jiù zài jiā kàn diànyǐng.",
+     "meaningMm": "မိုးရွာလျှင် အိမ်မှာ ရုပ်ရှင် ကြည့်မယ်။"
+    },
+    {
+     "speaker": "B",
+     "target": "好，就这样。",
+     "reading": "hǎo, jiù zhèyàng.",
+     "meaningMm": "ကောင်းပြီ၊ ဒီလိုပဲ လုပ်ကြစို့။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "他一回家___睡觉。 (အိမ်ရောက်သည်နှင့် အိပ်တယ်)",
+     "options": [
+      "就",
+      "才",
+      "还",
+      "又"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "一...就... ပုံစံတွင် 就 ကို သုံးသည်။"
+    },
+    {
+     "prompt": "“阴天” (yīntiān) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "တိမ်ထူသောနေ့",
+      "လေတိုက်သည်",
+      "နှင်းကျသည်",
+      "ပါဝင်သည်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“阴天” (yīntiān) က “တိမ်ထူသောနေ့” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“参加” (ပါဝင်သည်) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "xià xuě",
+      "cānjiā",
+      "bǐsài",
+      "kǎoshì"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“参加” ကို cānjiā ဟု ဖတ်ပြီး “ပါဝင်သည်” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“他一回家就睡觉。” (tā yì huí jiā jiù shuìjiào.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "စာဖတ်သည်နှင့် အိပ်ချင်လာတယ်။",
+      "ကြိုးစားရုံမျှဖြင့် တတ်မြောက်နိုင်မည်။",
+      "သူ အိမ်ရောက်သည်နှင့် အိပ်တယ်။",
+      "သင် လာရုံမျှဖြင့် ကျွန်တော် သွားမည်။"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“他一回家就睡觉。” (tā yì huí jiā jiù shuìjiào.) က “သူ အိမ်ရောက်သည်နှင့် အိပ်တယ်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “如果明天天气好，我们去公园吧。” (rúguǒ míngtiān tiānqì hǎo, wǒmen qù gōngyuán ba.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ကောင်းပြီ။ မိုးရွာလျှင်ရော?",
+      "မိုးရွာလျှင် အိမ်မှာ ရုပ်ရှင် ကြည့်မယ်။",
+      "ကောင်းပြီ၊ ဒီလိုပဲ လုပ်ကြစို့။",
+      "မနက်ဖြန် ရာသီဥတု ကောင်းလျှင် ပန်းခြံ သွားကြစို့။"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“如果明天天气好，我们去公园吧。” (rúguǒ míngtiān tiānqì hǎo, wǒmen qù gōngyuán ba.) က “မနက်ဖြန် ရာသီဥတု ကောင်းလျှင် ပန်းခြံ သွားကြစို့။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "conditionals",
+    "如果",
+    "一就"
+   ]
+  },
+  {
+   "id": "china-hsk3-09",
+   "track": "china",
+   "unit": "ဆက်သွယ်စကားလုံးများ",
+   "order": 9,
+   "title": "Not Only, Except",
+   "titleMm": "ထပ်ပေါင်းနှင့် ခြွင်းချက် 不但...而且 / 除了...以外",
+   "level": "HSK3",
+   "objectivesMm": [
+    "不但...而且... ဖြင့် အချက်နှစ်ခု ထပ်ပေါင်းနိုင်မည်",
+    "除了...以外 ဖြင့် ခြွင်းချက်/အပြင် ပြောနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "不但...而且... ထပ်ပေါင်းခြင်း",
+     "bodyMm": "不但 búdàn ...သာမက၊ 而且 érqiě ထို့အပြင် ဖြစ်သည်။ 他不但会说汉语，而且说得很好。 သူ တရုတ်စကား ပြောတတ်ရုံသာမက ကောင်းကောင်းလည်း ပြောနိုင်တယ်။",
+     "examples": [
+      {
+       "target": "他不但会说汉语，而且说得很好。",
+       "reading": "tā búdàn huì shuō Hànyǔ, érqiě shuō de hěn hǎo.",
+       "meaningMm": "သူ တရုတ်စကား ပြောတတ်ရုံသာမက ကောင်းကောင်းလည်း ပြောနိုင်တယ်။"
+      },
+      {
+       "target": "这个菜不但好吃，而且便宜。",
+       "reading": "zhège cài búdàn hǎochī, érqiě piányi.",
+       "meaningMm": "ဒီဟင်း အရသာရှိရုံသာမက ဈေးလည်း သက်သာတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "除了...以外 ခြွင်းချက်",
+     "bodyMm": "除了 chúle ...以外 yǐwài က ...မှအပ / ...အပြင် ဟု နှစ်မျိုးသုံးနိုင်သည်။ 除了他，大家都来了 (သူ့မှအပ အားလုံး လာပြီ)၊ 除了汉语，我还学英语 (တရုတ်စာအပြင် အင်္ဂလိပ်စာလည်း သင်တယ်)။",
+     "examples": [
+      {
+       "target": "除了他，大家都来了。",
+       "reading": "chúle tā, dàjiā dōu lái le.",
+       "meaningMm": "သူ့မှအပ အားလုံး လာပြီ။"
+      },
+      {
+       "target": "除了汉语，我还学英语。",
+       "reading": "chúle Hànyǔ, wǒ hái xué Yīngyǔ.",
+       "meaningMm": "တရုတ်စာအပြင် အင်္ဂလိပ်စာလည်း သင်တယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "不仅 နှင့် 而且",
+     "bodyMm": "不仅 bùjǐn က 不但 နှင့် အဓိပ္ပာယ်တူပြီး စာရေးရာတွင် ပိုသုံးသည်။ နှစ်ခုလုံး 而且 နှင့် တွဲသုံးပြီး ဒုတိယအချက်ကို ပိုမိုအလေးပေးသည်။",
+     "examples": [
+      {
+       "target": "他不仅聪明，而且努力。",
+       "reading": "tā bùjǐn cōngming, érqiě nǔlì.",
+       "meaningMm": "သူ ဉာဏ်ကောင်းရုံသာမက ကြိုးစားလည်း ကြိုးစားတယ်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "不但",
+     "reading": "búdàn",
+     "meaningMm": "...သာမက"
+    },
+    {
+     "word": "而且",
+     "reading": "érqiě",
+     "meaningMm": "ထို့အပြင်"
+    },
+    {
+     "word": "除了",
+     "reading": "chúle",
+     "meaningMm": "...မှအပ/အပြင်"
+    },
+    {
+     "word": "以外",
+     "reading": "yǐwài",
+     "meaningMm": "အပြင်"
+    },
+    {
+     "word": "大家",
+     "reading": "dàjiā",
+     "meaningMm": "အားလုံး"
+    },
+    {
+     "word": "聪明",
+     "reading": "cōngming",
+     "meaningMm": "ဉာဏ်ကောင်းသော"
+    },
+    {
+     "word": "努力",
+     "reading": "nǔlì",
+     "meaningMm": "ကြိုးစားသည်"
+    },
+    {
+     "word": "热情",
+     "reading": "rèqíng",
+     "meaningMm": "နွေးထွေးသော"
+    },
+    {
+     "word": "友好",
+     "reading": "yǒuhǎo",
+     "meaningMm": "ခင်မင်ရင်းနှီးသော"
+    },
+    {
+     "word": "方便",
+     "reading": "fāngbiàn",
+     "meaningMm": "အဆင်ပြေသော"
+    },
+    {
+     "word": "便宜",
+     "reading": "piányi",
+     "meaningMm": "ဈေးသက်သာသော"
+    },
+    {
+     "word": "干净",
+     "reading": "gānjìng",
+     "meaningMm": "သန့်ရှင်းသော"
+    },
+    {
+     "word": "安静",
+     "reading": "ānjìng",
+     "meaningMm": "တိတ်ဆိတ်သော"
+    },
+    {
+     "word": "舒服",
+     "reading": "shūfu",
+     "meaningMm": "သက်တောင့်သက်သာ"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "除了汉语，你还学什么？",
+     "reading": "chúle Hànyǔ, nǐ hái xué shénme?",
+     "meaningMm": "တရုတ်စာအပြင် ဘာတွေ သင်သေးလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "我还学英语。",
+     "reading": "wǒ hái xué Yīngyǔ.",
+     "meaningMm": "အင်္ဂလိပ်စာလည်း သင်တယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "这个饭馆怎么样？",
+     "reading": "zhège fànguǎn zěnmeyàng?",
+     "meaningMm": "ဒီစားသောက်ဆိုင် ဘယ်လိုလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "不但菜好吃，而且服务员很热情。",
+     "reading": "búdàn cài hǎochī, érqiě fúwùyuán hěn rèqíng.",
+     "meaningMm": "ဟင်း အရသာရှိရုံသာမက စားပွဲထိုးလည်း နွေးထွေးတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "他不但聪明，___努力。",
+     "options": [
+      "但是",
+      "所以",
+      "因为",
+      "而且"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "不但...而且... က သတ်မှတ်တွဲဖက်ပုံစံ ဖြစ်သည်။"
+    },
+    {
+     "prompt": "“方便” (fāngbiàn) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ဈေးသက်သာသော",
+      "အဆင်ပြေသော",
+      "သန့်ရှင်းသော",
+      "တိတ်ဆိတ်သော"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“方便” (fāngbiàn) က “အဆင်ပြေသော” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“安静” (တိတ်ဆိတ်သော) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "gānjìng",
+      "shūfu",
+      "ānjìng",
+      "búdàn"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“安静” ကို ānjìng ဟု ဖတ်ပြီး “တိတ်ဆိတ်သော” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“他不仅聪明，而且努力。” (tā bùjǐn cōngming, érqiě nǔlì.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "သူ တရုတ်စကား ပြောတတ်ရုံသာမက ကောင်းကောင်းလည်း ပြောနိုင်တယ်။",
+      "ဒီဟင်း အရသာရှိရုံသာမက ဈေးလည်း သက်သာတယ်။",
+      "သူ့မှအပ အားလုံး လာပြီ။",
+      "သူ ဉာဏ်ကောင်းရုံသာမက ကြိုးစားလည်း ကြိုးစားတယ်။"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“他不仅聪明，而且努力。” (tā bùjǐn cōngming, érqiě nǔlì.) က “သူ ဉာဏ်ကောင်းရုံသာမက ကြိုးစားလည်း ကြိုးစားတယ်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “我还学英语。” (wǒ hái xué Yīngyǔ.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "အင်္ဂလိပ်စာလည်း သင်တယ်။",
+      "ဒီစားသောက်ဆိုင် ဘယ်လိုလဲ?",
+      "ဟင်း အရသာရှိရုံသာမက စားပွဲထိုးလည်း နွေးထွေးတယ်။",
+      "တရုတ်စာအပြင် ဘာတွေ သင်သေးလဲ?"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“我还学英语。” (wǒ hái xué Yīngyǔ.) က “အင်္ဂလိပ်စာလည်း သင်တယ်။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "不但而且",
+    "除了以外"
+   ]
+  },
+  {
+   "id": "china-hsk3-10",
+   "track": "china",
+   "unit": "မေးခွန်းပုံစံများ",
+   "order": 10,
+   "title": "Or Questions, Rhetorical",
+   "titleMm": "ရွေးချယ်မေးခွန်း 还是 / 或者",
+   "level": "HSK3",
+   "objectivesMm": [
+    "还是 နှင့် 或者 ကွာခြားချက် သိမည်",
+    "是不是 / 有没有 ပုံစံဖြင့် မေးနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "还是 မေးခွန်း",
+     "bodyMm": "还是 háishi က မေးခွန်းတွင် သို့မဟုတ် ဟု ရွေးချယ်ခိုင်းရာတွင် သုံးသည်။ 你喝茶还是咖啡？ လက်ဖက်ရည် သောက်မလား၊ ကော်ဖီ သောက်မလား။",
+     "examples": [
+      {
+       "target": "你喝茶还是咖啡？",
+       "reading": "nǐ hē chá háishi kāfēi?",
+       "meaningMm": "လက်ဖက်ရည် သောက်မလား၊ ကော်ဖီ သောက်မလား?"
+      },
+      {
+       "target": "你今天去还是明天去？",
+       "reading": "nǐ jīntiān qù háishi míngtiān qù?",
+       "meaningMm": "ဒီနေ့ သွားမလား၊ မနက်ဖြန် သွားမလား?"
+      }
+     ]
+    },
+    {
+     "headingMm": "或者 ဖော်ပြချက်",
+     "bodyMm": "或者 huòzhě က ဖော်ပြချက်ဝါကျတွင် သို့မဟုတ် ဟု သုံးသည်။ 我想喝茶或者咖啡。 လက်ဖက်ရည် သို့မဟုတ် ကော်ဖီ သောက်ချင်တယ်။",
+     "examples": [
+      {
+       "target": "我想喝茶或者咖啡。",
+       "reading": "wǒ xiǎng hē chá huòzhě kāfēi.",
+       "meaningMm": "လက်ဖက်ရည် သို့မဟုတ် ကော်ဖီ သောက်ချင်တယ်။"
+      },
+      {
+       "target": "星期六或者星期天都可以。",
+       "reading": "xīngqīliù huòzhě xīngqītiān dōu kěyǐ.",
+       "meaningMm": "စနေ သို့မဟုတ် တနင်္ဂနွေ နှစ်ခုလုံး ရတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အတည်ပြုမေးခွန်း",
+     "bodyMm": "ကြိယာ + 不 + ကြိယာ ပုံစံဖြင့် မေးနိုင်သည်။ 你去不去？ သွားမလား မသွားဘူးလား၊ 是不是学生？ ကျောင်းသား ဟုတ်လား မဟုတ်လား။",
+     "examples": [
+      {
+       "target": "你去不去？",
+       "reading": "nǐ qù bú qù?",
+       "meaningMm": "သွားမလား မသွားဘူးလား?"
+      },
+      {
+       "target": "他是不是老师？",
+       "reading": "tā shì bú shì lǎoshī?",
+       "meaningMm": "သူ ဆရာ ဟုတ်လား မဟုတ်လား?"
+      },
+      {
+       "target": "你有没有书？",
+       "reading": "nǐ yǒu méiyǒu shū?",
+       "meaningMm": "စာအုပ် ရှိလား မရှိဘူးလား?"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "还是",
+     "reading": "háishi",
+     "meaningMm": "သို့မဟုတ် (မေးခွန်း)"
+    },
+    {
+     "word": "或者",
+     "reading": "huòzhě",
+     "meaningMm": "သို့မဟုတ် (ဖော်ပြ)"
+    },
+    {
+     "word": "咖啡",
+     "reading": "kāfēi",
+     "meaningMm": "ကော်ဖီ"
+    },
+    {
+     "word": "茶",
+     "reading": "chá",
+     "meaningMm": "လက်ဖက်ရည်"
+    },
+    {
+     "word": "牛奶",
+     "reading": "niúnǎi",
+     "meaningMm": "နွားနို့"
+    },
+    {
+     "word": "果汁",
+     "reading": "guǒzhī",
+     "meaningMm": "သစ်သီးရည်"
+    },
+    {
+     "word": "啤酒",
+     "reading": "píjiǔ",
+     "meaningMm": "ဘီယာ"
+    },
+    {
+     "word": "蛋糕",
+     "reading": "dàngāo",
+     "meaningMm": "ကိတ်မုန့်"
+    },
+    {
+     "word": "面包",
+     "reading": "miànbāo",
+     "meaningMm": "ပေါင်မုန့်"
+    },
+    {
+     "word": "面条",
+     "reading": "miàntiáo",
+     "meaningMm": "ခေါက်ဆွဲ"
+    },
+    {
+     "word": "饺子",
+     "reading": "jiǎozi",
+     "meaningMm": "ဖက်ထုပ်"
+    },
+    {
+     "word": "包子",
+     "reading": "bāozi",
+     "meaningMm": "ပေါက်စီ"
+    },
+    {
+     "word": "选择",
+     "reading": "xuǎnzé",
+     "meaningMm": "ရွေးချယ်သည်"
+    },
+    {
+     "word": "决定",
+     "reading": "juédìng",
+     "meaningMm": "ဆုံးဖြတ်သည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "你喝茶还是咖啡？",
+     "reading": "nǐ hē chá háishi kāfēi?",
+     "meaningMm": "လက်ဖက်ရည် သောက်မလား၊ ကော်ဖီ သောက်မလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "我喝茶吧。",
+     "reading": "wǒ hē chá ba.",
+     "meaningMm": "လက်ဖက်ရည်ပဲ သောက်မယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "你吃饺子还是面条？",
+     "reading": "nǐ chī jiǎozi háishi miàntiáo?",
+     "meaningMm": "ဖက်ထုပ် စားမလား၊ ခေါက်ဆွဲ စားမလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "饺子或者面条都可以。",
+     "reading": "jiǎozi huòzhě miàntiáo dōu kěyǐ.",
+     "meaningMm": "ဖက်ထုပ် သို့မဟုတ် ခေါက်ဆွဲ နှစ်ခုလုံး ရတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "你喝茶___咖啡？ (မေးခွန်း)",
+     "options": [
+      "和",
+      "也",
+      "或者",
+      "还是"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "မေးခွန်းတွင် ရွေးချယ်ခိုင်းရာ၌ 还是 သုံးသည်။"
+    },
+    {
+     "prompt": "“饺子” (jiǎozi) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ပေါက်စီ",
+      "ရွေးချယ်သည်",
+      "ဖက်ထုပ်",
+      "ဆုံးဖြတ်သည်"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“饺子” (jiǎozi) က “ဖက်ထုပ်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“决定” (ဆုံးဖြတ်သည်) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "xuǎnzé",
+      "háishi",
+      "huòzhě",
+      "juédìng"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“决定” ကို juédìng ဟု ဖတ်ပြီး “ဆုံးဖြတ်သည်” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“星期六或者星期天都可以。” (xīngqīliù huòzhě xīngqītiān dōu kěyǐ.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "စနေ သို့မဟုတ် တနင်္ဂနွေ နှစ်ခုလုံး ရတယ်။",
+      "သွားမလား မသွားဘူးလား?",
+      "သူ ဆရာ ဟုတ်လား မဟုတ်လား?",
+      "စာအုပ် ရှိလား မရှိဘူးလား?"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“星期六或者星期天都可以。” (xīngqīliù huòzhě xīngqītiān dōu kěyǐ.) က “စနေ သို့မဟုတ် တနင်္ဂနွေ နှစ်ခုလုံး ရတယ်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “你吃饺子还是面条？” (nǐ chī jiǎozi háishi miàntiáo?) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ဖက်ထုပ် သို့မဟုတ် ခေါက်ဆွဲ နှစ်ခုလုံး ရတယ်။",
+      "ဖက်ထုပ် စားမလား၊ ခေါက်ဆွဲ စားမလား?",
+      "လက်ဖက်ရည် သောက်မလား၊ ကော်ဖီ သောက်မလား?",
+      "လက်ဖက်ရည်ပဲ သောက်မယ်။"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“你吃饺子还是面条？” (nǐ chī jiǎozi háishi miàntiáo?) က “ဖက်ထုပ် စားမလား၊ ခေါက်ဆွဲ စားမလား?” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "还是",
+    "或者",
+    "questions"
+   ]
+  },
+  {
+   "id": "china-hsk3-11",
+   "track": "china",
+   "unit": "အချိန်ပြစကားလုံးများ",
+   "order": 11,
+   "title": "Just Now, Finally, Suddenly",
+   "titleMm": "အချိန်ပြစကားလုံးများ 刚刚 / 终于 / 突然",
+   "level": "HSK3",
+   "objectivesMm": [
+    "刚刚 ဖြင့် မကြာသေးမီက ပြောနိုင်မည်",
+    "终于 ဖြင့် နောက်ဆုံးတွင် ပြောနိုင်မည်",
+    "突然 ဖြင့် ရုတ်တရက် ပြောနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "刚刚 မကြာသေးမီ",
+     "bodyMm": "刚刚 gānggāng က မကြာသေးမီက ဟု အဓိပ္ပာယ်ရသည်။ 他刚刚走了。 သူ မကြာသေးမီက သွားပြီ။",
+     "examples": [
+      {
+       "target": "他刚刚走了。",
+       "reading": "tā gānggāng zǒu le.",
+       "meaningMm": "သူ မကြာသေးမီက သွားပြီ။"
+      },
+      {
+       "target": "我刚刚吃饭了。",
+       "reading": "wǒ gānggāng chī fàn le.",
+       "meaningMm": "မကြာသေးမီက စားပြီးပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "终于 နောက်ဆုံးတွင်",
+     "bodyMm": "终于 zhōngyú က ကြာမြင့်စွာ စောင့်ဆိုင်းပြီးနောက် နောက်ဆုံးတွင် ဟု ခံစားချက်ပါဝင်သည်။ 他终于来了。 သူ နောက်ဆုံးတော့ လာပြီ။",
+     "examples": [
+      {
+       "target": "他终于来了。",
+       "reading": "tā zhōngyú lái le.",
+       "meaningMm": "သူ နောက်ဆုံးတော့ လာပြီ။"
+      },
+      {
+       "target": "我终于学会了。",
+       "reading": "wǒ zhōngyú xué huì le.",
+       "meaningMm": "နောက်ဆုံးတော့ တတ်မြောက်သွားပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "突然 ရုတ်တရက်",
+     "bodyMm": "突然 tūrán က ရုတ်တရက် ဟု အဓိပ္ပာယ်ရပြီး ကြိယာရှေ့တွင် ထားသည်။ 突然下雨了。 ရုတ်တရက် မိုးရွာလာပြီ။",
+     "examples": [
+      {
+       "target": "突然下雨了。",
+       "reading": "tūrán xià yǔ le.",
+       "meaningMm": "ရုတ်တရက် မိုးရွာလာပြီ။"
+      },
+      {
+       "target": "他突然病了。",
+       "reading": "tā tūrán bìng le.",
+       "meaningMm": "သူ ရုတ်တရက် နေမကောင်း ဖြစ်သွားတယ်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "刚刚",
+     "reading": "gānggāng",
+     "meaningMm": "မကြာသေးမီက"
+    },
+    {
+     "word": "终于",
+     "reading": "zhōngyú",
+     "meaningMm": "နောက်ဆုံးတွင်"
+    },
+    {
+     "word": "突然",
+     "reading": "tūrán",
+     "meaningMm": "ရုတ်တရက်"
+    },
+    {
+     "word": "马上",
+     "reading": "mǎshàng",
+     "meaningMm": "ချက်ချင်း"
+    },
+    {
+     "word": "立刻",
+     "reading": "lìkè",
+     "meaningMm": "ချက်ချင်း"
+    },
+    {
+     "word": "先",
+     "reading": "xiān",
+     "meaningMm": "အရင်"
+    },
+    {
+     "word": "然后",
+     "reading": "ránhòu",
+     "meaningMm": "ထို့နောက်"
+    },
+    {
+     "word": "最后",
+     "reading": "zuìhòu",
+     "meaningMm": "နောက်ဆုံး"
+    },
+    {
+     "word": "以前",
+     "reading": "yǐqián",
+     "meaningMm": "မတိုင်မီ"
+    },
+    {
+     "word": "以后",
+     "reading": "yǐhòu",
+     "meaningMm": "ပြီးနောက်"
+    },
+    {
+     "word": "后来",
+     "reading": "hòulái",
+     "meaningMm": "နောက်ပိုင်းတွင်"
+    },
+    {
+     "word": "最近",
+     "reading": "zuìjìn",
+     "meaningMm": "မကြာသေးမီကာလ"
+    },
+    {
+     "word": "刚才",
+     "reading": "gāngcái",
+     "meaningMm": "စောစောက"
+    },
+    {
+     "word": "一直",
+     "reading": "yìzhí",
+     "meaningMm": "တစ်လျှောက်လုံး"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "他来了吗？",
+     "reading": "tā lái le ma?",
+     "meaningMm": "သူ လာပြီလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "他刚刚到。等了很久，他终于来了。",
+     "reading": "tā gānggāng dào. děng le hěn jiǔ, tā zhōngyú lái le.",
+     "meaningMm": "မကြာသေးမီက ရောက်တယ်။ အကြာကြီး စောင့်ရပြီး နောက်ဆုံးတော့ လာပြီ။"
+    },
+    {
+     "speaker": "A",
+     "target": "外面怎么了？",
+     "reading": "wàimiàn zěnme le?",
+     "meaningMm": "အပြင်မှာ ဘာဖြစ်တာလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "突然下雨了。",
+     "reading": "tūrán xià yǔ le.",
+     "meaningMm": "ရုတ်တရက် မိုးရွာလာပြီ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "等了很久，他___来了。 (နောက်ဆုံးတော့ လာပြီ)",
+     "options": [
+      "马上",
+      "刚刚",
+      "终于",
+      "突然"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "ကြာမြင့်စွာ စောင့်ပြီးနောက် ဖြစ်လာခြင်းအတွက် 终于 သုံးသည်။"
+    },
+    {
+     "prompt": "“最近” (zuìjìn) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "စောစောက",
+      "တစ်လျှောက်လုံး",
+      "မကြာသေးမီက",
+      "မကြာသေးမီကာလ"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“最近” (zuìjìn) က “မကြာသေးမီကာလ” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“刚刚” (မကြာသေးမီက) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "gānggāng",
+      "yìzhí",
+      "zhōngyú",
+      "tūrán"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“刚刚” ကို gānggāng ဟု ဖတ်ပြီး “မကြာသေးမီက” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“他突然病了。” (tā tūrán bìng le.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "သူ မကြာသေးမီက သွားပြီ။",
+      "သူ ရုတ်တရက် နေမကောင်း ဖြစ်သွားတယ်။",
+      "မကြာသေးမီက စားပြီးပြီ။",
+      "သူ နောက်ဆုံးတော့ လာပြီ။"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“他突然病了。” (tā tūrán bìng le.) က “သူ ရုတ်တရက် နေမကောင်း ဖြစ်သွားတယ်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “突然下雨了。” (tūrán xià yǔ le.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "သူ လာပြီလား?",
+      "မကြာသေးမီက ရောက်တယ်။ အကြာကြီး စောင့်ရပြီး နောက်ဆုံးတော့ လာပြီ။",
+      "ရုတ်တရက် မိုးရွာလာပြီ။",
+      "အပြင်မှာ ဘာဖြစ်တာလဲ?"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“突然下雨了。” (tūrán xià yǔ le.) က “ရုတ်တရက် မိုးရွာလာပြီ။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "刚刚",
+    "终于",
+    "突然"
+   ]
+  },
+  {
+   "id": "china-hsk3-12",
+   "track": "china",
+   "unit": "စွမ်းရည်နှင့် ဆန္ဒ",
+   "order": 12,
+   "title": "Must, Willing, Dare",
+   "titleMm": "တာဝန်နှင့် ဆန္ဒ 必须 / 愿意 / 敢",
+   "level": "HSK3",
+   "objectivesMm": [
+    "必须 ဖြင့် မဖြစ်မနေ ပြောနိုင်မည်",
+    "愿意 ဖြင့် ဆန္ဒရှိခြင်း ပြောနိုင်မည်",
+    "敢 ဖြင့် ရဲရင့်ခြင်း ပြောနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "必须 မဖြစ်မနေ",
+     "bodyMm": "必须 bìxū က မဖြစ်မနေ ပြုလုပ်ရမည် ဟု အဓိပ္ပာယ်ရသည်။ 应该 ထက် ပိုပြင်းထန်သည်။ 学生必须来上课。 ကျောင်းသားများ အတန်းလာရမည်။",
+     "examples": [
+      {
+       "target": "学生必须来上课。",
+       "reading": "xuésheng bìxū lái shàngkè.",
+       "meaningMm": "ကျောင်းသားများ အတန်း လာရမည်။"
+      },
+      {
+       "target": "你必须休息。",
+       "reading": "nǐ bìxū xiūxi.",
+       "meaningMm": "သင် မဖြစ်မနေ အနားယူရမည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "愿意 ဆန္ဒရှိခြင်း",
+     "bodyMm": "愿意 yuànyì က ဆန္ဒရှိသည်၊ သဘောတူသည် ဟု အဓိပ္ပာယ်ရသည်။ 我愿意帮你。 ကူညီဖို့ ဆန္ဒရှိပါတယ်။",
+     "examples": [
+      {
+       "target": "我愿意帮你。",
+       "reading": "wǒ yuànyì bāng nǐ.",
+       "meaningMm": "ကူညီဖို့ ဆန္ဒရှိပါတယ်။"
+      },
+      {
+       "target": "她不愿意去。",
+       "reading": "tā bú yuànyì qù.",
+       "meaningMm": "သူမ သွားဖို့ ဆန္ဒမရှိဘူး။"
+      }
+     ]
+    },
+    {
+     "headingMm": "敢 ရဲရင့်ခြင်း",
+     "bodyMm": "敢 gǎn က ရဲသည် ဟု အဓိပ္ပာယ်ရသည်။ 我不敢一个人去。 တစ်ယောက်တည်း မသွားရဲဘူး။",
+     "examples": [
+      {
+       "target": "我不敢一个人去。",
+       "reading": "wǒ bù gǎn yí gè rén qù.",
+       "meaningMm": "တစ်ယောက်တည်း မသွားရဲဘူး။"
+      },
+      {
+       "target": "你敢吃辣吗？",
+       "reading": "nǐ gǎn chī là ma?",
+       "meaningMm": "အစပ် စားရဲလား?"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "必须",
+     "reading": "bìxū",
+     "meaningMm": "မဖြစ်မနေ"
+    },
+    {
+     "word": "愿意",
+     "reading": "yuànyì",
+     "meaningMm": "ဆန္ဒရှိသည်"
+    },
+    {
+     "word": "敢",
+     "reading": "gǎn",
+     "meaningMm": "ရဲသည်"
+    },
+    {
+     "word": "应该",
+     "reading": "yīnggāi",
+     "meaningMm": "သင့်သည်"
+    },
+    {
+     "word": "需要",
+     "reading": "xūyào",
+     "meaningMm": "လိုအပ်သည်"
+    },
+    {
+     "word": "要",
+     "reading": "yào",
+     "meaningMm": "လိုချင်သည်/ရမည်"
+    },
+    {
+     "word": "想",
+     "reading": "xiǎng",
+     "meaningMm": "လိုချင်သည်"
+    },
+    {
+     "word": "希望",
+     "reading": "xīwàng",
+     "meaningMm": "မျှော်လင့်သည်"
+    },
+    {
+     "word": "打算",
+     "reading": "dǎsuàn",
+     "meaningMm": "စီစဉ်ထားသည်"
+    },
+    {
+     "word": "决定",
+     "reading": "juédìng",
+     "meaningMm": "ဆုံးဖြတ်သည်"
+    },
+    {
+     "word": "同意",
+     "reading": "tóngyì",
+     "meaningMm": "သဘောတူသည်"
+    },
+    {
+     "word": "拒绝",
+     "reading": "jùjué",
+     "meaningMm": "ငြင်းပယ်သည်"
+    },
+    {
+     "word": "害怕",
+     "reading": "hàipà",
+     "meaningMm": "ကြောက်သည်"
+    },
+    {
+     "word": "担心",
+     "reading": "dānxīn",
+     "meaningMm": "စိုးရိမ်သည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "你愿意和我一起去吗？",
+     "reading": "nǐ yuànyì hé wǒ yìqǐ qù ma?",
+     "meaningMm": "ကျွန်တော်နဲ့အတူ သွားဖို့ ဆန္ဒရှိလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "我愿意。但是我必须先做完作业。",
+     "reading": "wǒ yuànyì. dànshì wǒ bìxū xiān zuò wán zuòyè.",
+     "meaningMm": "ဆန္ဒရှိပါတယ်။ ဒါပေမယ့် အိမ်စာ အရင် ပြီးအောင် လုပ်ရမယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "你敢一个人去吗？",
+     "reading": "nǐ gǎn yí gè rén qù ma?",
+     "meaningMm": "တစ်ယောက်တည်း သွားရဲလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "我不敢。",
+     "reading": "wǒ bù gǎn.",
+     "meaningMm": "မသွားရဲဘူး။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "学生___来上课。 (မဖြစ်မနေ လာရမည်)",
+     "options": [
+      "必须",
+      "愿意",
+      "敢",
+      "想"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "မဖြစ်မနေ တာဝန်အတွက် 必须 သုံးသည်။"
+    },
+    {
+     "prompt": "“害怕” (hàipà) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ကြောက်သည်",
+      "စိုးရိမ်သည်",
+      "မဖြစ်မနေ",
+      "ဆန္ဒရှိသည်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“害怕” (hàipà) က “ကြောက်သည်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“愿意” (ဆန္ဒရှိသည်) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "bìxū",
+      "yuànyì",
+      "gǎn",
+      "yīnggāi"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“愿意” ကို yuànyì ဟု ဖတ်ပြီး “ဆန္ဒရှိသည်” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“学生必须来上课。” (xuésheng bìxū lái shàngkè.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "သင် မဖြစ်မနေ အနားယူရမည်။",
+      "ကူညီဖို့ ဆန္ဒရှိပါတယ်။",
+      "ကျောင်းသားများ အတန်း လာရမည်။",
+      "သူမ သွားဖို့ ဆန္ဒမရှိဘူး။"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“学生必须来上课。” (xuésheng bìxū lái shàngkè.) က “ကျောင်းသားများ အတန်း လာရမည်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “你愿意和我一起去吗？” (nǐ yuànyì hé wǒ yìqǐ qù ma?) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ဆန္ဒရှိပါတယ်။ ဒါပေမယ့် အိမ်စာ အရင် ပြီးအောင် လုပ်ရမယ်။",
+      "တစ်ယောက်တည်း သွားရဲလား?",
+      "မသွားရဲဘူး။",
+      "ကျွန်တော်နဲ့အတူ သွားဖို့ ဆန္ဒရှိလား?"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“你愿意和我一起去吗？” (nǐ yuànyì hé wǒ yìqǐ qù ma?) က “ကျွန်တော်နဲ့အတူ သွားဖို့ ဆန္ဒရှိလား?” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "必须",
+    "愿意",
+    "敢"
+   ]
+  },
+  {
+   "id": "china-hsk3-13",
+   "track": "china",
+   "unit": "အထွေထွေဖော်ပြချက်",
+   "order": 13,
+   "title": "Everyone, Everything",
+   "titleMm": "谁都 / 什么都 အထွေထွေပုံစံများ",
+   "level": "HSK3",
+   "objectivesMm": [
+    "谁都 / 什么都 / 哪儿都 ပုံစံများ သုံးနိုင်မည်",
+    "ငြင်းဆိုပုံစံ 谁都不... သိမည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "မေးခွန်းစကားလုံး + 都",
+     "bodyMm": "谁都 ဘယ်သူမဆို၊ 什么都 ဘာမဆို၊ 哪儿都 ဘယ်နေရာမဆို၊ 什么时候都 ဘယ်အချိန်မဆို ဟု အထွေထွေအဓိပ္ပာယ် ရသည်။",
+     "examples": [
+      {
+       "target": "谁都知道。",
+       "reading": "shuí dōu zhīdào.",
+       "meaningMm": "ဘယ်သူမဆို သိတယ်။"
+      },
+      {
+       "target": "他什么都喜欢吃。",
+       "reading": "tā shénme dōu xǐhuan chī.",
+       "meaningMm": "သူ ဘာမဆို စားရတာ ကြိုက်တယ်။"
+      },
+      {
+       "target": "我哪儿都想去。",
+       "reading": "wǒ nǎr dōu xiǎng qù.",
+       "meaningMm": "ဘယ်နေရာမဆို သွားချင်တယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "ငြင်းဆိုပုံစံ",
+     "bodyMm": "မေးခွန်းစကားလုံး + 都 + 不/没 ပုံစံဖြင့် လုံးဝ မ...ဘူး ဟု အဓိပ္ပာယ်ရသည်။ 谁都不知道。 ဘယ်သူမှ မသိဘူး။",
+     "examples": [
+      {
+       "target": "谁都不知道。",
+       "reading": "shuí dōu bù zhīdào.",
+       "meaningMm": "ဘယ်သူမှ မသိဘူး။"
+      },
+      {
+       "target": "他什么都不吃。",
+       "reading": "tā shénme dōu bù chī.",
+       "meaningMm": "သူ ဘာမှ မစားဘူး။"
+      },
+      {
+       "target": "我哪儿都不想去。",
+       "reading": "wǒ nǎr dōu bù xiǎng qù.",
+       "meaningMm": "ဘယ်နေရာမှ မသွားချင်ဘူး။"
+      }
+     ]
+    },
+    {
+     "headingMm": "每...都 ...တိုင်း",
+     "bodyMm": "每 měi + အရေအတွက် + နာမ် + 都 ပုံစံဖြင့် ...တိုင်း ဟု အဓိပ္ပာယ်ရသည်။ 我每天都学习。 နေ့တိုင်း သင်ယူတယ်။",
+     "examples": [
+      {
+       "target": "我每天都学习汉语。",
+       "reading": "wǒ měitiān dōu xuéxí Hànyǔ.",
+       "meaningMm": "နေ့တိုင်း တရုတ်စာ သင်ယူတယ်။"
+      },
+      {
+       "target": "每个学生都来了。",
+       "reading": "měi gè xuésheng dōu lái le.",
+       "meaningMm": "ကျောင်းသားတိုင်း လာပြီ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "谁",
+     "reading": "shuí",
+     "meaningMm": "ဘယ်သူ"
+    },
+    {
+     "word": "什么",
+     "reading": "shénme",
+     "meaningMm": "ဘာ"
+    },
+    {
+     "word": "哪儿",
+     "reading": "nǎr",
+     "meaningMm": "ဘယ်မှာ"
+    },
+    {
+     "word": "都",
+     "reading": "dōu",
+     "meaningMm": "အားလုံး"
+    },
+    {
+     "word": "每",
+     "reading": "měi",
+     "meaningMm": "တိုင်း"
+    },
+    {
+     "word": "每天",
+     "reading": "měitiān",
+     "meaningMm": "နေ့တိုင်း"
+    },
+    {
+     "word": "知道",
+     "reading": "zhīdào",
+     "meaningMm": "သိသည်"
+    },
+    {
+     "word": "认识",
+     "reading": "rènshi",
+     "meaningMm": "သိသည်/မိတ်ဆက်"
+    },
+    {
+     "word": "喜欢",
+     "reading": "xǐhuan",
+     "meaningMm": "ကြိုက်သည်"
+    },
+    {
+     "word": "想",
+     "reading": "xiǎng",
+     "meaningMm": "လိုချင်သည်"
+    },
+    {
+     "word": "去",
+     "reading": "qù",
+     "meaningMm": "သွားသည်"
+    },
+    {
+     "word": "吃",
+     "reading": "chī",
+     "meaningMm": "စားသည်"
+    },
+    {
+     "word": "喝",
+     "reading": "hē",
+     "meaningMm": "သောက်သည်"
+    },
+    {
+     "word": "看",
+     "reading": "kàn",
+     "meaningMm": "ကြည့်သည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "你想吃什么？",
+     "reading": "nǐ xiǎng chī shénme?",
+     "meaningMm": "ဘာစားချင်လဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "我什么都喜欢吃。",
+     "reading": "wǒ shénme dōu xǐhuan chī.",
+     "meaningMm": "ဘာမဆို စားရတာ ကြိုက်တယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "他去哪儿了？",
+     "reading": "tā qù nǎr le?",
+     "meaningMm": "သူ ဘယ်သွားတာလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "谁都不知道。",
+     "reading": "shuí dōu bù zhīdào.",
+     "meaningMm": "ဘယ်သူမှ မသိဘူး။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "谁都___知道。 (ဘယ်သူမှ မသိဘူး)",
+     "options": [
+      "没是",
+      "别",
+      "非",
+      "不"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "အထွေထွေငြင်းဆိုပုံမှာ 都 + 不 သုံးသည်။"
+    },
+    {
+     "prompt": "“看” (kàn) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ဘယ်သူ",
+      "ကြည့်သည်",
+      "ဘာ",
+      "ဘယ်မှာ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“看” (kàn) က “ကြည့်သည်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“哪儿” (ဘယ်မှာ) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "shénme",
+      "dōu",
+      "nǎr",
+      "měi"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“哪儿” ကို nǎr ဟု ဖတ်ပြီး “ဘယ်မှာ” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“我哪儿都不想去。” (wǒ nǎr dōu bù xiǎng qù.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "နေ့တိုင်း တရုတ်စာ သင်ယူတယ်။",
+      "ကျောင်းသားတိုင်း လာပြီ။",
+      "ဘယ်သူမဆို သိတယ်။",
+      "ဘယ်နေရာမှ မသွားချင်ဘူး။"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“我哪儿都不想去。” (wǒ nǎr dōu bù xiǎng qù.) က “ဘယ်နေရာမှ မသွားချင်ဘူး။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “我什么都喜欢吃。” (wǒ shénme dōu xǐhuan chī.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ဘာမဆို စားရတာ ကြိုက်တယ်။",
+      "သူ ဘယ်သွားတာလဲ?",
+      "ဘယ်သူမှ မသိဘူး။",
+      "ဘာစားချင်လဲ?"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“我什么都喜欢吃。” (wǒ shénme dōu xǐhuan chī.) က “ဘာမဆို စားရတာ ကြိုက်တယ်။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "universal",
+    "都"
+   ]
+  },
+  {
+   "id": "china-hsk3-14",
+   "track": "china",
+   "unit": "နှိုင်းယှဉ်ခြင်း",
+   "order": 14,
+   "title": "More, Most, Same As",
+   "titleMm": "နှိုင်းယှဉ်ခြင်း 更 / 最 / 跟...一样",
+   "level": "HSK3",
+   "objectivesMm": [
+    "更 ဖြင့် ပို၍၊ 最 ဖြင့် အဆုံး ပြောနိုင်မည်",
+    "跟...一样 ဖြင့် တူညီမှု ပြောနိုင်မည်",
+    "没有...那么 ဖြင့် နှိုင်းယှဉ်နိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "更 နှင့် 最 ပို၍/အဆုံး",
+     "bodyMm": "更 gèng က ပို၍၊ 最 zuì က အဆုံး (အကောင်းဆုံး) ဟု အဓိပ္ပာယ်ရသည်။ 今天更冷了 ဒီနေ့ ပိုအေးလာပြီ၊ 他最高 သူ အရပ်အမြင့်ဆုံး ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "今天更冷了。",
+       "reading": "jīntiān gèng lěng le.",
+       "meaningMm": "ဒီနေ့ ပိုအေးလာပြီ။"
+      },
+      {
+       "target": "他是我们班最高的。",
+       "reading": "tā shì wǒmen bān zuì gāo de.",
+       "meaningMm": "သူ ကျွန်တော်တို့အတန်းမှာ အရပ်အမြင့်ဆုံးပါ။"
+      },
+      {
+       "target": "我最喜欢汉语。",
+       "reading": "wǒ zuì xǐhuan Hànyǔ.",
+       "meaningMm": "တရုတ်စာကို အကြိုက်ဆုံးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "跟...一样 တူညီမှု",
+     "bodyMm": "跟 gēn + လူ/အရာ + 一样 yíyàng က ...နှင့် အတူတူပင် ဟု အဓိပ္ပာယ်ရသည်။ 我跟他一样高。 ကျွန်တော် သူနှင့် အရပ်တူတယ်။",
+     "examples": [
+      {
+       "target": "我跟他一样高。",
+       "reading": "wǒ gēn tā yíyàng gāo.",
+       "meaningMm": "ကျွန်တော် သူနှင့် အရပ်တူတယ်။"
+      },
+      {
+       "target": "这本书跟那本一样贵。",
+       "reading": "zhè běn shū gēn nà běn yíyàng guì.",
+       "meaningMm": "ဒီစာအုပ် ဟိုစာအုပ်နှင့် ဈေးတူတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "没有...那么 ...လောက် မ...ဘူး",
+     "bodyMm": "A 没有 B 那么 + နာမဝိသေသန က A သည် B လောက် မ...ဘူး ဟု အဓိပ္ပာယ်ရသည်။",
+     "examples": [
+      {
+       "target": "我没有他那么高。",
+       "reading": "wǒ méiyǒu tā nàme gāo.",
+       "meaningMm": "ကျွန်တော် သူ့လောက် အရပ်မမြင့်ဘူး။"
+      },
+      {
+       "target": "今天没有昨天那么冷。",
+       "reading": "jīntiān méiyǒu zuótiān nàme lěng.",
+       "meaningMm": "ဒီနေ့ မနေ့ကလောက် မအေးဘူး။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "更",
+     "reading": "gèng",
+     "meaningMm": "ပို၍"
+    },
+    {
+     "word": "最",
+     "reading": "zuì",
+     "meaningMm": "အဆုံး"
+    },
+    {
+     "word": "跟",
+     "reading": "gēn",
+     "meaningMm": "နှင့်"
+    },
+    {
+     "word": "一样",
+     "reading": "yíyàng",
+     "meaningMm": "အတူတူ"
+    },
+    {
+     "word": "那么",
+     "reading": "nàme",
+     "meaningMm": "အဲဒီလောက်"
+    },
+    {
+     "word": "这么",
+     "reading": "zhème",
+     "meaningMm": "ဒီလောက်"
+    },
+    {
+     "word": "班",
+     "reading": "bān",
+     "meaningMm": "အတန်း"
+    },
+    {
+     "word": "高",
+     "reading": "gāo",
+     "meaningMm": "မြင့်သော"
+    },
+    {
+     "word": "矮",
+     "reading": "ǎi",
+     "meaningMm": "နိမ့်သော"
+    },
+    {
+     "word": "胖",
+     "reading": "pàng",
+     "meaningMm": "ဝသော"
+    },
+    {
+     "word": "瘦",
+     "reading": "shòu",
+     "meaningMm": "ပိန်သော"
+    },
+    {
+     "word": "长",
+     "reading": "cháng",
+     "meaningMm": "ရှည်သော"
+    },
+    {
+     "word": "短",
+     "reading": "duǎn",
+     "meaningMm": "တိုသော"
+    },
+    {
+     "word": "新",
+     "reading": "xīn",
+     "meaningMm": "အသစ်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "你们班谁最高？",
+     "reading": "nǐmen bān shuí zuì gāo?",
+     "meaningMm": "အတန်းမှာ ဘယ်သူ အရပ်အမြင့်ဆုံးလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "小明最高。他比我更高。",
+     "reading": "Xiǎomíng zuì gāo. tā bǐ wǒ gèng gāo.",
+     "meaningMm": "Xiaoming အမြင့်ဆုံးပါ။ ကျွန်တော့်ထက် ပိုမြင့်တယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "你跟他一样高吗？",
+     "reading": "nǐ gēn tā yíyàng gāo ma?",
+     "meaningMm": "သူနှင့် အရပ်တူလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "不，我没有他那么高。",
+     "reading": "bù, wǒ méiyǒu tā nàme gāo.",
+     "meaningMm": "မတူဘူး၊ သူ့လောက် မမြင့်ဘူး။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "我___喜欢汉语。 (အကြိုက်ဆုံး)",
+     "options": [
+      "比",
+      "很",
+      "更",
+      "最"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "အဆုံးအဆင့်အတွက် 最 ကို သုံးသည်။"
+    },
+    {
+     "prompt": "“更” (gèng) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "အဆုံး",
+      "နှင့်",
+      "ပို၍",
+      "အတူတူ"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“更” (gèng) က “ပို၍” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“一样” (အတူတူ) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "gēn",
+      "nàme",
+      "zhème",
+      "yíyàng"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“一样” ကို yíyàng ဟု ဖတ်ပြီး “အတူတူ” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“今天更冷了。” (jīntiān gèng lěng le.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ဒီနေ့ ပိုအေးလာပြီ။",
+      "သူ ကျွန်တော်တို့အတန်းမှာ အရပ်အမြင့်ဆုံးပါ။",
+      "တရုတ်စာကို အကြိုက်ဆုံးပါ။",
+      "ကျွန်တော် သူနှင့် အရပ်တူတယ်။"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“今天更冷了。” (jīntiān gèng lěng le.) က “ဒီနေ့ ပိုအေးလာပြီ။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “你跟他一样高吗？” (nǐ gēn tā yíyàng gāo ma?) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "မတူဘူး၊ သူ့လောက် မမြင့်ဘူး။",
+      "သူနှင့် အရပ်တူလား?",
+      "အတန်းမှာ ဘယ်သူ အရပ်အမြင့်ဆုံးလဲ?",
+      "Xiaoming အမြင့်ဆုံးပါ။ ကျွန်တော့်ထက် ပိုမြင့်တယ်။"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“你跟他一样高吗？” (nǐ gēn tā yíyàng gāo ma?) က “သူနှင့် အရပ်တူလား?” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "更",
+    "最",
+    "一样"
+   ]
+  },
+  {
+   "id": "china-hsk3-15",
+   "track": "china",
+   "unit": "နေရာနှင့် ပတ်ဝန်းကျင်",
+   "order": 15,
+   "title": "Near, Far, Around",
+   "titleMm": "နေရာဆက်နွယ်မှု 附近 / 周围 / 对面",
+   "level": "HSK3",
+   "objectivesMm": [
+    "附近 周围 对面 ဖြင့် နေရာဆက်နွယ်မှု ပြောနိုင်မည်",
+    "离...近/远 ပြန်လည်သုံးနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "နေရာစကားလုံးများ",
+     "bodyMm": "附近 fùjìn အနီးအနား၊ 周围 zhōuwéi ပတ်ဝန်းကျင်၊ 对面 duìmiàn မျက်နှာချင်းဆိုင်၊ 旁边 pángbiān ဘေး ဖြစ်သည်။ 学校附近有很多商店。 ကျောင်းအနီးတွင် ဆိုင်များစွာ ရှိသည်။",
+     "examples": [
+      {
+       "target": "学校附近有很多商店。",
+       "reading": "xuéxiào fùjìn yǒu hěn duō shāngdiàn.",
+       "meaningMm": "ကျောင်းအနီးမှာ ဆိုင်များစွာ ရှိတယ်။"
+      },
+      {
+       "target": "银行在饭馆对面。",
+       "reading": "yínháng zài fànguǎn duìmiàn.",
+       "meaningMm": "ဘဏ်က စားသောက်ဆိုင် မျက်နှာချင်းဆိုင်မှာပါ။"
+      },
+      {
+       "target": "公园周围有很多树。",
+       "reading": "gōngyuán zhōuwéi yǒu hěn duō shù.",
+       "meaningMm": "ပန်းခြံပတ်ဝန်းကျင်မှာ သစ်ပင်များစွာ ရှိတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "有 ဖြင့် ရှိခြင်း ဖော်ပြခြင်း",
+     "bodyMm": "နေရာ + 有 + ပစ္စည်း ပုံစံဖြင့် တစ်နေရာတွင် ဘာရှိသည်ကို ပြောသည်။ 桌子上有一本书。 စားပွဲပေါ်တွင် စာအုပ်တစ်အုပ် ရှိသည်။",
+     "examples": [
+      {
+       "target": "桌子上有一本书。",
+       "reading": "zhuōzi shang yǒu yì běn shū.",
+       "meaningMm": "စားပွဲပေါ်မှာ စာအုပ်တစ်အုပ် ရှိတယ်။"
+      },
+      {
+       "target": "前面有一个车站。",
+       "reading": "qiánmiàn yǒu yí gè chēzhàn.",
+       "meaningMm": "ရှေ့မှာ ကားဂိတ်တစ်ခု ရှိတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "是 ဖြင့် နေရာဖော်ပြခြင်း",
+     "bodyMm": "နေရာ + 是 + ပစ္စည်း က အတိအကျနေရာကို ညွှန်ပြသည်။ 前面是学校。 ရှေ့တွင် ကျောင်းဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "前面是学校。",
+       "reading": "qiánmiàn shì xuéxiào.",
+       "meaningMm": "ရှေ့မှာ ကျောင်းပါ။"
+      },
+      {
+       "target": "旁边是医院。",
+       "reading": "pángbiān shì yīyuàn.",
+       "meaningMm": "ဘေးမှာ ဆေးရုံပါ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "附近",
+     "reading": "fùjìn",
+     "meaningMm": "အနီးအနား"
+    },
+    {
+     "word": "周围",
+     "reading": "zhōuwéi",
+     "meaningMm": "ပတ်ဝန်းကျင်"
+    },
+    {
+     "word": "对面",
+     "reading": "duìmiàn",
+     "meaningMm": "မျက်နှာချင်းဆိုင်"
+    },
+    {
+     "word": "旁边",
+     "reading": "pángbiān",
+     "meaningMm": "ဘေး"
+    },
+    {
+     "word": "前面",
+     "reading": "qiánmiàn",
+     "meaningMm": "ရှေ့"
+    },
+    {
+     "word": "后面",
+     "reading": "hòumiàn",
+     "meaningMm": "နောက်"
+    },
+    {
+     "word": "左边",
+     "reading": "zuǒbian",
+     "meaningMm": "ဘယ်ဘက်"
+    },
+    {
+     "word": "右边",
+     "reading": "yòubian",
+     "meaningMm": "ညာဘက်"
+    },
+    {
+     "word": "中间",
+     "reading": "zhōngjiān",
+     "meaningMm": "အလယ်"
+    },
+    {
+     "word": "公园",
+     "reading": "gōngyuán",
+     "meaningMm": "ပန်းခြံ"
+    },
+    {
+     "word": "树",
+     "reading": "shù",
+     "meaningMm": "သစ်ပင်"
+    },
+    {
+     "word": "花",
+     "reading": "huā",
+     "meaningMm": "ပန်း"
+    },
+    {
+     "word": "河",
+     "reading": "hé",
+     "meaningMm": "မြစ်"
+    },
+    {
+     "word": "桥",
+     "reading": "qiáo",
+     "meaningMm": "တံတား"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "学校附近有商店吗？",
+     "reading": "xuéxiào fùjìn yǒu shāngdiàn ma?",
+     "meaningMm": "ကျောင်းအနီးမှာ ဆိုင် ရှိလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "有，学校对面就有一个商店。",
+     "reading": "yǒu, xuéxiào duìmiàn jiù yǒu yí gè shāngdiàn.",
+     "meaningMm": "ရှိတယ်၊ ကျောင်း မျက်နှာချင်းဆိုင်မှာပဲ ဆိုင်တစ်ဆိုင် ရှိတယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "公园在哪儿？",
+     "reading": "gōngyuán zài nǎr?",
+     "meaningMm": "ပန်းခြံ ဘယ်မှာလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "公园在学校后面，离这儿很近。",
+     "reading": "gōngyuán zài xuéxiào hòumiàn, lí zhèr hěn jìn.",
+     "meaningMm": "ပန်းခြံက ကျောင်းနောက်မှာပါ၊ ဒီကနေ အရမ်းနီးတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "银行在饭馆___。 (မျက်နှာချင်းဆိုင်)",
+     "options": [
+      "中间",
+      "对面",
+      "附近",
+      "周围"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "မျက်နှာချင်းဆိုင်အတွက် 对面 သုံးသည်။"
+    },
+    {
+     "prompt": "“周围” (zhōuwéi) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "မျက်နှာချင်းဆိုင်",
+      "ဘေး",
+      "ရှေ့",
+      "ပတ်ဝန်းကျင်"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“周围” (zhōuwéi) က “ပတ်ဝန်းကျင်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“前面” (ရှေ့) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "qiánmiàn",
+      "pángbiān",
+      "hòumiàn",
+      "zuǒbian"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“前面” ကို qiánmiàn ဟု ဖတ်ပြီး “ရှေ့” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“银行在饭馆对面。” (yínháng zài fànguǎn duìmiàn.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ပန်းခြံပတ်ဝန်းကျင်မှာ သစ်ပင်များစွာ ရှိတယ်။",
+      "ဘဏ်က စားသောက်ဆိုင် မျက်နှာချင်းဆိုင်မှာပါ။",
+      "စားပွဲပေါ်မှာ စာအုပ်တစ်အုပ် ရှိတယ်။",
+      "ရှေ့မှာ ကားဂိတ်တစ်ခု ရှိတယ်။"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“银行在饭馆对面。” (yínháng zài fànguǎn duìmiàn.) က “ဘဏ်က စားသောက်ဆိုင် မျက်နှာချင်းဆိုင်မှာပါ။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “公园在学校后面，离这儿很近。” (gōngyuán zài xuéxiào hòumiàn, lí zhèr hěn jìn.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ကျောင်းအနီးမှာ ဆိုင် ရှိလား?",
+      "ရှိတယ်၊ ကျောင်း မျက်နှာချင်းဆိုင်မှာပဲ ဆိုင်တစ်ဆိုင် ရှိတယ်။",
+      "ပန်းခြံက ကျောင်းနောက်မှာပါ၊ ဒီကနေ အရမ်းနီးတယ်။",
+      "ပန်းခြံ ဘယ်မှာလဲ?"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“公园在学校后面，离这儿很近。” (gōngyuán zài xuéxiào hòumiàn, lí zhèr hěn jìn.) က “ပန်းခြံက ကျောင်းနောက်မှာပါ၊ ဒီကနေ အရမ်းနီးတယ်။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "places",
+    "附近",
+    "对面"
+   ]
+  },
+  {
+   "id": "china-hsk3-16",
+   "track": "china",
+   "unit": "ကျောင်းနှင့် အလုပ်ဘဝ",
+   "order": 16,
+   "title": "School and Work Life",
+   "titleMm": "ကျောင်းနှင့် အလုပ်ဘဝ",
+   "level": "HSK3",
+   "objectivesMm": [
+    "စာမေးပွဲ၊ အတန်း၊ အလုပ်အကြောင်း ပြောနိုင်မည်",
+    "参加 / 完成 / 努力 စသည့် ကြိယာများ သုံးနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "ကျောင်းဘဝ",
+     "bodyMm": "考试 kǎoshì စာမေးပွဲ၊ 成绩 chéngjì ရမှတ်၊ 作业 zuòyè အိမ်စာ၊ 课 kè အတန်း/သင်ခန်းစာ၊ 学期 xuéqī စာသင်ကာလ ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "明天有汉语考试。",
+       "reading": "míngtiān yǒu Hànyǔ kǎoshì.",
+       "meaningMm": "မနက်ဖြန် တရုတ်စာ စာမေးပွဲ ရှိတယ်။"
+      },
+      {
+       "target": "他的成绩很好。",
+       "reading": "tā de chéngjì hěn hǎo.",
+       "meaningMm": "သူ့ရမှတ် အရမ်းကောင်းတယ်။"
+      },
+      {
+       "target": "我每天做作业。",
+       "reading": "wǒ měitiān zuò zuòyè.",
+       "meaningMm": "နေ့တိုင်း အိမ်စာ လုပ်တယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အလုပ်ဘဝ",
+     "bodyMm": "公司 ကုမ္ပဏီ၊ 办公室 bàngōngshì ရုံးခန်း၊ 会议 huìyì အစည်းအဝေး၊ 同事 tóngshì လုပ်ဖော်ကိုင်ဖက်၊ 老板 lǎobǎn သူဌေး ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "我在公司工作。",
+       "reading": "wǒ zài gōngsī gōngzuò.",
+       "meaningMm": "ကုမ္ပဏီမှာ အလုပ်လုပ်တယ်။"
+      },
+      {
+       "target": "明天上午有会议。",
+       "reading": "míngtiān shàngwǔ yǒu huìyì.",
+       "meaningMm": "မနက်ဖြန် မနက်ပိုင်း အစည်းအဝေး ရှိတယ်။"
+      },
+      {
+       "target": "我的同事都很友好。",
+       "reading": "wǒ de tóngshì dōu hěn yǒuhǎo.",
+       "meaningMm": "လုပ်ဖော်ကိုင်ဖက်တွေ အားလုံး ခင်မင်တယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "ကြိုးစားမှုနှင့် ရည်မှန်းချက်",
+     "bodyMm": "努力 nǔlì ကြိုးစားသည်၊ 目标 mùbiāo ရည်မှန်းချက်၊ 成功 chénggōng အောင်မြင်သည်၊ 失败 shībài ကျရှုံးသည် ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "只要努力，就能成功。",
+       "reading": "zhǐyào nǔlì, jiù néng chénggōng.",
+       "meaningMm": "ကြိုးစားရုံမျှဖြင့် အောင်မြင်နိုင်မည်။"
+      },
+      {
+       "target": "我的目标是学好汉语。",
+       "reading": "wǒ de mùbiāo shì xué hǎo Hànyǔ.",
+       "meaningMm": "ကျွန်တော့်ရည်မှန်းချက်က တရုတ်စာ ကောင်းကောင်း သင်ယူဖို့ပါ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "考试",
+     "reading": "kǎoshì",
+     "meaningMm": "စာမေးပွဲ"
+    },
+    {
+     "word": "成绩",
+     "reading": "chéngjì",
+     "meaningMm": "ရမှတ်"
+    },
+    {
+     "word": "作业",
+     "reading": "zuòyè",
+     "meaningMm": "အိမ်စာ"
+    },
+    {
+     "word": "学期",
+     "reading": "xuéqī",
+     "meaningMm": "စာသင်ကာလ"
+    },
+    {
+     "word": "公司",
+     "reading": "gōngsī",
+     "meaningMm": "ကုမ္ပဏီ"
+    },
+    {
+     "word": "办公室",
+     "reading": "bàngōngshì",
+     "meaningMm": "ရုံးခန်း"
+    },
+    {
+     "word": "会议",
+     "reading": "huìyì",
+     "meaningMm": "အစည်းအဝေး"
+    },
+    {
+     "word": "同事",
+     "reading": "tóngshì",
+     "meaningMm": "လုပ်ဖော်ကိုင်ဖက်"
+    },
+    {
+     "word": "老板",
+     "reading": "lǎobǎn",
+     "meaningMm": "သူဌေး"
+    },
+    {
+     "word": "努力",
+     "reading": "nǔlì",
+     "meaningMm": "ကြိုးစားသည်"
+    },
+    {
+     "word": "目标",
+     "reading": "mùbiāo",
+     "meaningMm": "ရည်မှန်းချက်"
+    },
+    {
+     "word": "成功",
+     "reading": "chénggōng",
+     "meaningMm": "အောင်မြင်သည်"
+    },
+    {
+     "word": "参加",
+     "reading": "cānjiā",
+     "meaningMm": "ပါဝင်သည်"
+    },
+    {
+     "word": "完成",
+     "reading": "wánchéng",
+     "meaningMm": "ပြီးမြောက်သည်"
+    },
+    {
+     "word": "问题",
+     "reading": "wèntí",
+     "meaningMm": "မေးခွန်း/ပြဿနာ"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "明天有考试，你准备好了吗？",
+     "reading": "míngtiān yǒu kǎoshì, nǐ zhǔnbèi hǎo le ma?",
+     "meaningMm": "မနက်ဖြန် စာမေးပွဲ ရှိတယ်၊ ပြင်ဆင်ပြီးပြီလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "准备好了。我每天都努力学习。",
+     "reading": "zhǔnbèi hǎo le. wǒ měitiān dōu nǔlì xuéxí.",
+     "meaningMm": "ပြင်ဆင်ပြီးပြီ။ နေ့တိုင်း ကြိုးစား သင်ယူတယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "你的目标是什么？",
+     "reading": "nǐ de mùbiāo shì shénme?",
+     "meaningMm": "ရည်မှန်းချက်က ဘာလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "我的目标是去中国学习。",
+     "reading": "wǒ de mùbiāo shì qù Zhōngguó xuéxí.",
+     "meaningMm": "တရုတ်နိုင်ငံ သွားပြီး သင်ယူဖို့ပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "我的___是学好汉语。 (ရည်မှန်းချက်)",
+     "options": [
+      "目标",
+      "成绩",
+      "问题",
+      "会议"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "ရည်မှန်းချက်အတွက် 目标 သုံးသည်။"
+    },
+    {
+     "prompt": "“成绩” (chéngjì) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "ရမှတ်",
+      "အိမ်စာ",
+      "စာသင်ကာလ",
+      "ကုမ္ပဏီ"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“成绩” (chéngjì) က “ရမှတ်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“公司” (ကုမ္ပဏီ) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "xuéqī",
+      "gōngsī",
+      "bàngōngshì",
+      "huìyì"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“公司” ကို gōngsī ဟု ဖတ်ပြီး “ကုမ္ပဏီ” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“明天有汉语考试。” (míngtiān yǒu Hànyǔ kǎoshì.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "သူ့ရမှတ် အရမ်းကောင်းတယ်။",
+      "နေ့တိုင်း အိမ်စာ လုပ်တယ်။",
+      "မနက်ဖြန် တရုတ်စာ စာမေးပွဲ ရှိတယ်။",
+      "ကုမ္ပဏီမှာ အလုပ်လုပ်တယ်။"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“明天有汉语考试。” (míngtiān yǒu Hànyǔ kǎoshì.) က “မနက်ဖြန် တရုတ်စာ စာမေးပွဲ ရှိတယ်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “明天有考试，你准备好了吗？” (míngtiān yǒu kǎoshì, nǐ zhǔnbèi hǎo le ma?) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ပြင်ဆင်ပြီးပြီ။ နေ့တိုင်း ကြိုးစား သင်ယူတယ်။",
+      "ရည်မှန်းချက်က ဘာလဲ?",
+      "တရုတ်နိုင်ငံ သွားပြီး သင်ယူဖို့ပါ။",
+      "မနက်ဖြန် စာမေးပွဲ ရှိတယ်၊ ပြင်ဆင်ပြီးပြီလား?"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“明天有考试，你准备好了吗？” (míngtiān yǒu kǎoshì, nǐ zhǔnbèi hǎo le ma?) က “မနက်ဖြန် စာမေးပွဲ ရှိတယ်၊ ပြင်ဆင်ပြီးပြီလား?” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "school",
+    "work",
+    "goals"
+   ]
+  },
+  {
+   "id": "china-hsk3-17",
+   "track": "china",
+   "unit": "ကျန်းမာရေးနှင့် ပတ်ဝန်းကျင်",
+   "order": 17,
+   "title": "Health and Environment",
+   "titleMm": "ကျန်းမာရေးနှင့် ပတ်ဝန်းကျင်",
+   "level": "HSK3",
+   "objectivesMm": [
+    "ကျန်းမာရေးအလေ့အထများ ပြောနိုင်မည်",
+    "ရာသီဥတုနှင့် ပတ်ဝန်းကျင်အကြောင်း ပြောနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "ကျန်းမာသော အလေ့အထ",
+     "bodyMm": "锻炼 duànliàn လေ့ကျင့်ခန်းလုပ်သည်၊ 休息 အနားယူသည်၊ 睡觉 အိပ်သည်၊ 健康 jiànkāng ကျန်းမာသည် ဖြစ်သည်။ 每天锻炼对身体好。 နေ့တိုင်း လေ့ကျင့်ခန်းလုပ်ခြင်းက ခန္ဓာကိုယ်အတွက် ကောင်းသည်။",
+     "examples": [
+      {
+       "target": "每天锻炼对身体好。",
+       "reading": "měitiān duànliàn duì shēntǐ hǎo.",
+       "meaningMm": "နေ့တိုင်း လေ့ကျင့်ခန်းလုပ်တာ ကျန်းမာရေးအတွက် ကောင်းတယ်။"
+      },
+      {
+       "target": "他身体很健康。",
+       "reading": "tā shēntǐ hěn jiànkāng.",
+       "meaningMm": "သူ ကျန်းမာရေး အရမ်းကောင်းတယ်။"
+      },
+      {
+       "target": "早睡早起对身体好。",
+       "reading": "zǎo shuì zǎo qǐ duì shēntǐ hǎo.",
+       "meaningMm": "စောစောအိပ် စောစောထတာ ကျန်းမာရေးအတွက် ကောင်းတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "ရာသီများ",
+     "bodyMm": "春天 chūntiān နွေဦး၊ 夏天 xiàtiān နွေ၊ 秋天 qiūtiān ဆောင်းဦး၊ 冬天 dōngtiān ဆောင်း ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "春天花很多。",
+       "reading": "chūntiān huā hěn duō.",
+       "meaningMm": "နွေဦးမှာ ပန်းတွေ များတယ်။"
+      },
+      {
+       "target": "冬天很冷，会下雪。",
+       "reading": "dōngtiān hěn lěng, huì xià xuě.",
+       "meaningMm": "ဆောင်းမှာ အရမ်းအေးပြီး နှင်းကျတယ်။"
+      },
+      {
+       "target": "夏天我喜欢游泳。",
+       "reading": "xiàtiān wǒ xǐhuan yóuyǒng.",
+       "meaningMm": "နွေမှာ ရေကူးရတာ ကြိုက်တယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "ပတ်ဝန်းကျင်",
+     "bodyMm": "空气 kōngqì လေထု၊ 环境 huánjìng ပတ်ဝန်းကျင်၊ 干净 သန့်ရှင်းသည် ဖြစ်သည်။ 这儿空气很好。 ဒီမှာ လေထု အရမ်းကောင်းတယ်။",
+     "examples": [
+      {
+       "target": "这儿空气很好。",
+       "reading": "zhèr kōngqì hěn hǎo.",
+       "meaningMm": "ဒီမှာ လေထု အရမ်းကောင်းတယ်။"
+      },
+      {
+       "target": "我们应该保护环境。",
+       "reading": "wǒmen yīnggāi bǎohù huánjìng.",
+       "meaningMm": "ပတ်ဝန်းကျင်ကို ကာကွယ်သင့်တယ်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "锻炼",
+     "reading": "duànliàn",
+     "meaningMm": "လေ့ကျင့်ခန်းလုပ်သည်"
+    },
+    {
+     "word": "健康",
+     "reading": "jiànkāng",
+     "meaningMm": "ကျန်းမာသော"
+    },
+    {
+     "word": "身体",
+     "reading": "shēntǐ",
+     "meaningMm": "ခန္ဓာကိုယ်"
+    },
+    {
+     "word": "春天",
+     "reading": "chūntiān",
+     "meaningMm": "နွေဦး"
+    },
+    {
+     "word": "夏天",
+     "reading": "xiàtiān",
+     "meaningMm": "နွေ"
+    },
+    {
+     "word": "秋天",
+     "reading": "qiūtiān",
+     "meaningMm": "ဆောင်းဦး"
+    },
+    {
+     "word": "冬天",
+     "reading": "dōngtiān",
+     "meaningMm": "ဆောင်း"
+    },
+    {
+     "word": "空气",
+     "reading": "kōngqì",
+     "meaningMm": "လေထု"
+    },
+    {
+     "word": "环境",
+     "reading": "huánjìng",
+     "meaningMm": "ပတ်ဝန်းကျင်"
+    },
+    {
+     "word": "保护",
+     "reading": "bǎohù",
+     "meaningMm": "ကာကွယ်သည်"
+    },
+    {
+     "word": "干净",
+     "reading": "gānjìng",
+     "meaningMm": "သန့်ရှင်းသော"
+    },
+    {
+     "word": "舒服",
+     "reading": "shūfu",
+     "meaningMm": "သက်တောင့်သက်သာ"
+    },
+    {
+     "word": "习惯",
+     "reading": "xíguàn",
+     "meaningMm": "အလေ့အထ"
+    },
+    {
+     "word": "重要",
+     "reading": "zhòngyào",
+     "meaningMm": "အရေးကြီးသော"
+    },
+    {
+     "word": "注意",
+     "reading": "zhùyì",
+     "meaningMm": "သတိပြုသည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "你每天锻炼吗？",
+     "reading": "nǐ měitiān duànliàn ma?",
+     "meaningMm": "နေ့တိုင်း လေ့ကျင့်ခန်း လုပ်လား?"
+    },
+    {
+     "speaker": "B",
+     "target": "是，我每天跑步。锻炼对身体好。",
+     "reading": "shì, wǒ měitiān pǎobù. duànliàn duì shēntǐ hǎo.",
+     "meaningMm": "ဟုတ်တယ်၊ နေ့တိုင်း ပြေးတယ်။ လေ့ကျင့်ခန်းက ကျန်းမာရေးအတွက် ကောင်းတယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "你最喜欢哪个季节？",
+     "reading": "nǐ zuì xǐhuan nǎge jìjié?",
+     "meaningMm": "ဘယ်ရာသီကို အကြိုက်ဆုံးလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "我最喜欢春天。春天天气舒服，花也很多。",
+     "reading": "wǒ zuì xǐhuan chūntiān. chūntiān tiānqì shūfu, huā yě hěn duō.",
+     "meaningMm": "နွေဦးကို အကြိုက်ဆုံးပါ။ ရာသီဥတု သက်တောင့်သက်သာပြီး ပန်းလည်း များတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "锻炼___身体好。 (ကျန်းမာရေးအတွက် ကောင်းတယ်)",
+     "options": [
+      "给",
+      "跟",
+      "把",
+      "对"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "...အတွက် ကောင်းသည်ဟု ပြောရာတွင် 对...好 သုံးသည်။"
+    },
+    {
+     "prompt": "“身体” (shēntǐ) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "နွေဦး",
+      "ခန္ဓာကိုယ်",
+      "နွေ",
+      "ဆောင်းဦး"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“身体” (shēntǐ) က “ခန္ဓာကိုယ်” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“秋天” (ဆောင်းဦး) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "xiàtiān",
+      "dōngtiān",
+      "qiūtiān",
+      "kōngqì"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“秋天” ကို qiūtiān ဟု ဖတ်ပြီး “ဆောင်းဦး” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“他身体很健康。” (tā shēntǐ hěn jiànkāng.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "စောစောအိပ် စောစောထတာ ကျန်းမာရေးအတွက် ကောင်းတယ်။",
+      "နွေဦးမှာ ပန်းတွေ များတယ်။",
+      "ဆောင်းမှာ အရမ်းအေးပြီး နှင်းကျတယ်။",
+      "သူ ကျန်းမာရေး အရမ်းကောင်းတယ်။"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“他身体很健康。” (tā shēntǐ hěn jiànkāng.) က “သူ ကျန်းမာရေး အရမ်းကောင်းတယ်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “是，我每天跑步。锻炼对身体好。” (shì, wǒ měitiān pǎobù. duànliàn duì shēntǐ hǎo.) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "ဟုတ်တယ်၊ နေ့တိုင်း ပြေးတယ်။ လေ့ကျင့်ခန်းက ကျန်းမာရေးအတွက် ကောင်းတယ်။",
+      "ဘယ်ရာသီကို အကြိုက်ဆုံးလဲ?",
+      "နွေဦးကို အကြိုက်ဆုံးပါ။ ရာသီဥတု သက်တောင့်သက်သာပြီး ပန်းလည်း များတယ်။",
+      "နေ့တိုင်း လေ့ကျင့်ခန်း လုပ်လား?"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“是，我每天跑步。锻炼对身体好。” (shì, wǒ měitiān pǎobù. duànliàn duì shēntǐ hǎo.) က “ဟုတ်တယ်၊ နေ့တိုင်း ပြေးတယ်။ လေ့ကျင့်ခန်းက ကျန်းမာရေးအတွက် ကောင်းတယ်။” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "health",
+    "seasons",
+    "environment"
+   ]
+  },
+  {
+   "id": "china-hsk3-18",
+   "track": "china",
+   "unit": "ခရီးနှင့် ယဉ်ကျေးမှု",
+   "order": 18,
+   "title": "Travel, Culture and Writing",
+   "titleMm": "ခရီး၊ ယဉ်ကျေးမှုနှင့် စာရေးလေ့ကျင့်ခန်း",
+   "level": "HSK3",
+   "objectivesMm": [
+    "ခရီးအတွေ့အကြုံ ရေးသားနိုင်မည်",
+    "HSK3 အဓိကပုံစံများ စုစည်းသုံးနိုင်မည်",
+    "စာလုံးအစီအစဉ် မှန်ကန်စွာ ဝါကျရေးနိုင်မည်"
+   ],
+   "sections": [
+    {
+     "headingMm": "ခရီးအကြောင်း ရေးခြင်း",
+     "bodyMm": "ခရီးအကြောင်း ရေးရာတွင် အချိန်၊ နေရာ၊ လုပ်ဆောင်ချက်၊ ခံစားချက် အစဉ်လိုက် ရေးပါ။ 上个星期，我去了北京。北京很大，天气很好。我看了很多有名的地方，玩得很开心。",
+     "examples": [
+      {
+       "target": "上个星期，我去了北京。",
+       "reading": "shàng gè xīngqī, wǒ qù le Běijīng.",
+       "meaningMm": "ပြီးခဲ့တဲ့အပတ်က ပေကျင်း သွားခဲ့တယ်။"
+      },
+      {
+       "target": "我玩得很开心。",
+       "reading": "wǒ wán de hěn kāixīn.",
+       "meaningMm": "အရမ်း ပျော်ခဲ့တယ်။"
+      },
+      {
+       "target": "那儿的人都很热情。",
+       "reading": "nàr de rén dōu hěn rèqíng.",
+       "meaningMm": "အဲဒီက လူတွေ အားလုံး နွေးထွေးကြတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "ယဉ်ကျေးမှု",
+     "bodyMm": "节日 jiérì ပွဲတော်နေ့၊ 文化 wénhuà ယဉ်ကျေးမှု၊ 习惯 xíguàn အလေ့အထ ဖြစ်သည်။ 春节 Chūnjié တရုတ်နှစ်သစ်ကူး ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "春节是中国最重要的节日。",
+       "reading": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì.",
+       "meaningMm": "နှစ်သစ်ကူးက တရုတ်နိုင်ငံ၏ အရေးကြီးဆုံး ပွဲတော်ပါ။"
+      },
+      {
+       "target": "我对中国文化很感兴趣。",
+       "reading": "wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.",
+       "meaningMm": "တရုတ်ယဉ်ကျေးမှုကို အရမ်းစိတ်ဝင်စားတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "HSK3 ပြန်လည်သုံးသပ်",
+     "bodyMm": "အဓိကပုံစံများ- 把 ပစ္စည်းအလေးပေး၊ 被 ခံရမှု၊ 着 အခြေအနေ၊ 地/得 ဖော်ပြချက်၊ ရလဒ်/နိုင်စွမ်းဖြည့်စွက်၊ 如果...就 အခြေအနေ၊ 不但...而且 ထပ်ပေါင်း၊ 更/最 နှိုင်းယှဉ်။ ဤပုံစံများကို ပေါင်းစပ်၍ စာပိုဒ်တို ရေးလေ့ကျင့်ပါ။",
+     "examples": [
+      {
+       "target": "虽然汉语有点儿难，但是只要努力，就能学好。",
+       "reading": "suīrán Hànyǔ yǒudiǎnr nán, dànshì zhǐyào nǔlì, jiù néng xué hǎo.",
+       "meaningMm": "တရုတ်စာ နည်းနည်း ခက်သော်လည်း ကြိုးစားရုံမျှဖြင့် ကောင်းကောင်း သင်ယူနိုင်မည်။"
+      },
+      {
+       "target": "我把作业做完了，终于可以休息了。",
+       "reading": "wǒ bǎ zuòyè zuò wán le, zhōngyú kěyǐ xiūxi le.",
+       "meaningMm": "အိမ်စာ ပြီးအောင် လုပ်ပြီးပြီ၊ နောက်ဆုံးတော့ အနားယူနိုင်ပြီ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "节日",
+     "reading": "jiérì",
+     "meaningMm": "ပွဲတော်နေ့"
+    },
+    {
+     "word": "文化",
+     "reading": "wénhuà",
+     "meaningMm": "ယဉ်ကျေးမှု"
+    },
+    {
+     "word": "春节",
+     "reading": "Chūnjié",
+     "meaningMm": "တရုတ်နှစ်သစ်ကူး"
+    },
+    {
+     "word": "习惯",
+     "reading": "xíguàn",
+     "meaningMm": "အလေ့အထ"
+    },
+    {
+     "word": "有名",
+     "reading": "yǒumíng",
+     "meaningMm": "နာမည်ကြီးသော"
+    },
+    {
+     "word": "开心",
+     "reading": "kāixīn",
+     "meaningMm": "ပျော်ရွှင်သော"
+    },
+    {
+     "word": "热情",
+     "reading": "rèqíng",
+     "meaningMm": "နွေးထွေးသော"
+    },
+    {
+     "word": "重要",
+     "reading": "zhòngyào",
+     "meaningMm": "အရေးကြီးသော"
+    },
+    {
+     "word": "特别",
+     "reading": "tèbié",
+     "meaningMm": "အထူးသဖြင့်"
+    },
+    {
+     "word": "一般",
+     "reading": "yìbān",
+     "meaningMm": "ပုံမှန်အားဖြင့်"
+    },
+    {
+     "word": "其实",
+     "reading": "qíshí",
+     "meaningMm": "အမှန်တကယ်တွင်"
+    },
+    {
+     "word": "当然",
+     "reading": "dāngrán",
+     "meaningMm": "သေချာပေါက်"
+    },
+    {
+     "word": "一定",
+     "reading": "yídìng",
+     "meaningMm": "သေချာပေါက်/မဖြစ်မနေ"
+    },
+    {
+     "word": "可能",
+     "reading": "kěnéng",
+     "meaningMm": "ဖြစ်နိုင်သည်"
+    },
+    {
+     "word": "应该",
+     "reading": "yīnggāi",
+     "meaningMm": "သင့်သည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "你去过中国吗？",
+     "reading": "nǐ qù guo Zhōngguó ma?",
+     "meaningMm": "တရုတ်နိုင်ငံ သွားဖူးလား?"
+    },
+    {
+     "speaker": "B",
+     "target": "去过。我不但看了很多地方，而且吃了好吃的中国菜。",
+     "reading": "qù guo. wǒ búdàn kàn le hěn duō dìfang, érqiě chī le hǎochī de Zhōngguó cài.",
+     "meaningMm": "သွားဖူးတယ်။ နေရာများစွာ ကြည့်ရုံသာမက အရသာရှိသော တရုတ်အစားအစာလည်း စားခဲ့တယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "你最喜欢什么？",
+     "reading": "nǐ zuì xǐhuan shénme?",
+     "meaningMm": "ဘာကို အကြိုက်ဆုံးလဲ?"
+    },
+    {
+     "speaker": "B",
+     "target": "我最喜欢中国文化。",
+     "reading": "wǒ zuì xǐhuan Zhōngguó wénhuà.",
+     "meaningMm": "တရုတ်ယဉ်ကျေးမှုကို အကြိုက်ဆုံးပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "春节是中国___重要的节日。 (အရေးကြီးဆုံး)",
+     "options": [
+      "比",
+      "很",
+      "更",
+      "最"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "အဆုံးအဆင့်အတွက် 最 သုံးသည်။"
+    },
+    {
+     "prompt": "“习惯” (xíguàn) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "နာမည်ကြီးသော",
+      "ပျော်ရွှင်သော",
+      "အလေ့အထ",
+      "နွေးထွေးသော"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "“习惯” (xíguàn) က “အလေ့အထ” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "“热情” (နွေးထွေးသော) ၏ Pinyin အမှန်က ဘာလဲ?",
+     "options": [
+      "kāixīn",
+      "zhòngyào",
+      "tèbié",
+      "rèqíng"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "“热情” ကို rèqíng ဟု ဖတ်ပြီး “နွေးထွေးသော” ဟု အဓိပ္ပာယ်ရသည်။ အသံအမှတ်ကိုပါ မှတ်ပါ။"
+    },
+    {
+     "prompt": "“我对中国文化很感兴趣。” (wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.) ၏ အဓိပ္ပာယ်က ဘာလဲ?",
+     "options": [
+      "တရုတ်ယဉ်ကျေးမှုကို အရမ်းစိတ်ဝင်စားတယ်။",
+      "တရုတ်စာ နည်းနည်း ခက်သော်လည်း ကြိုးစားရုံမျှဖြင့် ကောင်းကောင်း သင်ယူနိုင်မည်။",
+      "အိမ်စာ ပြီးအောင် လုပ်ပြီးပြီ၊ နောက်ဆုံးတော့ အနားယူနိုင်ပြီ။",
+      "ပြီးခဲ့တဲ့အပတ်က ပေကျင်း သွားခဲ့တယ်။"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "“我对中国文化很感兴趣。” (wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.) က “တရုတ်ယဉ်ကျေးမှုကို အရမ်းစိတ်ဝင်စားတယ်။” ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "စကားပြောတွင် “你最喜欢什么？” (nǐ zuì xǐhuan shénme?) က ဘာကို ဆိုလိုသလဲ?",
+     "options": [
+      "တရုတ်ယဉ်ကျေးမှုကို အကြိုက်ဆုံးပါ။",
+      "ဘာကို အကြိုက်ဆုံးလဲ?",
+      "တရုတ်နိုင်ငံ သွားဖူးလား?",
+      "သွားဖူးတယ်။ နေရာများစွာ ကြည့်ရုံသာမက အရသာရှိသော တရုတ်အစားအစာလည်း စားခဲ့တယ်။"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "“你最喜欢什么？” (nǐ zuì xǐhuan shénme?) က “ဘာကို အကြိုက်ဆုံးလဲ?” ဟု ဆိုလိုသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "travel",
+    "culture",
+    "writing",
+    "review"
+   ]
+  }
+ ]
+}

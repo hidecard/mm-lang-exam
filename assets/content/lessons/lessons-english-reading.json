@@ -1,0 +1,1796 @@
+{
+  "packId": "english-lessons-reading",
+  "track": "english",
+  "title": "English Reading Skills Lessons",
+  "lessons": [
+    {
+      "id": "en-reading-01-skimming-scanning",
+      "track": "english",
+      "unit": "Reading Skills",
+      "order": 1,
+      "title": "Reading: Skimming & Scanning",
+      "titleMm": "Reading — အမြန်ဖတ်နည်းများ (skimming/scanning)",
+      "level": "B1",
+      "objectivesMm": [
+        "အဓိကအကြောင်းကို skimming ဖြင့် ရှာတတ်မည်",
+        "အသေးစိတ်ကို scanning ဖြင့် ရှာတတ်မည်",
+        "အချိန်စီမံခန့်ခွဲတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Skimming — အဓိကအကြောင်း အမြန်ဖတ်",
+          "bodyMm": "ခေါင်းစဉ်၊ စာပိုဒ်တိုင်း၏ ပထမစာကြောင်း၊ နောက်ဆုံးစာပိုဒ်ကို ဖတ်၍ စာတစ်ခုလုံး၏ အဓိကအကြောင်းကို ဖမ်းယူပါ။ စကားလုံးတိုင်းကို မဖတ်ပါနှင့် — အချိန်ကုန်ပြီး အဓိကအချက် လွတ်သွားမည်။",
+          "examples": [
+            {
+              "target": "The article mainly discusses the benefits of reading.",
+              "reading": "",
+              "meaningMm": "ဆောင်းပါးသည် စာဖတ်ခြင်း၏ အကျိုးကျေးဇူးများကို အဓိက ဆွေးနွေးသည်။"
+            },
+            {
+              "target": "In general, exercise improves both body and mind.",
+              "reading": "",
+              "meaningMm": "ယေဘုယျအားဖြင့် လေ့ကျင့်ခန်းသည် ခန္ဓာကိုယ်နှင့် စိတ်နှစ်မျိုးလုံးကို တိုးတက်စေသည်။"
+            },
+            {
+              "target": "This passage is about the history of the city.",
+              "reading": "",
+              "meaningMm": "ဤစာပိုဒ်သည် မြို့၏ သမိုင်းအကြောင်း ဖြစ်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Scanning — အသေးစိတ် ရှာဖွေ",
+          "bodyMm": "အမည်၊ နံပါတ်၊ ရက်စွဲကဲ့သို့ အတိအကျအချက်ကို မျက်လုံးဖြင့် အမြန်ရှာပါ။ မေးခွန်းထဲက keyword ၏ synonym ကို စာထဲတွင် ရှာရမည်ကို သတိထားပါ — စာရေးသူသည် စကားလုံးအတိအကျ ပြန်မသုံးဘဲ paraphrase လုပ်ထားတတ်သည်။",
+          "examples": [
+            {
+              "target": "The museum was founded in 1890.",
+              "reading": "",
+              "meaningMm": "ပြတိုက်ကို ၁၈၉၀ တွင် တည်ထောင်ခဲ့သည်။"
+            },
+            {
+              "target": "Tickets cost five dollars for adults.",
+              "reading": "",
+              "meaningMm": "လူကြီးများအတွက် လက်မှတ်သည် ငါးဒေါ်လာ ကျသည်။"
+            },
+            {
+              "target": "The river is 2,170 kilometres long.",
+              "reading": "",
+              "meaningMm": "မြစ်သည် ကီလိုမီတာ ၂,၁၇၀ ရှည်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အချိန်စီမံခန့်ခွဲမှု",
+          "bodyMm": "စာပိုဒ်တစ်ပိုဒ်အတွက် အချိန်သတ်မှတ်ပြီး မဖြေနိုင်သည့်မေးခွန်းကို ကျော်သွား၍ နောက်မှ ပြန်လာပါ။ မေးခွန်းအားလုံးကို အရင်ကြည့်ထားလျှင် ဖတ်နေစဉ် အဖြေများ သတိပြုမိမည်။",
+          "examples": [
+            {
+              "target": "Do not spend too long on one question.",
+              "reading": "",
+              "meaningMm": "မေးခွန်းတစ်ပုဒ်တွင် အချိန်အကြာကြီး မကုန်ပါနှင့်။"
+            },
+            {
+              "target": "Read the questions before the passage.",
+              "reading": "",
+              "meaningMm": "စာပိုဒ်မဖတ်မီ မေးခွန်းများကို ဖတ်ပါ။"
+            },
+            {
+              "target": "Look for synonyms of the key words.",
+              "reading": "",
+              "meaningMm": "အဓိကစကားလုံးများ၏ synonym များကို ရှာပါ။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "skim",
+          "reading": "/skɪm/",
+          "meaningMm": "အမြန်ဖတ်သည်"
+        },
+        {
+          "word": "scan",
+          "reading": "/skæn/",
+          "meaningMm": "ရှာဖွေဖတ်သည်"
+        },
+        {
+          "word": "main idea",
+          "reading": "/meɪn aɪˈdɪə/",
+          "meaningMm": "အဓိကအကြောင်း"
+        },
+        {
+          "word": "detail",
+          "reading": "/ˈdiːteɪl/",
+          "meaningMm": "အသေးစိတ်"
+        },
+        {
+          "word": "passage",
+          "reading": "/ˈpæsɪdʒ/",
+          "meaningMm": "စာပိုဒ်"
+        },
+        {
+          "word": "article",
+          "reading": "/ˈɑːtɪkəl/",
+          "meaningMm": "ဆောင်းပါး"
+        },
+        {
+          "word": "synonym",
+          "reading": "/ˈsɪnənɪm/",
+          "meaningMm": "အဓိပ္ပာယ်တူစကားလုံး"
+        },
+        {
+          "word": "paraphrase",
+          "reading": "/ˈpærəfreɪz/",
+          "meaningMm": "စကားလုံးပြောင်း၍ ပြန်ပြောခြင်း"
+        },
+        {
+          "word": "keyword",
+          "reading": "/ˈkiːwɜːd/",
+          "meaningMm": "အဓိကစကားလုံး"
+        },
+        {
+          "word": "founded",
+          "reading": "/ˈfaʊndɪd/",
+          "meaningMm": "တည်ထောင်ခဲ့သော"
+        },
+        {
+          "word": "benefit",
+          "reading": "/ˈbenɪfɪt/",
+          "meaningMm": "အကျိုးကျေးဇူး"
+        },
+        {
+          "word": "general",
+          "reading": "/ˈdʒenərəl/",
+          "meaningMm": "ယေဘုယျ"
+        },
+        {
+          "word": "specific",
+          "reading": "/spəˈsɪfɪk/",
+          "meaningMm": "အတိအကျ"
+        },
+        {
+          "word": "title",
+          "reading": "/ˈtaɪtəl/",
+          "meaningMm": "ခေါင်းစဉ်"
+        },
+        {
+          "word": "paragraph",
+          "reading": "/ˈpærəɡrɑːf/",
+          "meaningMm": "စာပိုဒ်"
+        },
+        {
+          "word": "manage",
+          "reading": "/ˈmænɪdʒ/",
+          "meaningMm": "စီမံသည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "Skimming helps you find the ___.",
+          "options": [
+            "main idea",
+            "spelling",
+            "exact date",
+            "every detail"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "skimming သည် အဓိကအကြောင်း ရှာရန် ဖြစ်သည်။"
+        },
+        {
+          "prompt": "Scanning is best for finding ___.",
+          "options": [
+            "numbers and names",
+            "grammar",
+            "opinions",
+            "the title"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "scanning သည် နံပါတ်/အမည်ကဲ့သို့ အတိအကျအချက် ရှာရန် ဖြစ်သည်။"
+        },
+        {
+          "prompt": "What does \"skim\" mean?",
+          "options": [
+            "အဓိကအကြောင်း",
+            "အသေးစိတ်",
+            "အမြန်ဖတ်သည်",
+            "ရှာဖွေဖတ်သည်"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"skim\" ၏ အဓိပ္ပာယ်မှာ \"အမြန်ဖတ်သည်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ဆောင်းပါး\"?",
+          "options": [
+            "skim",
+            "article",
+            "main idea",
+            "scan"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"ဆောင်းပါး\" ကို အင်္ဂလိပ်လို \"article\" /ˈɑːtɪkəl/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Look for synonyms of the key words.\"",
+          "options": [
+            "ဤစာပိုဒ်သည် မြို့၏ သမိုင်းအကြောင်း ဖြစ်သည်။",
+            "ဆောင်းပါးသည် စာဖတ်ခြင်း၏ အကျိုးကျေးဇူးများကို အဓိက ဆွေးနွေးသည်။",
+            "ယေဘုယျအားဖြင့် လေ့ကျင့်ခန်းသည် ခန္ဓာကိုယ်နှင့် စိတ်နှစ်မျိုးလုံးကို တိုးတက်စေသည်။",
+            "အဓိကစကားလုံးများ၏ synonym များကို ရှာပါ။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"အဓိကစကားလုံးများ၏ synonym များကို ရှာပါ။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "reading",
+        "skimming",
+        "scanning"
+      ]
+    },
+    {
+      "id": "en-reading-02-true-false-not-given",
+      "track": "english",
+      "unit": "Reading Skills",
+      "order": 2,
+      "title": "Reading: True / False / Not Given",
+      "titleMm": "Reading — True / False / Not Given ခွဲခြားနည်း",
+      "level": "B2",
+      "objectivesMm": [
+        "False နှင့် Not Given ကွာခြားချက် သိမည်",
+        "ကိုယ်ပိုင်အသိဖြင့် မဖြေဘဲ စာထဲကအချက်ဖြင့်သာ ဖြေတတ်မည်",
+        "အလွန်အကျွံ ဖော်ပြသည့်စကားလုံးများ သတိထားတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "အဓိပ္ပာယ် သုံးမျိုး",
+          "bodyMm": "True = စာထဲကအချက်နှင့် ကိုက်ညီ၊ False = စာထဲကအချက်နှင့် ဆန့်ကျင်၊ Not Given = စာထဲတွင် မဖော်ပြထား (မှန်/မှား မသိနိုင်) ဖြစ်သည်။ ကိုယ်သိထားသည့်အချက်ဖြင့် မဖြေရပါ — စာထဲတွင် ပါမပါကိုသာ ကြည့်ပါ။",
+          "examples": [
+            {
+              "target": "The text says the shop opens at nine. (True)",
+              "reading": "",
+              "meaningMm": "ဆိုင်သည် ကိုးနာရီတွင် ဖွင့်သည်ဟု စာတွင် ဖော်ပြထားသည်။"
+            },
+            {
+              "target": "The text says the shop closes at five, so 'closes at six' is False.",
+              "reading": "",
+              "meaningMm": "ငါးနာရီတွင် ပိတ်သည်ဟု ဖော်ပြထားသောကြောင့် 'ခြောက်နာရီတွင် ပိတ်သည်' မှာ False ဖြစ်သည်။"
+            },
+            {
+              "target": "The text does not mention the owner's name. (Not Given)",
+              "reading": "",
+              "meaningMm": "ပိုင်ရှင်အမည်ကို စာတွင် မဖော်ပြထားပါ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အလွန်အကျွံ စကားလုံးများ",
+          "bodyMm": "always, never, all, only, best ကဲ့သို့ အလွန်အကျွံစကားလုံးပါသော ဖော်ပြချက်များသည် False/Not Given ဖြစ်တတ်သည် — စာထဲတွင် usually ဟု ရေးထားလျှင် always ဟု ပြောခြင်းမှာ False ဖြစ်သည်။",
+          "examples": [
+            {
+              "target": "Students usually arrive on time.",
+              "reading": "",
+              "meaningMm": "ကျောင်းသားများသည် ပုံမှန် အချိန်မီ ရောက်ကြသည်။"
+            },
+            {
+              "target": "All of the students passed the exam.",
+              "reading": "",
+              "meaningMm": "ကျောင်းသားအားလုံး စာမေးပွဲ အောင်ခဲ့သည်။"
+            },
+            {
+              "target": "This is the only library in the town.",
+              "reading": "",
+              "meaningMm": "ဒါသည် မြို့တွင် တစ်ခုတည်းသော စာကြည့်တိုက် ဖြစ်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "လုပ်ဆောင်နည်း အဆင့်ဆင့်",
+          "bodyMm": "(၁) ဖော်ပြချက်ကို ဖတ်၍ keyword မှတ်ပါ။ (၂) စာထဲတွင် ထိုအကြောင်း ရှာပါ။ (၃) ကိုက်ညီလျှင် True၊ ဆန့်ကျင်လျှင် False၊ မတွေ့လျှင် Not Given ရွေးပါ။ အစဉ်လိုက် ပါလေ့ရှိသောကြောင့် နောက်ဖော်ပြချက်သည် စာပိုဒ်နောက်ပိုင်းတွင် ရှိမည်။",
+          "examples": [
+            {
+              "target": "According to the passage, prices have risen.",
+              "reading": "",
+              "meaningMm": "စာပိုဒ်အရ စျေးနှုန်းများ တက်လာသည်။"
+            },
+            {
+              "target": "The writer does not give this information.",
+              "reading": "",
+              "meaningMm": "စာရေးသူသည် ဤအချက်အလက်ကို မပေးထားပါ။"
+            },
+            {
+              "target": "This statement contradicts the text.",
+              "reading": "",
+              "meaningMm": "ဤဖော်ပြချက်သည် စာနှင့် ဆန့်ကျင်သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "statement",
+          "reading": "/ˈsteɪtmənt/",
+          "meaningMm": "ဖော်ပြချက်"
+        },
+        {
+          "word": "true",
+          "reading": "/truː/",
+          "meaningMm": "မှန်သော"
+        },
+        {
+          "word": "false",
+          "reading": "/fɔːls/",
+          "meaningMm": "မှားသော"
+        },
+        {
+          "word": "mention",
+          "reading": "/ˈmenʃən/",
+          "meaningMm": "ဖော်ပြသည်"
+        },
+        {
+          "word": "contradict",
+          "reading": "/ˌkɒntrəˈdɪkt/",
+          "meaningMm": "ဆန့်ကျင်သည်"
+        },
+        {
+          "word": "agree",
+          "reading": "/əˈɡriː/",
+          "meaningMm": "ကိုက်ညီသည်"
+        },
+        {
+          "word": "information",
+          "reading": "/ˌɪnfəˈmeɪʃən/",
+          "meaningMm": "အချက်အလက်"
+        },
+        {
+          "word": "always",
+          "reading": "/ˈɔːlweɪz/",
+          "meaningMm": "အမြဲ"
+        },
+        {
+          "word": "usually",
+          "reading": "/ˈjuːʒuəli/",
+          "meaningMm": "ပုံမှန်"
+        },
+        {
+          "word": "only",
+          "reading": "/ˈəʊnli/",
+          "meaningMm": "တစ်ခုတည်း/သာ"
+        },
+        {
+          "word": "according to",
+          "reading": "/əˈkɔːdɪŋ tuː/",
+          "meaningMm": "အရ"
+        },
+        {
+          "word": "writer",
+          "reading": "/ˈraɪtə/",
+          "meaningMm": "စာရေးသူ"
+        },
+        {
+          "word": "opinion",
+          "reading": "/əˈpɪnjən/",
+          "meaningMm": "အမြင်"
+        },
+        {
+          "word": "fact",
+          "reading": "/fækt/",
+          "meaningMm": "အချက်အလက်အမှန်"
+        },
+        {
+          "word": "check",
+          "reading": "/tʃek/",
+          "meaningMm": "စစ်ဆေးသည်"
+        },
+        {
+          "word": "order",
+          "reading": "/ˈɔːdə/",
+          "meaningMm": "အစဉ်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "If the text does not mention something, the answer is ___.",
+          "options": [
+            "False",
+            "Not Given",
+            "True",
+            "Yes"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "မဖော်ပြထားလျှင် Not Given ဖြစ်သည်။"
+        },
+        {
+          "prompt": "Text: 'usually on time'. Statement: 'always on time'. This is ___.",
+          "options": [
+            "True",
+            "correct",
+            "Not Given",
+            "False"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "usually နှင့် always မတူသောကြောင့် False ဖြစ်သည်။"
+        },
+        {
+          "prompt": "What does \"statement\" mean?",
+          "options": [
+            "ဖော်ပြသည်",
+            "ဖော်ပြချက်",
+            "မှန်သော",
+            "မှားသော"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"statement\" ၏ အဓိပ္ပာယ်မှာ \"ဖော်ပြချက်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ကိုက်ညီသည်\"?",
+          "options": [
+            "false",
+            "true",
+            "statement",
+            "agree"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"ကိုက်ညီသည်\" ကို အင်္ဂလိပ်လို \"agree\" /əˈɡriː/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"This statement contradicts the text.\"",
+          "options": [
+            "ငါးနာရီတွင် ပိတ်သည်ဟု ဖော်ပြထားသောကြောင့် 'ခြောက်နာရီတွင် ပိတ်သည်' မှာ False ဖြစ်သည်။",
+            "ဆိုင်သည် ကိုးနာရီတွင် ဖွင့်သည်ဟု စာတွင် ဖော်ပြထားသည်။",
+            "ဤဖော်ပြချက်သည် စာနှင့် ဆန့်ကျင်သည်။",
+            "ပိုင်ရှင်အမည်ကို စာတွင် မဖော်ပြထားပါ။"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ဤဖော်ပြချက်သည် စာနှင့် ဆန့်ကျင်သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "reading",
+        "true false not given"
+      ]
+    },
+    {
+      "id": "en-reading-03-matching-headings",
+      "track": "english",
+      "unit": "Reading Skills",
+      "order": 3,
+      "title": "Reading: Matching Headings",
+      "titleMm": "Reading — စာပိုဒ်ခေါင်းစဉ် တွဲဖက်ခြင်း",
+      "level": "B2",
+      "objectivesMm": [
+        "စာပိုဒ်၏ အဓိကအကြောင်းကို ခေါင်းစဉ်နှင့် တွဲတတ်မည်",
+        "အသေးစိတ်အချက်ဖြင့် လှည့်ဖြားခြင်းကို ရှောင်တတ်မည်",
+        "လွယ်သည့်စာပိုဒ်မှ စတင်တတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "နည်းဗျူဟာ အခြေခံ",
+          "bodyMm": "ခေါင်းစဉ်များသည် စာပိုဒ်အရေအတွက်ထက် ပိုများပြီး အချို့ကို မသုံးရပါ။ စာပိုဒ်တိုင်း၏ ပထမနှင့် နောက်ဆုံးစာကြောင်းကို အထူးဖတ်ပါ — အဓိကအကြောင်းသည် ထိုနေရာများတွင် ပါလေ့ရှိသည်။",
+          "examples": [
+            {
+              "target": "The main idea of the paragraph is the cost of education.",
+              "reading": "",
+              "meaningMm": "စာပိုဒ်၏ အဓိကအကြောင်းမှာ ပညာရေးကုန်ကျစရိတ် ဖြစ်သည်။"
+            },
+            {
+              "target": "This paragraph describes the history of the building.",
+              "reading": "",
+              "meaningMm": "ဤစာပိုဒ်သည် အဆောက်အအုံ၏ သမိုင်းကို ဖော်ပြသည်။"
+            },
+            {
+              "target": "The writer explains the causes of the problem.",
+              "reading": "",
+              "meaningMm": "စာရေးသူသည် ပြဿနာ၏ အကြောင်းရင်းများကို ရှင်းပြသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "လှည့်ဖြားချက်များ",
+          "bodyMm": "စာပိုဒ်ထဲက စကားလုံးတစ်လုံးတည်းကို ကြည့်၍ ခေါင်းစဉ်မရွေးပါနှင့် — ထိုစကားလုံးသည် ဥပမာအသေးစိတ်သာ ဖြစ်နိုင်သည်။ ခေါင်းစဉ်၏ synonym ကို စာပိုဒ်ထဲတွင် ရှာပါ။",
+          "examples": [
+            {
+              "target": "For example, one school in the village has no library.",
+              "reading": "",
+              "meaningMm": "ဥပမာအားဖြင့် ရွာရှိ ကျောင်းတစ်ကျောင်းတွင် စာကြည့်တိုက် မရှိပါ။"
+            },
+            {
+              "target": "In general, technology changes how we learn.",
+              "reading": "",
+              "meaningMm": "ယေဘုယျအားဖြင့် နည်းပညာသည် သင်ယူပုံကို ပြောင်းလဲစေသည်။"
+            },
+            {
+              "target": "However, the main issue is a lack of teachers.",
+              "reading": "",
+              "meaningMm": "သို့သော် အဓိကပြဿနာမှာ ဆရာချို့တဲ့ခြင်း ဖြစ်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "လုပ်ဆောင်နည်း",
+          "bodyMm": "လွယ်သည့်စာပိုဒ်မှ စပြီး သုံးပြီးခေါင်းစဉ်များကို ခြစ်ထုတ်ပါ။ ခက်သည့်စာပိုဒ်ကို နောက်ဆုံးထားပါ။ စာပိုဒ်တစ်ခုလုံးကို ခြုံငုံသည့် ခေါင်းစဉ်ကိုသာ ရွေးပါ။",
+          "examples": [
+            {
+              "target": "Choose the heading that covers the whole paragraph.",
+              "reading": "",
+              "meaningMm": "စာပိုဒ်တစ်ခုလုံးကို ခြုံငုံသည့် ခေါင်းစဉ်ကို ရွေးပါ။"
+            },
+            {
+              "target": "Cross out headings you have already used.",
+              "reading": "",
+              "meaningMm": "သုံးပြီးခေါင်းစဉ်များကို ခြစ်ထုတ်ပါ။"
+            },
+            {
+              "target": "Leave difficult paragraphs until the end.",
+              "reading": "",
+              "meaningMm": "ခက်သည့်စာပိုဒ်များကို အဆုံးထိ ထားပါ။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "heading",
+          "reading": "/ˈhedɪŋ/",
+          "meaningMm": "ခေါင်းစဉ်"
+        },
+        {
+          "word": "paragraph",
+          "reading": "/ˈpærəɡrɑːf/",
+          "meaningMm": "စာပိုဒ်"
+        },
+        {
+          "word": "main idea",
+          "reading": "/meɪn aɪˈdɪə/",
+          "meaningMm": "အဓိကအကြောင်း"
+        },
+        {
+          "word": "detail",
+          "reading": "/ˈdiːteɪl/",
+          "meaningMm": "အသေးစိတ်"
+        },
+        {
+          "word": "describe",
+          "reading": "/dɪˈskraɪb/",
+          "meaningMm": "ဖော်ပြသည်"
+        },
+        {
+          "word": "explain",
+          "reading": "/ɪkˈspleɪn/",
+          "meaningMm": "ရှင်းပြသည်"
+        },
+        {
+          "word": "cause",
+          "reading": "/kɔːz/",
+          "meaningMm": "အကြောင်းရင်း"
+        },
+        {
+          "word": "history",
+          "reading": "/ˈhɪstri/",
+          "meaningMm": "သမိုင်း"
+        },
+        {
+          "word": "cost",
+          "reading": "/kɒst/",
+          "meaningMm": "ကုန်ကျစရိတ်"
+        },
+        {
+          "word": "issue",
+          "reading": "/ˈɪʃuː/",
+          "meaningMm": "ပြဿနာ"
+        },
+        {
+          "word": "lack",
+          "reading": "/læk/",
+          "meaningMm": "ချို့တဲ့မှု"
+        },
+        {
+          "word": "cover",
+          "reading": "/ˈkʌvə/",
+          "meaningMm": "ခြုံငုံသည်"
+        },
+        {
+          "word": "whole",
+          "reading": "/həʊl/",
+          "meaningMm": "တစ်ခုလုံး"
+        },
+        {
+          "word": "example",
+          "reading": "/ɪɡˈzɑːmpəl/",
+          "meaningMm": "ဥပမာ"
+        },
+        {
+          "word": "general",
+          "reading": "/ˈdʒenərəl/",
+          "meaningMm": "ယေဘုယျ"
+        },
+        {
+          "word": "specific",
+          "reading": "/spəˈsɪfɪk/",
+          "meaningMm": "အတိအကျ"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "A heading should cover ___.",
+          "options": [
+            "the title",
+            "the whole paragraph",
+            "one word",
+            "one example"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "ခေါင်းစဉ်သည် စာပိုဒ်တစ်ခုလုံးကို ခြုံငုံရသည်။"
+        },
+        {
+          "prompt": "There are usually ___ headings than paragraphs.",
+          "options": [
+            "fewer",
+            "no",
+            "more",
+            "the same number of"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "ခေါင်းစဉ်အရေအတွက်သည် စာပိုဒ်ထက် ပိုများသည်။"
+        },
+        {
+          "prompt": "What does \"heading\" mean?",
+          "options": [
+            "ခေါင်းစဉ်",
+            "အဓိကအကြောင်း",
+            "အသေးစိတ်",
+            "စာပိုဒ်"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"heading\" ၏ အဓိပ္ပာယ်မှာ \"ခေါင်းစဉ်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ရှင်းပြသည်\"?",
+          "options": [
+            "heading",
+            "explain",
+            "main idea",
+            "paragraph"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"ရှင်းပြသည်\" ကို အင်္ဂလိပ်လို \"explain\" /ɪkˈspleɪn/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Leave difficult paragraphs until the end.\"",
+          "options": [
+            "စာပိုဒ်၏ အဓိကအကြောင်းမှာ ပညာရေးကုန်ကျစရိတ် ဖြစ်သည်။",
+            "စာရေးသူသည် ပြဿနာ၏ အကြောင်းရင်းများကို ရှင်းပြသည်။",
+            "ခက်သည့်စာပိုဒ်များကို အဆုံးထိ ထားပါ။",
+            "ဤစာပိုဒ်သည် အဆောက်အအုံ၏ သမိုင်းကို ဖော်ပြသည်။"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ခက်သည့်စာပိုဒ်များကို အဆုံးထိ ထားပါ။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "reading",
+        "matching headings"
+      ]
+    },
+    {
+      "id": "en-reading-04-reading-multiple-choice-inference",
+      "track": "english",
+      "unit": "Reading Skills",
+      "order": 4,
+      "title": "Reading: Multiple Choice & Inference",
+      "titleMm": "Reading — ရွေးချယ်မေးခွန်းနှင့် ကောက်ချက်ဆွဲခြင်း",
+      "level": "B2",
+      "objectivesMm": [
+        "စာရေးသူ၏ ရည်ရွယ်ချက်/သဘောထားကို ကောက်ချက်ဆွဲတတ်မည်",
+        "ရွေးချယ်စရာများကို ပယ်ထုတ်တတ်မည်",
+        "paraphrase ကို မှတ်မိတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Inference — မပြောဘဲ ဆိုလိုခြင်း",
+          "bodyMm": "စာရေးသူသည် အချက်အလက်ကို တိုက်ရိုက်မပြောဘဲ သွယ်ဝိုက်ဆိုလိုတတ်သည်။ စာထဲက သက်သေအပေါ် အခြေခံ၍ ကောက်ချက်ဆွဲရပြီး ကိုယ်ပိုင်ထင်မြင်ချက်ဖြင့် မဖြေရပါ။ suggest, imply, indicate စကားလုံးများ မေးခွန်းတွင် ပါလေ့ရှိသည်။",
+          "examples": [
+            {
+              "target": "The writer suggests that the policy has failed.",
+              "reading": "",
+              "meaningMm": "မူဝါဒ မအောင်မြင်ဟု စာရေးသူ သွယ်ဝိုက်ဆိုလိုသည်။"
+            },
+            {
+              "target": "This implies that demand is increasing.",
+              "reading": "",
+              "meaningMm": "ဝယ်လိုအား တိုးလာနေကြောင်း ဒါက ဆိုလိုသည်။"
+            },
+            {
+              "target": "The tone of the article is critical.",
+              "reading": "",
+              "meaningMm": "ဆောင်းပါး၏ လေသံသည် ဝေဖန်သည့် သဘော ဖြစ်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "ရွေးချယ်စရာ ပယ်ထုတ်နည်း",
+          "bodyMm": "စာထဲတွင် မပါသည့်အဖြေ၊ တစ်စိတ်တစ်ပိုင်းမှန်သည့်အဖြေ၊ အလွန်အကျွံဖော်ပြသည့်အဖြေများကို ပယ်ထုတ်ပါ။ မှန်သည့်အဖြေသည် စာထဲကအချက်၏ paraphrase ဖြစ်လေ့ရှိသည်။",
+          "examples": [
+            {
+              "target": "Which of the following is true according to the text?",
+              "reading": "",
+              "meaningMm": "စာအရ အောက်ပါတို့အနက် မည်သည်က မှန်သနည်း။"
+            },
+            {
+              "target": "The author's main purpose is to warn readers.",
+              "reading": "",
+              "meaningMm": "စာရေးသူ၏ အဓိကရည်ရွယ်ချက်မှာ စာဖတ်သူများကို သတိပေးရန် ဖြစ်သည်။"
+            },
+            {
+              "target": "Only one option matches the information given.",
+              "reading": "",
+              "meaningMm": "ရွေးချယ်စရာတစ်ခုသာ ပေးထားသည့်အချက်နှင့် ကိုက်ညီသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "သဘောထား စကားလုံးများ",
+          "bodyMm": "positive/negative/neutral, critical, optimistic, concerned စသည့် စကားလုံးများဖြင့် စာရေးသူ၏ သဘောထားကို ဖော်ပြသည်။ unfortunately, surprisingly, clearly စသည့် adverb များက သဘောထားကို ပြသည်။",
+          "examples": [
+            {
+              "target": "Unfortunately, the plan did not succeed.",
+              "reading": "",
+              "meaningMm": "ကံမကောင်းစွာဖြင့် အစီအစဉ် မအောင်မြင်ခဲ့ပါ။"
+            },
+            {
+              "target": "The writer is optimistic about the future.",
+              "reading": "",
+              "meaningMm": "စာရေးသူသည် အနာဂတ်အပေါ် အကောင်းမြင်သည်။"
+            },
+            {
+              "target": "Scientists are concerned about rising temperatures.",
+              "reading": "",
+              "meaningMm": "သိပ္ပံပညာရှင်များသည် အပူချိန်တိုးလာမှုအပေါ် စိုးရိမ်ကြသည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "infer",
+          "reading": "/ɪnˈfɜː/",
+          "meaningMm": "ကောက်ချက်ဆွဲသည်"
+        },
+        {
+          "word": "imply",
+          "reading": "/ɪmˈplaɪ/",
+          "meaningMm": "သွယ်ဝိုက်ဆိုလိုသည်"
+        },
+        {
+          "word": "suggest",
+          "reading": "/səˈdʒest/",
+          "meaningMm": "သွယ်ဝိုက်ဖော်ပြသည်"
+        },
+        {
+          "word": "purpose",
+          "reading": "/ˈpɜːpəs/",
+          "meaningMm": "ရည်ရွယ်ချက်"
+        },
+        {
+          "word": "attitude",
+          "reading": "/ˈætɪtjuːd/",
+          "meaningMm": "သဘောထား"
+        },
+        {
+          "word": "tone",
+          "reading": "/təʊn/",
+          "meaningMm": "လေသံ"
+        },
+        {
+          "word": "critical",
+          "reading": "/ˈkrɪtɪkəl/",
+          "meaningMm": "ဝေဖန်သော"
+        },
+        {
+          "word": "optimistic",
+          "reading": "/ˌɒptɪˈmɪstɪk/",
+          "meaningMm": "အကောင်းမြင်သော"
+        },
+        {
+          "word": "concerned",
+          "reading": "/kənˈsɜːnd/",
+          "meaningMm": "စိုးရိမ်သော"
+        },
+        {
+          "word": "option",
+          "reading": "/ˈɒpʃən/",
+          "meaningMm": "ရွေးချယ်စရာ"
+        },
+        {
+          "word": "match",
+          "reading": "/mætʃ/",
+          "meaningMm": "ကိုက်ညီသည်"
+        },
+        {
+          "word": "evidence",
+          "reading": "/ˈevɪdəns/",
+          "meaningMm": "သက်သေ"
+        },
+        {
+          "word": "author",
+          "reading": "/ˈɔːθə/",
+          "meaningMm": "စာရေးသူ"
+        },
+        {
+          "word": "warn",
+          "reading": "/wɔːn/",
+          "meaningMm": "သတိပေးသည်"
+        },
+        {
+          "word": "demand",
+          "reading": "/dɪˈmɑːnd/",
+          "meaningMm": "ဝယ်လိုအား"
+        },
+        {
+          "word": "policy",
+          "reading": "/ˈpɒləsi/",
+          "meaningMm": "မူဝါဒ"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "Inference means understanding what the writer ___.",
+          "options": [
+            "spells",
+            "implies indirectly",
+            "repeats",
+            "says directly"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "inference သည် သွယ်ဝိုက်ဆိုလိုချက်ကို နားလည်ခြင်း ဖြစ်သည်။"
+        },
+        {
+          "prompt": "The correct option is usually a ___ of the text.",
+          "options": [
+            "opposite",
+            "title",
+            "paraphrase",
+            "copy"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "မှန်သည့်အဖြေသည် စာထဲကအချက်၏ paraphrase ဖြစ်လေ့ရှိသည်။"
+        },
+        {
+          "prompt": "What does \"infer\" mean?",
+          "options": [
+            "ကောက်ချက်ဆွဲသည်",
+            "ရည်ရွယ်ချက်",
+            "သွယ်ဝိုက်ဆိုလိုသည်",
+            "သွယ်ဝိုက်ဖော်ပြသည်"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"infer\" ၏ အဓိပ္ပာယ်မှာ \"ကောက်ချက်ဆွဲသည်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"လေသံ\"?",
+          "options": [
+            "imply",
+            "infer",
+            "suggest",
+            "tone"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"လေသံ\" ကို အင်္ဂလိပ်လို \"tone\" /təʊn/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Scientists are concerned about rising temperatures.\"",
+          "options": [
+            "ဆောင်းပါး၏ လေသံသည် ဝေဖန်သည့် သဘော ဖြစ်သည်။",
+            "သိပ္ပံပညာရှင်များသည် အပူချိန်တိုးလာမှုအပေါ် စိုးရိမ်ကြသည်။",
+            "ဝယ်လိုအား တိုးလာနေကြောင်း ဒါက ဆိုလိုသည်။",
+            "မူဝါဒ မအောင်မြင်ဟု စာရေးသူ သွယ်ဝိုက်ဆိုလိုသည်။"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"သိပ္ပံပညာရှင်များသည် အပူချိန်တိုးလာမှုအပေါ် စိုးရိမ်ကြသည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "reading",
+        "inference",
+        "multiple choice"
+      ]
+    },
+    {
+      "id": "en-reading-05-summary-completion",
+      "track": "english",
+      "unit": "Reading Skills",
+      "order": 5,
+      "title": "Reading: Summary & Sentence Completion",
+      "titleMm": "Reading — အကျဉ်းချုပ်နှင့် ဝါကျဖြည့်ခြင်း",
+      "level": "B1",
+      "objectivesMm": [
+        "စာလုံးအရေအတွက် စည်းမျဉ်း လိုက်နာတတ်မည်",
+        "ဂရမ်မာအရ အဖြေအမျိုးအစား ခန့်မှန်းတတ်မည်",
+        "အစဉ်လိုက် အဖြေရှာတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "စည်းမျဉ်းနှင့် ခန့်မှန်းခြင်း",
+          "bodyMm": "'ONE WORD ONLY' / 'NO MORE THAN TWO WORDS' စည်းမျဉ်းကို လိုက်နာပါ။ ကွက်လပ်ရှေ့/နောက်စကားလုံးများကို ကြည့်၍ noun/verb/adjective လိုအပ်သလား ခန့်မှန်းပါ။ အဖြေသည် စာထဲက စကားလုံးအတိအကျ ဖြစ်လေ့ရှိပြီး စာလုံးပေါင်း တိကျရမည်။",
+          "examples": [
+            {
+              "target": "The city is famous for its ancient temples.",
+              "reading": "",
+              "meaningMm": "မြို့သည် ရှေးဟောင်းဘုရားများအတွက် နာမည်ကြီးသည်။"
+            },
+            {
+              "target": "Students must submit their work by Friday.",
+              "reading": "",
+              "meaningMm": "ကျောင်းသားများသည် သောကြာနေ့အမီ အလုပ် တင်ရမည်။"
+            },
+            {
+              "target": "The new law will reduce air pollution.",
+              "reading": "",
+              "meaningMm": "ဥပဒေအသစ်သည် လေထုညစ်ညမ်းမှုကို လျှော့ချမည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အစဉ်လိုက် ရှာနည်း",
+          "bodyMm": "Summary completion ၏ အဖြေများသည် စာပိုဒ်အစဉ်အတိုင်း ပါလေ့ရှိသည်။ Summary ကို အရင်ဖတ်၍ အကြောင်းအရာကို နားလည်ပြီးမှ စာပိုဒ်ထဲတွင် အစဉ်လိုက် ရှာပါ။",
+          "examples": [
+            {
+              "target": "First, the seeds are planted in spring.",
+              "reading": "",
+              "meaningMm": "ပထမ မျိုးစေ့များကို နွေဦးတွင် စိုက်သည်။"
+            },
+            {
+              "target": "Then, the plants are watered regularly.",
+              "reading": "",
+              "meaningMm": "ထို့နောက် အပင်များကို ပုံမှန် ရေလောင်းသည်။"
+            },
+            {
+              "target": "Finally, the crop is harvested in autumn.",
+              "reading": "",
+              "meaningMm": "နောက်ဆုံးတွင် ဆောင်းဦး၌ သီးနှံ ရိတ်သိမ်းသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "စာလုံးပေါင်းနှင့် ပုံစံ",
+          "bodyMm": "အဖြေကို ကူးရေးရာတွင် singular/plural ပုံစံကို စာထဲကအတိုင်း ထားပါ။ hyphen ပါသော စကားလုံးကို တစ်လုံးအဖြစ် ရေတွက်လေ့ရှိသည်။ အဖြေရေးပြီးလျှင် ဝါကျတစ်ခုလုံး ဂရမ်မာမှန်သလား ပြန်ဖတ်ပါ။",
+          "examples": [
+            {
+              "target": "Check that your answer fits the grammar of the sentence.",
+              "reading": "",
+              "meaningMm": "အဖြေသည် ဝါကျ၏ ဂရမ်မာနှင့် ကိုက်ညီသလား စစ်ပါ။"
+            },
+            {
+              "target": "Copy the word exactly as it appears in the text.",
+              "reading": "",
+              "meaningMm": "စာထဲတွင် ပေါ်သည့်အတိုင်း စကားလုံးကို အတိအကျ ကူးရေးပါ။"
+            },
+            {
+              "target": "Do not change the form of the word.",
+              "reading": "",
+              "meaningMm": "စကားလုံး၏ ပုံစံကို မပြောင်းပါနှင့်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "summary",
+          "reading": "/ˈsʌməri/",
+          "meaningMm": "အကျဉ်းချုပ်"
+        },
+        {
+          "word": "complete",
+          "reading": "/kəmˈpliːt/",
+          "meaningMm": "ဖြည့်စွက်သည်"
+        },
+        {
+          "word": "gap",
+          "reading": "/ɡæp/",
+          "meaningMm": "ကွက်လပ်"
+        },
+        {
+          "word": "ancient",
+          "reading": "/ˈeɪnʃənt/",
+          "meaningMm": "ရှေးဟောင်း"
+        },
+        {
+          "word": "famous",
+          "reading": "/ˈfeɪməs/",
+          "meaningMm": "နာမည်ကြီးသော"
+        },
+        {
+          "word": "submit",
+          "reading": "/səˈmɪt/",
+          "meaningMm": "တင်သွင်းသည်"
+        },
+        {
+          "word": "reduce",
+          "reading": "/rɪˈdjuːs/",
+          "meaningMm": "လျှော့ချသည်"
+        },
+        {
+          "word": "plant",
+          "reading": "/plɑːnt/",
+          "meaningMm": "စိုက်သည်"
+        },
+        {
+          "word": "harvest",
+          "reading": "/ˈhɑːvɪst/",
+          "meaningMm": "ရိတ်သိမ်းသည်"
+        },
+        {
+          "word": "crop",
+          "reading": "/krɒp/",
+          "meaningMm": "သီးနှံ"
+        },
+        {
+          "word": "exactly",
+          "reading": "/ɪɡˈzæktli/",
+          "meaningMm": "အတိအကျ"
+        },
+        {
+          "word": "form",
+          "reading": "/fɔːm/",
+          "meaningMm": "ပုံစံ"
+        },
+        {
+          "word": "grammar",
+          "reading": "/ˈɡræmə/",
+          "meaningMm": "သဒ္ဒါ"
+        },
+        {
+          "word": "order",
+          "reading": "/ˈɔːdə/",
+          "meaningMm": "အစဉ်"
+        },
+        {
+          "word": "predict",
+          "reading": "/prɪˈdɪkt/",
+          "meaningMm": "ခန့်မှန်းသည်"
+        },
+        {
+          "word": "spelling",
+          "reading": "/ˈspelɪŋ/",
+          "meaningMm": "စာလုံးပေါင်း"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "If the instruction says 'ONE WORD ONLY', you must write ___.",
+          "options": [
+            "two words",
+            "one word",
+            "a phrase",
+            "any number"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "စကားလုံးတစ်လုံးသာ ရေးရသည်။"
+        },
+        {
+          "prompt": "Answers in summary completion usually appear ___ in the text.",
+          "options": [
+            "twice",
+            "nowhere",
+            "backwards",
+            "in order"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "အဖြေများသည် အစဉ်လိုက် ပါလေ့ရှိသည်။"
+        },
+        {
+          "prompt": "What does \"summary\" mean?",
+          "options": [
+            "အကျဉ်းချုပ်",
+            "ကွက်လပ်",
+            "ဖြည့်စွက်သည်",
+            "ရှေးဟောင်း"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"summary\" ၏ အဓိပ္ပာယ်မှာ \"အကျဉ်းချုပ်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"တင်သွင်းသည်\"?",
+          "options": [
+            "submit",
+            "complete",
+            "gap",
+            "summary"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"တင်သွင်းသည်\" ကို အင်္ဂလိပ်လို \"submit\" /səˈmɪt/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Do not change the form of the word.\"",
+          "options": [
+            "ဥပဒေအသစ်သည် လေထုညစ်ညမ်းမှုကို လျှော့ချမည်။",
+            "ကျောင်းသားများသည် သောကြာနေ့အမီ အလုပ် တင်ရမည်။",
+            "စကားလုံး၏ ပုံစံကို မပြောင်းပါနှင့်။",
+            "မြို့သည် ရှေးဟောင်းဘုရားများအတွက် နာမည်ကြီးသည်။"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"စကားလုံး၏ ပုံစံကို မပြောင်းပါနှင့်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "reading",
+        "summary completion"
+      ]
+    },
+    {
+      "id": "en-reading-06-toeic-reading-email-notice",
+      "track": "english",
+      "unit": "Reading Skills",
+      "order": 6,
+      "title": "Reading: TOEIC Emails, Notices & Advertisements",
+      "titleMm": "Reading — TOEIC အီးမေးလ်၊ ကြေညာချက်နှင့် ကြော်ငြာ",
+      "level": "B1",
+      "objectivesMm": [
+        "အီးမေးလ်၏ ရည်ရွယ်ချက်ကို သိတတ်မည်",
+        "ကြေညာချက်/ကြော်ငြာမှ အချက်ရှာတတ်မည်",
+        "အလုပ်ခွင်စကားလုံးများ သိမည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "အီးမေးလ် ဖတ်နည်း",
+          "bodyMm": "ခေါင်းစဉ် (subject) နှင့် ပထမစာကြောင်းတွင် ရည်ရွယ်ချက် ပါလေ့ရှိသည် — I am writing to... ပုံစံကို ရှာပါ။ မည်သူက မည်သူ့ထံ ပို့သလဲ၊ ဘာတောင်းဆိုသလဲ၊ နောက်ခြေလှမ်း ဘာလဲ မှတ်ပါ။",
+          "examples": [
+            {
+              "target": "I am writing to confirm our meeting on Monday.",
+              "reading": "",
+              "meaningMm": "တနင်္လာနေ့ အစည်းအဝေးကို အတည်ပြုရန် ရေးသားလိုက်ပါသည်။"
+            },
+            {
+              "target": "Please let me know if you have any questions.",
+              "reading": "",
+              "meaningMm": "မေးခွန်းရှိလျှင် အကြောင်းကြားပေးပါ။"
+            },
+            {
+              "target": "I look forward to hearing from you.",
+              "reading": "",
+              "meaningMm": "သင့်ထံမှ သတင်းကြားရရန် မျှော်လင့်ပါသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "ကြေညာချက်နှင့် ကြော်ငြာ",
+          "bodyMm": "နေရာ၊ အချိန်၊ စျေးနှုန်း၊ အထူးကမ်းလှမ်းချက်များကို scanning ဖြင့် ရှာပါ။ ကြော်ငြာတွင် အခမဲ့ဟု ပြောသော်လည်း စည်းကမ်းချက်များ (conditions) ပါတတ်သောကြောင့် အသေးစာလုံးများကို ဖတ်ပါ။",
+          "examples": [
+            {
+              "target": "The workshop will be held on 15 June at the city hall.",
+              "reading": "",
+              "meaningMm": "အလုပ်ရုံဆွေးနွေးပွဲကို ဇွန် ၁၅ ရက် မြို့တော်ခန်းမတွင် ကျင်းပမည်။"
+            },
+            {
+              "target": "Buy one, get one free this weekend only.",
+              "reading": "",
+              "meaningMm": "ဒီရက်သတ္တပတ်အဆုံးတွင်သာ တစ်ခုဝယ် တစ်ခုအခမဲ့ ရမည်။"
+            },
+            {
+              "target": "Registration closes on Friday.",
+              "reading": "",
+              "meaningMm": "စာရင်းသွင်းခြင်းသည် သောကြာနေ့တွင် ပိတ်မည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အလုပ်ခွင် စကားလုံးများ",
+          "bodyMm": "attached (ပူးတွဲပါ), deadline, schedule, available, require, inform, request စသည်တို့သည် TOEIC အီးမေးလ်များတွင် အလွန်အသုံးများသည်။ Please find attached... သည် ပူးတွဲဖိုင် ပါသည်ဟု ဆိုလိုသည်။",
+          "examples": [
+            {
+              "target": "Please find the report attached to this email.",
+              "reading": "",
+              "meaningMm": "အစီရင်ခံစာကို ဤအီးမေးလ်တွင် ပူးတွဲထားပါသည်။"
+            },
+            {
+              "target": "All staff are required to attend the training.",
+              "reading": "",
+              "meaningMm": "ဝန်ထမ်းအားလုံး သင်တန်း တက်ရောက်ရန် လိုအပ်သည်။"
+            },
+            {
+              "target": "We would like to inform you of a change in schedule.",
+              "reading": "",
+              "meaningMm": "အချိန်ဇယား ပြောင်းလဲမှုအကြောင်း အကြောင်းကြားလိုပါသည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "email",
+          "reading": "/ˈiːmeɪl/",
+          "meaningMm": "အီးမေးလ်"
+        },
+        {
+          "word": "subject",
+          "reading": "/ˈsʌbdʒɪkt/",
+          "meaningMm": "ခေါင်းစဉ်"
+        },
+        {
+          "word": "confirm",
+          "reading": "/kənˈfɜːm/",
+          "meaningMm": "အတည်ပြုသည်"
+        },
+        {
+          "word": "attached",
+          "reading": "/əˈtætʃt/",
+          "meaningMm": "ပူးတွဲပါသော"
+        },
+        {
+          "word": "notice",
+          "reading": "/ˈnəʊtɪs/",
+          "meaningMm": "ကြေညာချက်"
+        },
+        {
+          "word": "advertisement",
+          "reading": "/ədˈvɜːtɪsmənt/",
+          "meaningMm": "ကြော်ငြာ"
+        },
+        {
+          "word": "offer",
+          "reading": "/ˈɒfə/",
+          "meaningMm": "ကမ်းလှမ်းချက်"
+        },
+        {
+          "word": "register",
+          "reading": "/ˈredʒɪstə/",
+          "meaningMm": "စာရင်းသွင်းသည်"
+        },
+        {
+          "word": "require",
+          "reading": "/rɪˈkwaɪə/",
+          "meaningMm": "လိုအပ်သည်"
+        },
+        {
+          "word": "inform",
+          "reading": "/ɪnˈfɔːm/",
+          "meaningMm": "အကြောင်းကြားသည်"
+        },
+        {
+          "word": "request",
+          "reading": "/rɪˈkwest/",
+          "meaningMm": "တောင်းဆိုမှု"
+        },
+        {
+          "word": "schedule",
+          "reading": "/ˈʃedjuːl/",
+          "meaningMm": "အချိန်ဇယား"
+        },
+        {
+          "word": "available",
+          "reading": "/əˈveɪləbəl/",
+          "meaningMm": "ရရှိနိုင်သော"
+        },
+        {
+          "word": "staff",
+          "reading": "/stɑːf/",
+          "meaningMm": "ဝန်ထမ်းများ"
+        },
+        {
+          "word": "attend",
+          "reading": "/əˈtend/",
+          "meaningMm": "တက်ရောက်သည်"
+        },
+        {
+          "word": "purpose",
+          "reading": "/ˈpɜːpəs/",
+          "meaningMm": "ရည်ရွယ်ချက်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "'Please find attached' means ___.",
+          "options": [
+            "please search",
+            "the email is lost",
+            "a file is included with the email",
+            "please attach yourself"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "ပူးတွဲဖိုင် ပါသည်ဟု ဆိုလိုသည်။"
+        },
+        {
+          "prompt": "The purpose of an email is often in the ___ line and first sentence.",
+          "options": [
+            "subject",
+            "last",
+            "date",
+            "signature"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "ခေါင်းစဉ်နှင့် ပထမစာကြောင်းတွင် ရည်ရွယ်ချက် ပါလေ့ရှိသည်။"
+        },
+        {
+          "prompt": "What does \"email\" mean?",
+          "options": [
+            "ခေါင်းစဉ်",
+            "အတည်ပြုသည်",
+            "အီးမေးလ်",
+            "ပူးတွဲပါသော"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"email\" ၏ အဓိပ္ပာယ်မှာ \"အီးမေးလ်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ကြော်ငြာ\"?",
+          "options": [
+            "confirm",
+            "subject",
+            "advertisement",
+            "email"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"ကြော်ငြာ\" ကို အင်္ဂလိပ်လို \"advertisement\" /ədˈvɜːtɪsmənt/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"We would like to inform you of a change in schedule.\"",
+          "options": [
+            "မေးခွန်းရှိလျှင် အကြောင်းကြားပေးပါ။",
+            "အချိန်ဇယား ပြောင်းလဲမှုအကြောင်း အကြောင်းကြားလိုပါသည်။",
+            "တနင်္လာနေ့ အစည်းအဝေးကို အတည်ပြုရန် ရေးသားလိုက်ပါသည်။",
+            "သင့်ထံမှ သတင်းကြားရရန် မျှော်လင့်ပါသည်။"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"အချိန်ဇယား ပြောင်းလဲမှုအကြောင်း အကြောင်းကြားလိုပါသည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "reading",
+        "toeic",
+        "email"
+      ]
+    },
+    {
+      "id": "en-reading-07-toeic-reading-double-passage",
+      "track": "english",
+      "unit": "Reading Skills",
+      "order": 7,
+      "title": "Reading: TOEIC Double & Triple Passages",
+      "titleMm": "Reading — TOEIC စာပိုဒ်နှစ်ခု/သုံးခု ပေါင်းမေးခွန်း",
+      "level": "B2",
+      "objectivesMm": [
+        "စာပိုဒ်နှစ်ခုမှ အချက်များကို ပေါင်းစပ်ဖြေတတ်မည်",
+        "အချိန်စီမံ၍ ဖတ်တတ်မည်",
+        "အချက်အလက် ဆက်စပ်မှုကို ရှာတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "ပေါင်းစပ်ဖြေနည်း",
+          "bodyMm": "မေးခွန်းအချို့သည် စာပိုဒ်နှစ်ခုလုံးမှ အချက်များကို ပေါင်းစပ်ရသည် — ဥပမာ ကြော်ငြာထဲက စျေးနှုန်းနှင့် အီးမေးလ်ထဲက လျှော့စျေးကို ပေါင်း၍ စုစုပေါင်းတွက်ရသည်။ မေးခွန်းများကို အရင်ဖတ်၍ ဘာရှာရမည်ကို သိထားပါ။",
+          "examples": [
+            {
+              "target": "The total cost includes delivery.",
+              "reading": "",
+              "meaningMm": "စုစုပေါင်းကုန်ကျစရိတ်တွင် ပို့ဆောင်ခ ပါဝင်သည်။"
+            },
+            {
+              "target": "According to both documents, the event is on Saturday.",
+              "reading": "",
+              "meaningMm": "စာရွက်စာတမ်းနှစ်ခုလုံးအရ ပွဲသည် စနေနေ့တွင် ဖြစ်သည်။"
+            },
+            {
+              "target": "The discount applies to orders over one hundred dollars.",
+              "reading": "",
+              "meaningMm": "ဒေါ်လာတစ်ရာကျော် မှာယူမှုများအတွက် လျှော့စျေး သက်ရောက်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အချိန်စီမံမှု",
+          "bodyMm": "TOEIC Reading တွင် အချိန်ဖိအားကြီးသည်။ လွယ်သည့်မေးခွန်းများကို အရင်ဖြေပြီး ခက်သည့်မေးခွန်းတွင် အချိန်အကြာကြီး မကုန်ပါနှင့်။ အဖြေမသိလျှင် ခန့်မှန်းဖြေပါ — အမှတ်လျှော့ခြင်း မရှိပါ။",
+          "examples": [
+            {
+              "target": "Answer the easy questions first.",
+              "reading": "",
+              "meaningMm": "လွယ်သည့်မေးခွန်းများကို အရင် ဖြေပါ။"
+            },
+            {
+              "target": "Do not leave any question blank.",
+              "reading": "",
+              "meaningMm": "မေးခွန်းတစ်ခုမျှ အလွတ်မထားပါနှင့်။"
+            },
+            {
+              "target": "Check the time regularly while you work.",
+              "reading": "",
+              "meaningMm": "အလုပ်လုပ်နေစဉ် အချိန်ကို ပုံမှန် စစ်ပါ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "ဆက်စပ်အချက် ရှာနည်း",
+          "bodyMm": "အမည်၊ ရက်စွဲ၊ နံပါတ်တူညီမှုများက စာပိုဒ်များကို ဆက်သွယ်ပေးသည်။ ဤအချက်များကို ဝိုင်းထား/မှတ်ထားလျှင် ပေါင်းစပ်မေးခွန်းကို မြန်မြန် ဖြေနိုင်မည်။",
+          "examples": [
+            {
+              "target": "The same order number appears in both emails.",
+              "reading": "",
+              "meaningMm": "မှာယူမှုနံပါတ်တူသည် အီးမေးလ်နှစ်ခုလုံးတွင် ပါဝင်သည်။"
+            },
+            {
+              "target": "Her name is mentioned in the advertisement and the letter.",
+              "reading": "",
+              "meaningMm": "သူမအမည်ကို ကြော်ငြာနှင့် စာတွင် ဖော်ပြထားသည်။"
+            },
+            {
+              "target": "The date in the notice matches the date in the email.",
+              "reading": "",
+              "meaningMm": "ကြေညာချက်ထဲက ရက်စွဲသည် အီးမေးလ်ထဲက ရက်စွဲနှင့် ကိုက်ညီသည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "document",
+          "reading": "/ˈdɒkjəmənt/",
+          "meaningMm": "စာရွက်စာတမ်း"
+        },
+        {
+          "word": "total",
+          "reading": "/ˈtəʊtəl/",
+          "meaningMm": "စုစုပေါင်း"
+        },
+        {
+          "word": "include",
+          "reading": "/ɪnˈkluːd/",
+          "meaningMm": "ပါဝင်သည်"
+        },
+        {
+          "word": "delivery",
+          "reading": "/dɪˈlɪvəri/",
+          "meaningMm": "ပို့ဆောင်ခြင်း"
+        },
+        {
+          "word": "discount",
+          "reading": "/ˈdɪskaʊnt/",
+          "meaningMm": "လျှော့စျေး"
+        },
+        {
+          "word": "apply",
+          "reading": "/əˈplaɪ/",
+          "meaningMm": "သက်ရောက်သည်"
+        },
+        {
+          "word": "order",
+          "reading": "/ˈɔːdə/",
+          "meaningMm": "မှာယူမှု"
+        },
+        {
+          "word": "mention",
+          "reading": "/ˈmenʃən/",
+          "meaningMm": "ဖော်ပြသည်"
+        },
+        {
+          "word": "match",
+          "reading": "/mætʃ/",
+          "meaningMm": "ကိုက်ညီသည်"
+        },
+        {
+          "word": "blank",
+          "reading": "/blæŋk/",
+          "meaningMm": "အလွတ်"
+        },
+        {
+          "word": "guess",
+          "reading": "/ɡes/",
+          "meaningMm": "ခန့်မှန်းဖြေသည်"
+        },
+        {
+          "word": "regularly",
+          "reading": "/ˈreɡjələli/",
+          "meaningMm": "ပုံမှန်"
+        },
+        {
+          "word": "combine",
+          "reading": "/kəmˈbaɪn/",
+          "meaningMm": "ပေါင်းစပ်သည်"
+        },
+        {
+          "word": "information",
+          "reading": "/ˌɪnfəˈmeɪʃən/",
+          "meaningMm": "အချက်အလက်"
+        },
+        {
+          "word": "both",
+          "reading": "/bəʊθ/",
+          "meaningMm": "နှစ်ခုလုံး"
+        },
+        {
+          "word": "event",
+          "reading": "/ɪˈvent/",
+          "meaningMm": "ပွဲ"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "Some questions need information from ___.",
+          "options": [
+            "both passages",
+            "your opinion",
+            "the title",
+            "one word"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "စာပိုဒ်နှစ်ခုလုံးမှ အချက်များကို ပေါင်းစပ်ရသည်။"
+        },
+        {
+          "prompt": "If you do not know an answer in TOEIC, you should ___.",
+          "options": [
+            "stop",
+            "guess",
+            "ask",
+            "leave it blank"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "အမှတ်လျှော့ခြင်း မရှိသောကြောင့် ခန့်မှန်းဖြေရသည်။"
+        },
+        {
+          "prompt": "What does \"document\" mean?",
+          "options": [
+            "စုစုပေါင်း",
+            "ပို့ဆောင်ခြင်း",
+            "စာရွက်စာတမ်း",
+            "ပါဝင်သည်"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"document\" ၏ အဓိပ္ပာယ်မှာ \"စာရွက်စာတမ်း\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"သက်ရောက်သည်\"?",
+          "options": [
+            "document",
+            "apply",
+            "include",
+            "total"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"သက်ရောက်သည်\" ကို အင်္ဂလိပ်လို \"apply\" /əˈplaɪ/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"The date in the notice matches the date in the email.\"",
+          "options": [
+            "ကြေညာချက်ထဲက ရက်စွဲသည် အီးမေးလ်ထဲက ရက်စွဲနှင့် ကိုက်ညီသည်။",
+            "စုစုပေါင်းကုန်ကျစရိတ်တွင် ပို့ဆောင်ခ ပါဝင်သည်။",
+            "ဒေါ်လာတစ်ရာကျော် မှာယူမှုများအတွက် လျှော့စျေး သက်ရောက်သည်။",
+            "စာရွက်စာတမ်းနှစ်ခုလုံးအရ ပွဲသည် စနေနေ့တွင် ဖြစ်သည်။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ကြေညာချက်ထဲက ရက်စွဲသည် အီးမေးလ်ထဲက ရက်စွဲနှင့် ကိုက်ညီသည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "reading",
+        "toeic",
+        "double passage"
+      ]
+    },
+    {
+      "id": "en-reading-08-det-reading-vocab",
+      "track": "english",
+      "unit": "Reading Skills",
+      "order": 8,
+      "title": "Reading: DET-Style Read & Complete, Vocabulary",
+      "titleMm": "Reading — DET ပုံစံ ဖတ်ဖြည့်ခြင်းနှင့် ဝေါဟာရ",
+      "level": "B2",
+      "objectivesMm": [
+        "စာပိုဒ်ကွက်လပ်တွင် သင့်တော်သည့်စကားလုံး ဖြည့်တတ်မည်",
+        "စကားလုံးအဓိပ္ပာယ်ကို context မှ ခန့်မှန်းတတ်မည်",
+        "word family ပုံစံများ သိမည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Read and complete နည်းဗျူဟာ",
+          "bodyMm": "ကွက်လပ်ပါသော စာပိုဒ်တွင် စကားလုံး၏ အစစာလုံးများ ပေးထားတတ်သည်။ ဝါကျ၏ အဓိပ္ပာယ်နှင့် ဂရမ်မာနှစ်မျိုးလုံးနှင့် ကိုက်ညီသည့်စကားလုံးကို စဉ်းစားပါ။ စာပိုဒ်တစ်ခုလုံးကို အရင်ဖတ်လျှင် အကြောင်းအရာကို သိပြီး ဖြည့်ရလွယ်မည်။",
+          "examples": [
+            {
+              "target": "The library is a quiet place to study.",
+              "reading": "",
+              "meaningMm": "စာကြည့်တိုက်သည် လေ့လာရန် တိတ်ဆိတ်သောနေရာ ဖြစ်သည်။"
+            },
+            {
+              "target": "Regular practice improves your pronunciation.",
+              "reading": "",
+              "meaningMm": "ပုံမှန်လေ့ကျင့်ခြင်းသည် အသံထွက်ကို တိုးတက်စေသည်။"
+            },
+            {
+              "target": "She was nervous before the interview.",
+              "reading": "",
+              "meaningMm": "အင်တာဗျူးမတိုင်မီ သူမ စိတ်လှုပ်ရှားနေသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Context မှ အဓိပ္ပာယ်ခန့်မှန်းခြင်း",
+          "bodyMm": "မသိသည့်စကားလုံးတွေ့လျှင် ပတ်ဝန်းကျင်စာကြောင်းကို ကြည့်ပါ — ဥပမာ၊ ဆန့်ကျင်ဘက်၊ ရှင်းပြချက်များ ပါတတ်သည်။ စကားလုံး၏ အစ/အဆုံးပိုင်း (prefix/suffix) ကလည်း အဓိပ္ပာယ်ကို ပြသည် — un- = မဟုတ်၊ -less = မရှိ၊ re- = ပြန်။",
+          "examples": [
+            {
+              "target": "The instructions were unclear, so nobody understood.",
+              "reading": "",
+              "meaningMm": "ညွှန်ကြားချက်များ မရှင်းလင်းသောကြောင့် မည်သူမျှ နားမလည်ခဲ့ပါ။"
+            },
+            {
+              "target": "He rewrote the essay to improve it.",
+              "reading": "",
+              "meaningMm": "တိုးတက်စေရန် သူ စာစီစာကုံးကို ပြန်ရေးခဲ့သည်။"
+            },
+            {
+              "target": "The task was effortless for an experienced worker.",
+              "reading": "",
+              "meaningMm": "အတွေ့အကြုံရှိသော အလုပ်သမားအတွက် အလုပ်သည် လွယ်ကူခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Word family",
+          "bodyMm": "စကားလုံးတစ်လုံး၏ noun/verb/adjective/adverb ပုံစံများကို လေ့လာပါ — decide/decision/decisive, succeed/success/successful/successfully. ကွက်လပ်ဖြည့်ရာတွင် ပုံစံမှန်ကို ရွေးရသည်။",
+          "examples": [
+            {
+              "target": "Her decision surprised everyone.",
+              "reading": "",
+              "meaningMm": "သူမ၏ ဆုံးဖြတ်ချက်သည် လူတိုင်းကို အံ့အားသင့်စေခဲ့သည်။"
+            },
+            {
+              "target": "He successfully completed the course.",
+              "reading": "",
+              "meaningMm": "သူ သင်တန်းကို အောင်မြင်စွာ ပြီးမြောက်ခဲ့သည်။"
+            },
+            {
+              "target": "This is an important development.",
+              "reading": "",
+              "meaningMm": "ဒါသည် အရေးကြီးသော ဖွံ့ဖြိုးတိုးတက်မှု ဖြစ်သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "complete",
+          "reading": "/kəmˈpliːt/",
+          "meaningMm": "ဖြည့်စွက်သည်"
+        },
+        {
+          "word": "context",
+          "reading": "/ˈkɒntekst/",
+          "meaningMm": "အကြောင်းအရာပတ်ဝန်းကျင်"
+        },
+        {
+          "word": "prefix",
+          "reading": "/ˈpriːfɪks/",
+          "meaningMm": "စကားလုံးအစပိုင်း"
+        },
+        {
+          "word": "suffix",
+          "reading": "/ˈsʌfɪks/",
+          "meaningMm": "စကားလုံးအဆုံးပိုင်း"
+        },
+        {
+          "word": "nervous",
+          "reading": "/ˈnɜːvəs/",
+          "meaningMm": "စိတ်လှုပ်ရှားသော"
+        },
+        {
+          "word": "pronunciation",
+          "reading": "/prəˌnʌnsiˈeɪʃən/",
+          "meaningMm": "အသံထွက်"
+        },
+        {
+          "word": "practice",
+          "reading": "/ˈpræktɪs/",
+          "meaningMm": "လေ့ကျင့်ခြင်း"
+        },
+        {
+          "word": "improve",
+          "reading": "/ɪmˈpruːv/",
+          "meaningMm": "တိုးတက်စေသည်"
+        },
+        {
+          "word": "decision",
+          "reading": "/dɪˈsɪʒən/",
+          "meaningMm": "ဆုံးဖြတ်ချက်"
+        },
+        {
+          "word": "success",
+          "reading": "/səkˈses/",
+          "meaningMm": "အောင်မြင်မှု"
+        },
+        {
+          "word": "development",
+          "reading": "/dɪˈveləpmənt/",
+          "meaningMm": "ဖွံ့ဖြိုးတိုးတက်မှု"
+        },
+        {
+          "word": "unclear",
+          "reading": "/ʌnˈklɪə/",
+          "meaningMm": "မရှင်းလင်းသော"
+        },
+        {
+          "word": "rewrite",
+          "reading": "/ˌriːˈraɪt/",
+          "meaningMm": "ပြန်ရေးသည်"
+        },
+        {
+          "word": "experienced",
+          "reading": "/ɪkˈspɪəriənst/",
+          "meaningMm": "အတွေ့အကြုံရှိသော"
+        },
+        {
+          "word": "meaning",
+          "reading": "/ˈmiːnɪŋ/",
+          "meaningMm": "အဓိပ္ပာယ်"
+        },
+        {
+          "word": "guess",
+          "reading": "/ɡes/",
+          "meaningMm": "ခန့်မှန်းသည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "The prefix 'un-' usually means ___.",
+          "options": [
+            "again",
+            "before",
+            "very",
+            "not"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "un- သည် 'မဟုတ်' အဓိပ္ပာယ် ဖြစ်သည်။"
+        },
+        {
+          "prompt": "'She made a ___' needs the noun form of decide.",
+          "options": [
+            "decide",
+            "decides",
+            "decisive",
+            "decision"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "a နောက်တွင် noun 'decision' လိုအပ်သည်။"
+        },
+        {
+          "prompt": "What does \"complete\" mean?",
+          "options": [
+            "ဖြည့်စွက်သည်",
+            "စကားလုံးအစပိုင်း",
+            "အကြောင်းအရာပတ်ဝန်းကျင်",
+            "စကားလုံးအဆုံးပိုင်း"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"complete\" ၏ အဓိပ္ပာယ်မှာ \"ဖြည့်စွက်သည်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"အသံထွက်\"?",
+          "options": [
+            "pronunciation",
+            "complete",
+            "context",
+            "prefix"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"အသံထွက်\" ကို အင်္ဂလိပ်လို \"pronunciation\" /prəˌnʌnsiˈeɪʃən/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"This is an important development.\"",
+          "options": [
+            "ပုံမှန်လေ့ကျင့်ခြင်းသည် အသံထွက်ကို တိုးတက်စေသည်။",
+            "စာကြည့်တိုက်သည် လေ့လာရန် တိတ်ဆိတ်သောနေရာ ဖြစ်သည်။",
+            "အင်တာဗျူးမတိုင်မီ သူမ စိတ်လှုပ်ရှားနေသည်။",
+            "ဒါသည် အရေးကြီးသော ဖွံ့ဖြိုးတိုးတက်မှု ဖြစ်သည်။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ဒါသည် အရေးကြီးသော ဖွံ့ဖြိုးတိုးတက်မှု ဖြစ်သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "reading",
+        "det",
+        "vocabulary"
+      ]
+    }
+  ]
+}

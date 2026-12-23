@@ -1,0 +1,4893 @@
+{
+  "packId": "english-lessons-grammar",
+  "track": "english",
+  "title": "English Grammar Lessons",
+  "lessons": [
+    {
+      "id": "en-grammar-01-present-simple-continuous",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 1,
+      "title": "Present Simple & Present Continuous",
+      "titleMm": "Present Simple နှင့် Present Continuous",
+      "level": "A2",
+      "objectivesMm": [
+        "အလေ့အထ/အမှန်တရားအတွက် Present Simple သုံးတတ်မည်",
+        "ယခုဖြစ်နေဆဲ/ယာယီအခြေအနေအတွက် Present Continuous သုံးတတ်မည်",
+        "he/she/it တွင် -s ထည့်ရန် မမေ့တော့မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Present Simple — ပုံသေနည်း",
+          "bodyMm": "Subject + base verb ဖြစ်ပြီး he/she/it ဆိုလျှင် verb တွင် -s/-es ထည့်ရသည်။ နေ့တိုင်းလုပ်သည့်အလေ့အထ၊ အချိန်ဇယား၊ အမြဲမှန်သည့်အချက်များအတွက် သုံးသည်။ always/usually/every day စသည့် signal word များ မကြာခဏ ပါတတ်သည်။ မြန်မာဘာသာတွင် verb မပြောင်းသောကြောင့် -s ကျန်ခဲ့တတ်သည်ကို သတိထားပါ။",
+          "examples": [
+            {
+              "target": "She works in a bank every day.",
+              "reading": "",
+              "meaningMm": "သူမသည် နေ့တိုင်း ဘဏ်တစ်ခုတွင် အလုပ်လုပ်သည်။"
+            },
+            {
+              "target": "Water boils at 100 degrees Celsius.",
+              "reading": "",
+              "meaningMm": "ရေသည် ၁၀၀ ဒီဂရီ စင်တီဂရိတ်တွင် ဆူသည်။"
+            },
+            {
+              "target": "The train leaves at six in the morning.",
+              "reading": "",
+              "meaningMm": "ရထားသည် မနက် ခြောက်နာရီတွင် ထွက်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Present Continuous — ယခုဖြစ်နေဆဲ",
+          "bodyMm": "am/is/are + verb-ing ပုံစံဖြစ်သည်။ ပြောနေသည့်အချိန်တွင် ဖြစ်နေဆဲ၊ ယာယီပြောင်းလဲနေဆဲ၊ စီစဉ်ထားပြီးသား အနာဂတ်အစီအစဉ်များအတွက် သုံးသည်။ now, at the moment, this week စသည့် စကားလုံးများ signal ဖြစ်သည်။",
+          "examples": [
+            {
+              "target": "I am studying English at the moment.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော် ယခု အင်္ဂလိပ်စာ လေ့လာနေသည်။"
+            },
+            {
+              "target": "They are building a new school this year.",
+              "reading": "",
+              "meaningMm": "သူတို့သည် ဒီနှစ် ကျောင်းအသစ် ဆောက်နေကြသည်။"
+            },
+            {
+              "target": "We are meeting the manager tomorrow.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော်တို့ မနက်ဖြန် မန်နေဂျာနှင့် တွေ့မည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Stative verbs — -ing မသုံးရသည့် verb များ",
+          "bodyMm": "know, like, love, want, need, believe, understand စသည့် စိတ်အခြေအနေ/ပိုင်ဆိုင်မှုပြသည့် verb များကို ပုံမှန်အားဖြင့် Continuous တွင် မသုံးပါ။ 'I am knowing' ဟု မပြောဘဲ 'I know' ဟု ပြောရသည်။ သို့သော် think ကို 'စဉ်းစားနေသည်' အဓိပ္ပာယ်ဖြင့် Continuous သုံးနိုင်သည်။",
+          "examples": [
+            {
+              "target": "I need your help today.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော် ဒီနေ့ သင့်အကူအညီ လိုအပ်သည်။"
+            },
+            {
+              "target": "She likes spicy food.",
+              "reading": "",
+              "meaningMm": "သူမသည် စပ်သည့်အစားအစာကို ကြိုက်သည်။"
+            },
+            {
+              "target": "I am thinking about your offer.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော် သင့်ကမ်းလှမ်းမှုအကြောင်း စဉ်းစားနေသည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "habit",
+          "reading": "/ˈhæbɪt/",
+          "meaningMm": "အလေ့အထ"
+        },
+        {
+          "word": "routine",
+          "reading": "/ruːˈtiːn/",
+          "meaningMm": "နေ့စဉ်လုပ်ရိုး"
+        },
+        {
+          "word": "usually",
+          "reading": "/ˈjuːʒuəli/",
+          "meaningMm": "ပုံမှန်အားဖြင့်"
+        },
+        {
+          "word": "temporary",
+          "reading": "/ˈtempərəri/",
+          "meaningMm": "ယာယီ"
+        },
+        {
+          "word": "permanent",
+          "reading": "/ˈpɜːmənənt/",
+          "meaningMm": "အမြဲတမ်း"
+        },
+        {
+          "word": "schedule",
+          "reading": "/ˈʃedjuːl/",
+          "meaningMm": "အချိန်ဇယား"
+        },
+        {
+          "word": "arrange",
+          "reading": "/əˈreɪndʒ/",
+          "meaningMm": "စီစဉ်သည်"
+        },
+        {
+          "word": "currently",
+          "reading": "/ˈkʌrəntli/",
+          "meaningMm": "လက်ရှိတွင်"
+        },
+        {
+          "word": "belong",
+          "reading": "/bɪˈlɒŋ/",
+          "meaningMm": "ပိုင်ဆိုင်သည်/ဆိုင်သည်"
+        },
+        {
+          "word": "realise",
+          "reading": "/ˈrɪəlaɪz/",
+          "meaningMm": "သဘောပေါက်သည်"
+        },
+        {
+          "word": "signal",
+          "reading": "/ˈsɪɡnəl/",
+          "meaningMm": "အချက်ပြစကားလုံး"
+        },
+        {
+          "word": "form",
+          "reading": "/fɔːm/",
+          "meaningMm": "ပုံစံ"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "She is work every day.",
+            "She work every day.",
+            "She working every day.",
+            "She works every day."
+          ],
+          "answerIndex": 3,
+          "explanationMm": "he/she/it နှင့် Present Simple တွင် verb ၌ -s ထည့်ရသည်။"
+        },
+        {
+          "prompt": "I ___ the answer now.",
+          "options": [
+            "knows",
+            "am knowing",
+            "know",
+            "knowing"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "know သည် stative verb ဖြစ်သောကြောင့် Continuous မသုံးပါ။"
+        },
+        {
+          "prompt": "What does \"habit\" mean?",
+          "options": [
+            "ယာယီ",
+            "နေ့စဉ်လုပ်ရိုး",
+            "ပုံမှန်အားဖြင့်",
+            "အလေ့အထ"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"habit\" ၏ အဓိပ္ပာယ်မှာ \"အလေ့အထ\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"အချိန်ဇယား\"?",
+          "options": [
+            "habit",
+            "routine",
+            "usually",
+            "schedule"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"အချိန်ဇယား\" ကို အင်္ဂလိပ်လို \"schedule\" /ˈʃedjuːl/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"I am thinking about your offer.\"",
+          "options": [
+            "ရထားသည် မနက် ခြောက်နာရီတွင် ထွက်သည်။",
+            "သူမသည် နေ့တိုင်း ဘဏ်တစ်ခုတွင် အလုပ်လုပ်သည်။",
+            "ကျွန်တော် သင့်ကမ်းလှမ်းမှုအကြောင်း စဉ်းစားနေသည်။",
+            "ရေသည် ၁၀၀ ဒီဂရီ စင်တီဂရိတ်တွင် ဆူသည်။"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ကျွန်တော် သင့်ကမ်းလှမ်းမှုအကြောင်း စဉ်းစားနေသည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "present simple",
+        "present continuous",
+        "stative verbs"
+      ]
+    },
+    {
+      "id": "en-grammar-02-past-simple-continuous",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 2,
+      "title": "Past Simple & Past Continuous",
+      "titleMm": "Past Simple နှင့် Past Continuous",
+      "level": "A2",
+      "objectivesMm": [
+        "ပြီးဆုံးခဲ့သည့် အတိတ်ဖြစ်ရပ်ကို Past Simple ဖြင့် ပြောတတ်မည်",
+        "အတိတ်အချိန်တစ်ခုတွင် ဖြစ်နေဆဲကို Past Continuous ဖြင့် ဖော်ပြတတ်မည်",
+        "when/while ဖြင့် ဖြစ်ရပ်နှစ်ခု ဆက်တတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Past Simple — ပြီးခဲ့သည့်ဖြစ်ရပ်",
+          "bodyMm": "Regular verb တွင် -ed ထည့်ပြီး irregular verb များမှာ go→went, see→saw ကဲ့သို့ ပုံစံပြောင်းသည်။ yesterday, last week, in 2020 စသည့် အတိတ်အချိန်အတိအကျနှင့် သုံးသည်။ မေးခွန်း/အငြင်းတွင် did သုံးပြီး main verb ကို base form ပြန်ထားရသည် — 'Did you went?' မဟုတ်ပါ။",
+          "examples": [
+            {
+              "target": "We visited Bagan last year.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော်တို့ မနှစ်က ပုဂံကို သွားရောက်ခဲ့သည်။"
+            },
+            {
+              "target": "Did you see the film yesterday?",
+              "reading": "",
+              "meaningMm": "မနေ့က ရုပ်ရှင် ကြည့်ခဲ့သလား။"
+            },
+            {
+              "target": "She did not come to class.",
+              "reading": "",
+              "meaningMm": "သူမ အတန်းသို့ မလာခဲ့ပါ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Past Continuous — အတိတ်တွင် ဖြစ်နေဆဲ",
+          "bodyMm": "was/were + verb-ing ဖြစ်သည်။ အတိတ်အချိန်တစ်ခုတွင် ဆက်ဖြစ်နေခဲ့သည့် နောက်ခံဖြစ်ရပ်ကို ဖော်ပြသည်။ ဇာတ်လမ်းပြောရာတွင် အခြေအနေကို ပုံဖော်ပေးသည်။",
+          "examples": [
+            {
+              "target": "At eight last night, I was cooking dinner.",
+              "reading": "",
+              "meaningMm": "မနေ့ည ရှစ်နာရီတွင် ကျွန်တော် ညစာ ချက်နေခဲ့သည်။"
+            },
+            {
+              "target": "It was raining heavily.",
+              "reading": "",
+              "meaningMm": "မိုးအကြီးအကျယ် ရွာနေခဲ့သည်။"
+            },
+            {
+              "target": "They were waiting outside.",
+              "reading": "",
+              "meaningMm": "သူတို့ အပြင်တွင် စောင့်နေခဲ့ကြသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "when / while ဆက်နည်း",
+          "bodyMm": "ကြာရှည်ဖြစ်ရပ် (Continuous) ကို တိုတောင်းဖြစ်ရပ် (Simple) က ဖြတ်ဝင်သည့်ပုံစံ အသုံးများသည်။ while နောက်တွင် Continuous၊ when နောက်တွင် Simple ထားလေ့ရှိသော်လည်း နှစ်မျိုးလုံး ဖြစ်နိုင်သည်။ အဓိပ္ပာယ်ကို ကြည့်ပြီး ရွေးပါ။",
+          "examples": [
+            {
+              "target": "While I was walking home, it started to rain.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော် အိမ်သို့ လမ်းလျှောက်နေစဉ် မိုးစရွာခဲ့သည်။"
+            },
+            {
+              "target": "The phone rang when she was sleeping.",
+              "reading": "",
+              "meaningMm": "သူမ အိပ်နေစဉ် ဖုန်းမြည်ခဲ့သည်။"
+            },
+            {
+              "target": "He fell while he was running.",
+              "reading": "",
+              "meaningMm": "သူ ပြေးနေစဉ် လဲကျခဲ့သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "yesterday",
+          "reading": "/ˈjestədeɪ/",
+          "meaningMm": "မနေ့က"
+        },
+        {
+          "word": "suddenly",
+          "reading": "/ˈsʌdənli/",
+          "meaningMm": "ရုတ်တရက်"
+        },
+        {
+          "word": "while",
+          "reading": "/waɪl/",
+          "meaningMm": "နေစဉ်တွင်"
+        },
+        {
+          "word": "background",
+          "reading": "/ˈbækɡraʊnd/",
+          "meaningMm": "နောက်ခံ"
+        },
+        {
+          "word": "interrupt",
+          "reading": "/ˌɪntəˈrʌpt/",
+          "meaningMm": "ဖြတ်ဝင်သည်"
+        },
+        {
+          "word": "happen",
+          "reading": "/ˈhæpən/",
+          "meaningMm": "ဖြစ်ပွားသည်"
+        },
+        {
+          "word": "accident",
+          "reading": "/ˈæksɪdənt/",
+          "meaningMm": "မတော်တဆမှု"
+        },
+        {
+          "word": "journey",
+          "reading": "/ˈdʒɜːni/",
+          "meaningMm": "ခရီး"
+        },
+        {
+          "word": "arrive",
+          "reading": "/əˈraɪv/",
+          "meaningMm": "ရောက်ရှိသည်"
+        },
+        {
+          "word": "decide",
+          "reading": "/dɪˈsaɪd/",
+          "meaningMm": "ဆုံးဖြတ်သည်"
+        },
+        {
+          "word": "notice",
+          "reading": "/ˈnəʊtɪs/",
+          "meaningMm": "သတိပြုမိသည်"
+        },
+        {
+          "word": "story",
+          "reading": "/ˈstɔːri/",
+          "meaningMm": "ဇာတ်လမ်း"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "While I ___ , the phone rang.",
+          "options": [
+            "sleeps",
+            "sleep",
+            "was sleeping",
+            "am sleeping"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "ကြာရှည်နောက်ခံဖြစ်ရပ်အတွက် Past Continuous သုံးသည်။"
+        },
+        {
+          "prompt": "Did you ___ to school yesterday?",
+          "options": [
+            "go",
+            "gone",
+            "goes",
+            "went"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "did နောက်တွင် base verb 'go' သုံးရသည်။"
+        },
+        {
+          "prompt": "What does \"yesterday\" mean?",
+          "options": [
+            "နောက်ခံ",
+            "နေစဉ်တွင်",
+            "ရုတ်တရက်",
+            "မနေ့က"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"yesterday\" ၏ အဓိပ္ပာယ်မှာ \"မနေ့က\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ဖြစ်ပွားသည်\"?",
+          "options": [
+            "suddenly",
+            "happen",
+            "yesterday",
+            "while"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"ဖြစ်ပွားသည်\" ကို အင်္ဂလိပ်လို \"happen\" /ˈhæpən/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"He fell while he was running.\"",
+          "options": [
+            "မနေ့က ရုပ်ရှင် ကြည့်ခဲ့သလား။",
+            "သူ ပြေးနေစဉ် လဲကျခဲ့သည်။",
+            "သူမ အတန်းသို့ မလာခဲ့ပါ။",
+            "ကျွန်တော်တို့ မနှစ်က ပုဂံကို သွားရောက်ခဲ့သည်။"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"သူ ပြေးနေစဉ် လဲကျခဲ့သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "past simple",
+        "past continuous",
+        "when while"
+      ]
+    },
+    {
+      "id": "en-grammar-03-present-perfect",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 3,
+      "title": "Present Perfect Simple & Continuous",
+      "titleMm": "Present Perfect — အတွေ့အကြုံနှင့် ရလဒ်",
+      "level": "B1",
+      "objectivesMm": [
+        "have/has + past participle ပုံစံကို မှန်ကန်စွာ သုံးတတ်မည်",
+        "for/since, already/yet/just/ever/never ကို ခွဲခြားတတ်မည်",
+        "Past Simple နှင့် Present Perfect ကွာခြားချက်ကို ရှင်းပြတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "ပုံသေနည်း နှင့် အဓိကအသုံးများ",
+          "bodyMm": "have/has + past participle (V3) ဖြစ်သည်။ (၁) ဘဝအတွေ့အကြုံ — I have visited Japan. (၂) အတိတ်ကလုပ်ခဲ့ပြီး ယခုရလဒ်ကျန်နေသည် — I have lost my key (ယခု မရှိတော့)။ (၃) အတိတ်ကစပြီး ယခုထိ ဆက်ဖြစ်နေသည် — She has lived here for years. အချိန်အတိအကျ (yesterday) ပါလျှင် Present Perfect မသုံးရပါ။",
+          "examples": [
+            {
+              "target": "I have never eaten sushi.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော် ဆူရှီ တစ်ခါမျှ မစားဖူးပါ။"
+            },
+            {
+              "target": "He has just finished his homework.",
+              "reading": "",
+              "meaningMm": "သူ အိမ်စာ အခုလေးတင် ပြီးသွားသည်။"
+            },
+            {
+              "target": "We have lived in Yangon since 2015.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော်တို့ ၂၀၁၅ ကတည်းက ရန်ကုန်တွင် နေထိုင်နေသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "for နှင့် since",
+          "bodyMm": "for + ကြာချိန် (for three years, for a week)၊ since + စတင်ချိန်အမှတ် (since Monday, since 2015) ဖြစ်သည်။ 'since three years' ဟု မပြောရပါ။ How long...? မေးခွန်းတွင် နှစ်မျိုးလုံး အဖြေဖြစ်နိုင်သည်။",
+          "examples": [
+            {
+              "target": "She has worked here for five years.",
+              "reading": "",
+              "meaningMm": "သူမ ဒီမှာ ငါးနှစ် အလုပ်လုပ်နေပြီ။"
+            },
+            {
+              "target": "They have known each other since childhood.",
+              "reading": "",
+              "meaningMm": "သူတို့ ကလေးဘဝကတည်းက သိကြသည်။"
+            },
+            {
+              "target": "How long have you studied English?",
+              "reading": "",
+              "meaningMm": "အင်္ဂလိပ်စာ ဘယ်လောက်ကြာ လေ့လာနေပြီလဲ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Present Perfect Continuous",
+          "bodyMm": "have/has been + verb-ing ဖြင့် ကြာချိန်နှင့် လုပ်ဆောင်မှုကိုယ်တိုင်ကို အလေးပေးသည်။ ရလဒ်အရေအတွက်ကို အလေးပေးလျှင် Simple သုံးသည် — I have read three books (အရေအတွက်) နှင့် I have been reading all day (ကြာချိန်) ကွာသည်။",
+          "examples": [
+            {
+              "target": "It has been raining since morning.",
+              "reading": "",
+              "meaningMm": "မနက်ကတည်းက မိုးရွာနေသည်။"
+            },
+            {
+              "target": "My hands are dirty because I have been gardening.",
+              "reading": "",
+              "meaningMm": "ဥယျာဉ်လုပ်နေခဲ့သောကြောင့် လက်များ ညစ်ပေနေသည်။"
+            },
+            {
+              "target": "She has written four emails today.",
+              "reading": "",
+              "meaningMm": "သူမ ဒီနေ့ အီးမေးလ် လေးစောင် ရေးပြီးပြီ။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "experience",
+          "reading": "/ɪkˈspɪəriəns/",
+          "meaningMm": "အတွေ့အကြုံ"
+        },
+        {
+          "word": "already",
+          "reading": "/ɔːlˈredi/",
+          "meaningMm": "ပြီးပြီ"
+        },
+        {
+          "word": "yet",
+          "reading": "/jet/",
+          "meaningMm": "သေးပါ (အငြင်း/မေးခွန်း)"
+        },
+        {
+          "word": "just",
+          "reading": "/dʒʌst/",
+          "meaningMm": "အခုလေးတင်"
+        },
+        {
+          "word": "ever",
+          "reading": "/ˈevə/",
+          "meaningMm": "တစ်ခါဖူး"
+        },
+        {
+          "word": "never",
+          "reading": "/ˈnevə/",
+          "meaningMm": "တစ်ခါမျှ မ"
+        },
+        {
+          "word": "recently",
+          "reading": "/ˈriːsəntli/",
+          "meaningMm": "မကြာသေးမီက"
+        },
+        {
+          "word": "result",
+          "reading": "/rɪˈzʌlt/",
+          "meaningMm": "ရလဒ်"
+        },
+        {
+          "word": "duration",
+          "reading": "/djʊəˈreɪʃən/",
+          "meaningMm": "ကြာချိန်"
+        },
+        {
+          "word": "childhood",
+          "reading": "/ˈtʃaɪldhʊd/",
+          "meaningMm": "ကလေးဘဝ"
+        },
+        {
+          "word": "abroad",
+          "reading": "/əˈbrɔːd/",
+          "meaningMm": "နိုင်ငံခြားတွင်"
+        },
+        {
+          "word": "lose",
+          "reading": "/luːz/",
+          "meaningMm": "ပျောက်ဆုံးသည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "She has lived here ___ 2019.",
+          "options": [
+            "at",
+            "for",
+            "since",
+            "from"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "2019 သည် စတင်ချိန်အမှတ်ဖြစ်သောကြောင့် since သုံးသည်။"
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "I saw him yesterday.",
+            "I have seen him yesterday.",
+            "I have saw him yesterday.",
+            "I see him yesterday."
+          ],
+          "answerIndex": 0,
+          "explanationMm": "yesterday ကဲ့သို့ အချိန်အတိအကျပါလျှင် Past Simple သုံးရသည်။"
+        },
+        {
+          "prompt": "What does \"experience\" mean?",
+          "options": [
+            "ပြီးပြီ",
+            "သေးပါ (အငြင်း/မေးခွန်း)",
+            "အတွေ့အကြုံ",
+            "အခုလေးတင်"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"experience\" ၏ အဓိပ္ပာယ်မှာ \"အတွေ့အကြုံ\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"တစ်ခါမျှ မ\"?",
+          "options": [
+            "experience",
+            "yet",
+            "never",
+            "already"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"တစ်ခါမျှ မ\" ကို အင်္ဂလိပ်လို \"never\" /ˈnevə/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"She has written four emails today.\"",
+          "options": [
+            "သူ အိမ်စာ အခုလေးတင် ပြီးသွားသည်။",
+            "ကျွန်တော် ဆူရှီ တစ်ခါမျှ မစားဖူးပါ။",
+            "ကျွန်တော်တို့ ၂၀၁၅ ကတည်းက ရန်ကုန်တွင် နေထိုင်နေသည်။",
+            "သူမ ဒီနေ့ အီးမေးလ် လေးစောင် ရေးပြီးပြီ။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"သူမ ဒီနေ့ အီးမေးလ် လေးစောင် ရေးပြီးပြီ။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "present perfect",
+        "for since",
+        "experience"
+      ]
+    },
+    {
+      "id": "en-grammar-04-past-perfect-narrative",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 4,
+      "title": "Past Perfect & Narrative Tenses",
+      "titleMm": "Past Perfect နှင့် ဇာတ်လမ်းပြော tense များ",
+      "level": "B1",
+      "objectivesMm": [
+        "အတိတ်ဖြစ်ရပ်နှစ်ခုအနက် စောသည့်တစ်ခုကို Past Perfect ဖြင့် ပြတတ်မည်",
+        "ဇာတ်လမ်းတွင် tense သုံးမျိုး ပေါင်းစပ်သုံးတတ်မည်",
+        "by the time / before / after ကို မှန်ကန်စွာ သုံးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Past Perfect — ပိုစောသည့် အတိတ်",
+          "bodyMm": "had + past participle ဖြစ်သည်။ အတိတ်အမှတ်တစ်ခုမတိုင်မီ ပြီးခဲ့ပြီးဖြစ်ကြောင်း ပြသည်။ ဖြစ်ရပ်အစဉ်ကို ရှင်းလင်းစေရန် သုံးပြီး ဖြစ်ရပ်တိုင်းတွင် မသုံးရပါ — အစဉ်ရှင်းနေလျှင် Past Simple သာ လုံလောက်သည်။",
+          "examples": [
+            {
+              "target": "The film had started before we arrived.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော်တို့ မရောက်မီ ရုပ်ရှင် စတင်နေခဲ့ပြီ။"
+            },
+            {
+              "target": "She was tired because she had worked all day.",
+              "reading": "",
+              "meaningMm": "တစ်နေ့လုံး အလုပ်လုပ်ခဲ့သောကြောင့် သူမ ပင်ပန်းနေသည်။"
+            },
+            {
+              "target": "By the time he called, I had left.",
+              "reading": "",
+              "meaningMm": "သူ ဖုန်းခေါ်ချိန်တွင် ကျွန်တော် ထွက်သွားခဲ့ပြီ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Narrative tenses သုံးမျိုး",
+          "bodyMm": "ဇာတ်လမ်းကောင်းတစ်ပုဒ်တွင် Past Continuous က နောက်ခံပုံဖော်၊ Past Simple က အဓိကဖြစ်ရပ်များကို ရွေ့လျား၊ Past Perfect က အရင်ဖြစ်ခဲ့သည်ကို ပြန်ညွှန်းသည်။ Writing Task နှင့် Speaking Part 2 တွင် ဤပေါင်းစပ်မှုက အမှတ်ကောင်းစေသည်။",
+          "examples": [
+            {
+              "target": "The sun was shining. We packed our bags and left. We had booked the hotel a week earlier.",
+              "reading": "",
+              "meaningMm": "နေသာနေသည်။ ကျွန်တော်တို့ အိတ်ထုပ်ပြီး ထွက်ခဲ့သည်။ ဟိုတယ်ကို တစ်ပတ်စောပြီး ကြိုမှာထားခဲ့သည်။"
+            },
+            {
+              "target": "When I woke up, the rain had stopped.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော် နိုးလာချိန်တွင် မိုးတိတ်သွားခဲ့ပြီ။"
+            },
+            {
+              "target": "He told me he had never flown before.",
+              "reading": "",
+              "meaningMm": "သူ အရင်က လေယာဉ် တစ်ခါမျှ မစီးဖူးကြောင်း ပြောခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "သတိထားရမည့် အမှားများ",
+          "bodyMm": "after/before ပါလျှင် အစဉ်ရှင်းသောကြောင့် Past Perfect မဖြစ်မနေ မလိုပါ — After he finished, he left လည်း မှန်သည်။ သို့သော် 'had' သုံးလျှင် ပိုရှင်းသည်။ had ၏ နောက်တွင် V3 ဖြစ်ရမည်ကို မမေ့ပါနှင့် — 'had went' မဟုတ်ဘဲ 'had gone' ဖြစ်သည်။",
+          "examples": [
+            {
+              "target": "After she had eaten, she washed the dishes.",
+              "reading": "",
+              "meaningMm": "သူမ စားပြီးနောက် ပန်းကန်များ ဆေးခဲ့သည်။"
+            },
+            {
+              "target": "I had never seen snow before that trip.",
+              "reading": "",
+              "meaningMm": "ထိုခရီးမတိုင်မီ နှင်း တစ်ခါမျှ မမြင်ဖူးပါ။"
+            },
+            {
+              "target": "They had already left when we called.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော်တို့ ခေါ်ချိန်တွင် သူတို့ ထွက်သွားခဲ့ပြီ။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "earlier",
+          "reading": "/ˈɜːliə/",
+          "meaningMm": "ပိုစောစွာ"
+        },
+        {
+          "word": "previously",
+          "reading": "/ˈpriːviəsli/",
+          "meaningMm": "အရင်က"
+        },
+        {
+          "word": "narrative",
+          "reading": "/ˈnærətɪv/",
+          "meaningMm": "ဇာတ်ကြောင်း"
+        },
+        {
+          "word": "sequence",
+          "reading": "/ˈsiːkwəns/",
+          "meaningMm": "အစဉ်"
+        },
+        {
+          "word": "book",
+          "reading": "/bʊk/",
+          "meaningMm": "ကြိုမှာသည်"
+        },
+        {
+          "word": "wake up",
+          "reading": "/weɪk ʌp/",
+          "meaningMm": "နိုးလာသည်"
+        },
+        {
+          "word": "exhausted",
+          "reading": "/ɪɡˈzɔːstɪd/",
+          "meaningMm": "အလွန်ပင်ပန်းသော"
+        },
+        {
+          "word": "realise",
+          "reading": "/ˈrɪəlaɪz/",
+          "meaningMm": "သဘောပေါက်သည်"
+        },
+        {
+          "word": "miss",
+          "reading": "/mɪs/",
+          "meaningMm": "လွတ်သွားသည်"
+        },
+        {
+          "word": "finally",
+          "reading": "/ˈfaɪnəli/",
+          "meaningMm": "နောက်ဆုံးတွင်"
+        },
+        {
+          "word": "meanwhile",
+          "reading": "/ˈmiːnwaɪl/",
+          "meaningMm": "ထိုအချိန်အတွင်း"
+        },
+        {
+          "word": "suddenly",
+          "reading": "/ˈsʌdənli/",
+          "meaningMm": "ရုတ်တရက်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "When we arrived, the meeting ___.",
+          "options": [
+            "already starting",
+            "already starts",
+            "has already start",
+            "had already started"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "ရောက်ချိန်မတိုင်မီ ပြီးခဲ့သောကြောင့် Past Perfect သုံးသည်။"
+        },
+        {
+          "prompt": "He had ___ his keys at home.",
+          "options": [
+            "leaves",
+            "leaving",
+            "left",
+            "leave"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "had နောက်တွင် past participle 'left' သုံးရသည်။"
+        },
+        {
+          "prompt": "What does \"earlier\" mean?",
+          "options": [
+            "အစဉ်",
+            "ဇာတ်ကြောင်း",
+            "ပိုစောစွာ",
+            "အရင်က"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"earlier\" ၏ အဓိပ္ပာယ်မှာ \"ပိုစောစွာ\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"နိုးလာသည်\"?",
+          "options": [
+            "narrative",
+            "previously",
+            "earlier",
+            "wake up"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"နိုးလာသည်\" ကို အင်္ဂလိပ်လို \"wake up\" /weɪk ʌp/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"They had already left when we called.\"",
+          "options": [
+            "သူ ဖုန်းခေါ်ချိန်တွင် ကျွန်တော် ထွက်သွားခဲ့ပြီ။",
+            "ကျွန်တော်တို့ မရောက်မီ ရုပ်ရှင် စတင်နေခဲ့ပြီ။",
+            "တစ်နေ့လုံး အလုပ်လုပ်ခဲ့သောကြောင့် သူမ ပင်ပန်းနေသည်။",
+            "ကျွန်တော်တို့ ခေါ်ချိန်တွင် သူတို့ ထွက်သွားခဲ့ပြီ။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ကျွန်တော်တို့ ခေါ်ချိန်တွင် သူတို့ ထွက်သွားခဲ့ပြီ။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "past perfect",
+        "narrative",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "en-grammar-05-future-forms",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 5,
+      "title": "Future Forms: will, going to, Present Continuous",
+      "titleMm": "အနာဂတ်ဖော်ပြပုံစံများ",
+      "level": "B1",
+      "objectivesMm": [
+        "will / going to / Present Continuous ကို အခြေအနေအလိုက် ရွေးတတ်မည်",
+        "ခန့်မှန်း၊ ကတိ၊ ဆုံးဖြတ်ချက်ချင်းလုပ်မှုကို ခွဲခြားတတ်မည်",
+        "Future Continuous/Perfect အခြေခံကို သိမည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "will — ဆုံးဖြတ်ချက်ချင်း၊ ကတိ၊ ခန့်မှန်း",
+          "bodyMm": "ပြောနေစဉ် ဆုံးဖြတ်လိုက်လျှင် will သုံးသည် — The phone is ringing. I'll answer it. ကမ်းလှမ်းမှု၊ ကတိ၊ ယုံကြည်ချက်အပေါ် ခန့်မှန်းမှုများတွင်လည်း will သုံးသည်။ I think / probably နှင့် မကြာခဏ တွဲသုံးသည်။",
+          "examples": [
+            {
+              "target": "I will help you with your bags.",
+              "reading": "",
+              "meaningMm": "အိတ်များ သယ်ရာတွင် ကူညီပါမည်။"
+            },
+            {
+              "target": "I think it will rain tomorrow.",
+              "reading": "",
+              "meaningMm": "မနက်ဖြန် မိုးရွာမည်ဟု ထင်သည်။"
+            },
+            {
+              "target": "We will call you when we arrive.",
+              "reading": "",
+              "meaningMm": "ရောက်လျှင် ဖုန်းခေါ်ပါမည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "going to — စီစဉ်ထားပြီးသား၊ သက်သေအရ ခန့်မှန်း",
+          "bodyMm": "အရင်ကတည်းက ဆုံးဖြတ်ထားသည့် အစီအစဉ်နှင့် လက်ရှိသက်သေမြင်ရသော ခန့်မှန်းမှုအတွက် going to သုံးသည် — Look at those clouds! It is going to rain. စီစဉ်ထားပြီးသား ချိန်းဆိုမှုအတွက် Present Continuous လည်း သုံးနိုင်သည်။",
+          "examples": [
+            {
+              "target": "She is going to study medicine next year.",
+              "reading": "",
+              "meaningMm": "သူမ နောက်နှစ် ဆေးပညာ လေ့လာမည်။"
+            },
+            {
+              "target": "Watch out! You are going to drop that glass.",
+              "reading": "",
+              "meaningMm": "သတိထား! ဖန်ခွက် လွတ်ကျတော့မည်။"
+            },
+            {
+              "target": "I am seeing the dentist at three.",
+              "reading": "",
+              "meaningMm": "သုံးနာရီတွင် သွားဆရာဝန်နှင့် တွေ့မည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Future Continuous နှင့် Future Perfect",
+          "bodyMm": "will be + verb-ing သည် အနာဂတ်အချိန်တစ်ခုတွင် ဖြစ်နေဆဲကို၊ will have + V3 သည် အနာဂတ်အမှတ်တစ်ခုမတိုင်မီ ပြီးမည်ကို ပြသည်။ IELTS Writing တွင် အနာဂတ်ခန့်မှန်းချက် ရေးရာတွင် အသုံးဝင်သည်။",
+          "examples": [
+            {
+              "target": "This time tomorrow, I will be flying to Bangkok.",
+              "reading": "",
+              "meaningMm": "မနက်ဖြန် ဒီအချိန်တွင် ဘန်ကောက်သို့ ပျံသန်းနေမည်။"
+            },
+            {
+              "target": "By 2030, the city will have grown much larger.",
+              "reading": "",
+              "meaningMm": "၂၀၃၀ ရောက်ချိန်တွင် မြို့သည် ပိုမိုကြီးမားလာပြီး ဖြစ်မည်။"
+            },
+            {
+              "target": "She will have finished the course by June.",
+              "reading": "",
+              "meaningMm": "ဇွန်လရောက်ချိန်တွင် သူမ သင်တန်း ပြီးပြီး ဖြစ်မည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "promise",
+          "reading": "/ˈprɒmɪs/",
+          "meaningMm": "ကတိ"
+        },
+        {
+          "word": "predict",
+          "reading": "/prɪˈdɪkt/",
+          "meaningMm": "ခန့်မှန်းသည်"
+        },
+        {
+          "word": "plan",
+          "reading": "/plæn/",
+          "meaningMm": "အစီအစဉ်"
+        },
+        {
+          "word": "evidence",
+          "reading": "/ˈevɪdəns/",
+          "meaningMm": "သက်သေ"
+        },
+        {
+          "word": "offer",
+          "reading": "/ˈɒfə/",
+          "meaningMm": "ကမ်းလှမ်းသည်"
+        },
+        {
+          "word": "decision",
+          "reading": "/dɪˈsɪʒən/",
+          "meaningMm": "ဆုံးဖြတ်ချက်"
+        },
+        {
+          "word": "probably",
+          "reading": "/ˈprɒbəbli/",
+          "meaningMm": "ဖြစ်နိုင်ခြေများစွာ"
+        },
+        {
+          "word": "appointment",
+          "reading": "/əˈpɔɪntmənt/",
+          "meaningMm": "ချိန်းဆိုမှု"
+        },
+        {
+          "word": "intend",
+          "reading": "/ɪnˈtend/",
+          "meaningMm": "ရည်ရွယ်သည်"
+        },
+        {
+          "word": "forecast",
+          "reading": "/ˈfɔːkɑːst/",
+          "meaningMm": "ခန့်မှန်းချက်"
+        },
+        {
+          "word": "by then",
+          "reading": "/baɪ ðen/",
+          "meaningMm": "ထိုအချိန်ရောက်လျှင်"
+        },
+        {
+          "word": "arrange",
+          "reading": "/əˈreɪndʒ/",
+          "meaningMm": "စီစဉ်သည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "Look at the dark clouds! It ___ rain.",
+          "options": [
+            "goes",
+            "will to",
+            "is going to",
+            "rain"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "လက်ရှိသက်သေအရ ခန့်မှန်းသောကြောင့် going to သုံးသည်။"
+        },
+        {
+          "prompt": "By next year, she ___ her degree.",
+          "options": [
+            "will have finished",
+            "finishes yesterday",
+            "is finish",
+            "finish"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "အနာဂတ်အမှတ်မတိုင်မီ ပြီးမည်ဖြစ်သောကြောင့် Future Perfect သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"promise\" mean?",
+          "options": [
+            "သက်သေ",
+            "အစီအစဉ်",
+            "ကတိ",
+            "ခန့်မှန်းသည်"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"promise\" ၏ အဓိပ္ပာယ်မှာ \"ကတိ\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ဆုံးဖြတ်ချက်\"?",
+          "options": [
+            "predict",
+            "decision",
+            "promise",
+            "plan"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"ဆုံးဖြတ်ချက်\" ကို အင်္ဂလိပ်လို \"decision\" /dɪˈsɪʒən/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"She will have finished the course by June.\"",
+          "options": [
+            "ဇွန်လရောက်ချိန်တွင် သူမ သင်တန်း ပြီးပြီး ဖြစ်မည်။",
+            "ရောက်လျှင် ဖုန်းခေါ်ပါမည်။",
+            "အိတ်များ သယ်ရာတွင် ကူညီပါမည်။",
+            "မနက်ဖြန် မိုးရွာမည်ဟု ထင်သည်။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ဇွန်လရောက်ချိန်တွင် သူမ သင်တန်း ပြီးပြီး ဖြစ်မည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "future",
+        "will",
+        "going to"
+      ]
+    },
+    {
+      "id": "en-grammar-06-articles",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 6,
+      "title": "Articles: a, an, the, zero article",
+      "titleMm": "Articles — a / an / the / မထည့်ရသည့်နေရာ",
+      "level": "B1",
+      "objectivesMm": [
+        "a/an ကို ပထမဆုံးဖော်ပြမှုနှင့် အလုပ်အကိုင်တွင် သုံးတတ်မည်",
+        "the ကို အတိအကျညွှန်းရာတွင် သုံးတတ်မည်",
+        "zero article နေရာများကို သိမည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "a / an — တစ်ခုခု၊ ပထမဆုံးဖော်ပြ",
+          "bodyMm": "Countable singular noun တစ်ခုကို ပထမဆုံးဖော်ပြလျှင် a/an သုံးသည်။ အသံထွက်ကို ကြည့်ရသည် — an hour (h အသံမထွက်)၊ a university (yu အသံ)။ အလုပ်အကိုင်ပြောရာတွင်လည်း a သုံးသည် — She is a teacher.",
+          "examples": [
+            {
+              "target": "I saw a dog in the park.",
+              "reading": "",
+              "meaningMm": "ပန်းခြံတွင် ခွေးတစ်ကောင် မြင်ခဲ့သည်။"
+            },
+            {
+              "target": "He is an engineer.",
+              "reading": "",
+              "meaningMm": "သူသည် အင်ဂျင်နီယာတစ်ဦး ဖြစ်သည်။"
+            },
+            {
+              "target": "It takes an hour to get there.",
+              "reading": "",
+              "meaningMm": "ထိုနေရာသို့ ရောက်ရန် တစ်နာရီ ကြာသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "the — နှစ်ဦးလုံး သိသည့် အတိအကျ",
+          "bodyMm": "ယခင်ဖော်ပြပြီးသား၊ တစ်ခုတည်းရှိသည့် (the sun)၊ အမြင့်ဆုံးအဆင့် (the best)၊ မြစ်/ပင်လယ်/ဟိုတယ်အမည်များတွင် the သုံးသည်။ ဒုတိယအကြိမ်ဖော်ပြလျှင် a မှ the သို့ ပြောင်းသည် — I bought a book. The book is interesting.",
+          "examples": [
+            {
+              "target": "The sun rises in the east.",
+              "reading": "",
+              "meaningMm": "နေသည် အရှေ့မှ ထွက်သည်။"
+            },
+            {
+              "target": "This is the best restaurant in town.",
+              "reading": "",
+              "meaningMm": "ဒါသည် မြို့တွင် အကောင်းဆုံး စားသောက်ဆိုင် ဖြစ်သည်။"
+            },
+            {
+              "target": "The Ayeyarwady is a long river.",
+              "reading": "",
+              "meaningMm": "ဧရာဝတီသည် ရှည်လျားသော မြစ်တစ်စင်း ဖြစ်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Zero article — မထည့်ရသည့်နေရာ",
+          "bodyMm": "ယေဘုယျအဓိပ္ပာယ်ဖြင့် plural/uncountable noun၊ ဘာသာစကား၊ အားကစား၊ အစားအစာအချိန်၊ နိုင်ငံ/မြို့အမည်အများစုတွင် article မထည့်ပါ။ သို့သော် the Philippines, the United States ကဲ့သို့ ခြွင်းချက်ရှိသည်။",
+          "examples": [
+            {
+              "target": "Cats are independent animals.",
+              "reading": "",
+              "meaningMm": "ကြောင်များသည် လွတ်လပ်သော တိရစ္ဆာန်များ ဖြစ်သည်။"
+            },
+            {
+              "target": "She speaks English and Japanese.",
+              "reading": "",
+              "meaningMm": "သူမ အင်္ဂလိပ်နှင့် ဂျပန်စကား ပြောသည်။"
+            },
+            {
+              "target": "We had lunch at noon.",
+              "reading": "",
+              "meaningMm": "နေ့လယ်တွင် နေ့လယ်စာ စားခဲ့သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "article",
+          "reading": "/ˈɑːtɪkəl/",
+          "meaningMm": "article (a/an/the)"
+        },
+        {
+          "word": "specific",
+          "reading": "/spəˈsɪfɪk/",
+          "meaningMm": "အတိအကျ"
+        },
+        {
+          "word": "general",
+          "reading": "/ˈdʒenərəl/",
+          "meaningMm": "ယေဘုယျ"
+        },
+        {
+          "word": "unique",
+          "reading": "/juˈniːk/",
+          "meaningMm": "တစ်ခုတည်းသော"
+        },
+        {
+          "word": "mention",
+          "reading": "/ˈmenʃən/",
+          "meaningMm": "ဖော်ပြသည်"
+        },
+        {
+          "word": "profession",
+          "reading": "/prəˈfeʃən/",
+          "meaningMm": "အလုပ်အကိုင်"
+        },
+        {
+          "word": "vowel",
+          "reading": "/vaʊəl/",
+          "meaningMm": "သရသံ"
+        },
+        {
+          "word": "consonant",
+          "reading": "/ˈkɒnsənənt/",
+          "meaningMm": "ဗျည်းသံ"
+        },
+        {
+          "word": "exception",
+          "reading": "/ɪkˈsepʃən/",
+          "meaningMm": "ခြွင်းချက်"
+        },
+        {
+          "word": "superlative",
+          "reading": "/suːˈpɜːlətɪv/",
+          "meaningMm": "အမြင့်ဆုံးအဆင့်"
+        },
+        {
+          "word": "instrument",
+          "reading": "/ˈɪnstrəmənt/",
+          "meaningMm": "တူရိယာ"
+        },
+        {
+          "word": "play the piano",
+          "reading": "/pleɪ ðə piˈænəʊ/",
+          "meaningMm": "ပီယာနို တီးသည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "She is ___ honest person.",
+          "options": [
+            "-",
+            "a",
+            "the",
+            "an"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "honest တွင် h အသံမထွက်ဘဲ သရသံဖြင့် စသောကြောင့် an သုံးသည်။"
+        },
+        {
+          "prompt": "___ water is essential for life.",
+          "options": [
+            "The",
+            "A",
+            "- (no article)",
+            "An"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "ယေဘုယျအဓိပ္ပာယ်ဖြင့် uncountable noun တွင် article မထည့်ပါ။"
+        },
+        {
+          "prompt": "What does \"article\" mean?",
+          "options": [
+            "တစ်ခုတည်းသော",
+            "အတိအကျ",
+            "article (a/an/the)",
+            "ယေဘုယျ"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"article\" ၏ အဓိပ္ပာယ်မှာ \"article (a/an/the)\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"အလုပ်အကိုင်\"?",
+          "options": [
+            "article",
+            "general",
+            "profession",
+            "specific"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"အလုပ်အကိုင်\" ကို အင်္ဂလိပ်လို \"profession\" /prəˈfeʃən/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"We had lunch at noon.\"",
+          "options": [
+            "နေ့လယ်တွင် နေ့လယ်စာ စားခဲ့သည်။",
+            "ပန်းခြံတွင် ခွေးတစ်ကောင် မြင်ခဲ့သည်။",
+            "သူသည် အင်ဂျင်နီယာတစ်ဦး ဖြစ်သည်။",
+            "ထိုနေရာသို့ ရောက်ရန် တစ်နာရီ ကြာသည်။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"နေ့လယ်တွင် နေ့လယ်စာ စားခဲ့သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "articles",
+        "a an the"
+      ]
+    },
+    {
+      "id": "en-grammar-07-countable-quantifiers",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 7,
+      "title": "Countable & Uncountable Nouns, Quantifiers",
+      "titleMm": "ရေတွက်နိုင်သော/မနိုင်သော noun နှင့် quantifier များ",
+      "level": "A2",
+      "objectivesMm": [
+        "countable/uncountable noun ခွဲခြားတတ်မည်",
+        "much/many, some/any, a few/a little ကို မှန်ကန်စွာ သုံးတတ်မည်",
+        "uncountable ကို container ဖြင့် ရေတွက်တတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Countable နှင့် Uncountable",
+          "bodyMm": "တစ်ခုနှစ်ခု ရေတွက်နိုင်လျှင် countable (book, chair) ဖြစ်ပြီး plural -s ရသည်။ ရေတွက်၍မရသည့် အရည်/ဒြပ်ထု/အယူအဆ (water, rice, information, advice, furniture) များမှာ uncountable ဖြစ်ပြီး -s မထည့်ရ၊ a/an တိုက်ရိုက်မတွဲရပါ။ မြန်မာကျောင်းသားများ 'informations, advices' ဟု မှားတတ်သည်။",
+          "examples": [
+            {
+              "target": "I need some information about the course.",
+              "reading": "",
+              "meaningMm": "သင်တန်းအကြောင်း အချက်အလက် အချို့ လိုအပ်သည်။"
+            },
+            {
+              "target": "There are three chairs in the room.",
+              "reading": "",
+              "meaningMm": "အခန်းတွင် ကုလားထိုင် သုံးလုံး ရှိသည်။"
+            },
+            {
+              "target": "She gave me useful advice.",
+              "reading": "",
+              "meaningMm": "သူမ အသုံးဝင်သော အကြံဉာဏ် ပေးခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "much / many / a lot of",
+          "bodyMm": "many + countable plural၊ much + uncountable ဖြစ်သည်။ အငြင်း/မေးခွန်းတွင် much/many အသုံးများပြီး အပြုသဘောဝါကျတွင် a lot of က ပိုသဘာဝကျသည်။ How many...? နှင့် How much...? ကို ခွဲမေးပါ။",
+          "examples": [
+            {
+              "target": "How many students are in your class?",
+              "reading": "",
+              "meaningMm": "သင့်အတန်းတွင် ကျောင်းသား ဘယ်နှစ်ယောက် ရှိသလဲ။"
+            },
+            {
+              "target": "We do not have much time.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော်တို့တွင် အချိန် သိပ်မရှိပါ။"
+            },
+            {
+              "target": "He has a lot of friends.",
+              "reading": "",
+              "meaningMm": "သူ့တွင် သူငယ်ချင်း အများကြီး ရှိသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "some / any နှင့် a few / a little",
+          "bodyMm": "အပြုသဘောတွင် some၊ မေးခွန်း/အငြင်းတွင် any အသုံးများသော်လည်း ကမ်းလှမ်းမှု/တောင်းဆိုမှုတွင် some သုံးသည် — Would you like some tea? a few + countable (အနည်းငယ်ရှိ)၊ a little + uncountable ဖြစ်ပြီး few/little (a မပါ) က 'မလုံလောက်' ဟု အနုတ်သဘော ဆောင်သည်။",
+          "examples": [
+            {
+              "target": "Would you like some coffee?",
+              "reading": "",
+              "meaningMm": "ကော်ဖီ သောက်ချင်ပါသလား။"
+            },
+            {
+              "target": "I have a few questions.",
+              "reading": "",
+              "meaningMm": "မေးခွန်း အနည်းငယ် ရှိသည်။"
+            },
+            {
+              "target": "There is little hope of success.",
+              "reading": "",
+              "meaningMm": "အောင်မြင်ရန် မျှော်လင့်ချက် အလွန်နည်းသည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "countable",
+          "reading": "/ˈkaʊntəbəl/",
+          "meaningMm": "ရေတွက်နိုင်သော"
+        },
+        {
+          "word": "uncountable",
+          "reading": "/ʌnˈkaʊntəbəl/",
+          "meaningMm": "ရေတွက်မရသော"
+        },
+        {
+          "word": "furniture",
+          "reading": "/ˈfɜːnɪtʃə/",
+          "meaningMm": "ပရိဘောဂ"
+        },
+        {
+          "word": "luggage",
+          "reading": "/ˈlʌɡɪdʒ/",
+          "meaningMm": "ခရီးဆောင်အိတ်"
+        },
+        {
+          "word": "equipment",
+          "reading": "/ɪˈkwɪpmənt/",
+          "meaningMm": "ကိရိယာ"
+        },
+        {
+          "word": "advice",
+          "reading": "/ədˈvaɪs/",
+          "meaningMm": "အကြံဉာဏ်"
+        },
+        {
+          "word": "information",
+          "reading": "/ˌɪnfəˈmeɪʃən/",
+          "meaningMm": "အချက်အလက်"
+        },
+        {
+          "word": "container",
+          "reading": "/kənˈteɪnə/",
+          "meaningMm": "ထည့်စရာခွက်/အိတ်"
+        },
+        {
+          "word": "a piece of",
+          "reading": "/ə piːs ɒv/",
+          "meaningMm": "အပိုင်းတစ်ခု"
+        },
+        {
+          "word": "enough",
+          "reading": "/ɪˈnʌf/",
+          "meaningMm": "လုံလောက်သော"
+        },
+        {
+          "word": "several",
+          "reading": "/ˈsevrəl/",
+          "meaningMm": "အတော်များများ"
+        },
+        {
+          "word": "amount",
+          "reading": "/əˈmaʊnt/",
+          "meaningMm": "ပမာဏ"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "How ___ money do you need?",
+          "options": [
+            "few",
+            "many",
+            "a few",
+            "much"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "money သည် uncountable ဖြစ်သောကြောင့် much သုံးသည်။"
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "She gave me an advice.",
+            "She gave me advices.",
+            "She gave me a advices.",
+            "She gave me some advice."
+          ],
+          "answerIndex": 3,
+          "explanationMm": "advice သည် uncountable ဖြစ်ပြီး some နှင့် တွဲသုံးသည်။"
+        },
+        {
+          "prompt": "What does \"countable\" mean?",
+          "options": [
+            "ရေတွက်နိုင်သော",
+            "ရေတွက်မရသော",
+            "ပရိဘောဂ",
+            "ခရီးဆောင်အိတ်"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"countable\" ၏ အဓိပ္ပာယ်မှာ \"ရေတွက်နိုင်သော\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"အကြံဉာဏ်\"?",
+          "options": [
+            "furniture",
+            "uncountable",
+            "advice",
+            "countable"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"အကြံဉာဏ်\" ကို အင်္ဂလိပ်လို \"advice\" /ədˈvaɪs/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"There is little hope of success.\"",
+          "options": [
+            "အခန်းတွင် ကုလားထိုင် သုံးလုံး ရှိသည်။",
+            "သင်တန်းအကြောင်း အချက်အလက် အချို့ လိုအပ်သည်။",
+            "သူမ အသုံးဝင်သော အကြံဉာဏ် ပေးခဲ့သည်။",
+            "အောင်မြင်ရန် မျှော်လင့်ချက် အလွန်နည်းသည်။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"အောင်မြင်ရန် မျှော်လင့်ချက် အလွန်နည်းသည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "quantifiers",
+        "much many",
+        "some any"
+      ]
+    },
+    {
+      "id": "en-grammar-08-prepositions-time-place",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 8,
+      "title": "Prepositions of Time & Place",
+      "titleMm": "အချိန်နှင့် နေရာပြ preposition များ",
+      "level": "A2",
+      "objectivesMm": [
+        "in/on/at ကို အချိန်နှင့် နေရာတွင် မှန်ကန်စွာ သုံးတတ်မည်",
+        "from...to, until, by, during ကို ခွဲခြားတတ်မည်",
+        "သယ်ယူပို့ဆောင်ရေးနှင့် နေရာအသုံးများ သိမည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "အချိန် — in / on / at",
+          "bodyMm": "at + နာရီအတိအကျ (at 7 o'clock, at noon, at night)၊ on + ရက်/ရက်စွဲ (on Monday, on 5 May)၊ in + လ/နှစ်/ရာသီ/နေ့အပိုင်း (in June, in 2024, in the morning) ဖြစ်သည်။ last/next/this/every ပါလျှင် preposition မထည့်ပါ — last week, next Monday.",
+          "examples": [
+            {
+              "target": "The class starts at nine.",
+              "reading": "",
+              "meaningMm": "အတန်း ကိုးနာရီတွင် စသည်။"
+            },
+            {
+              "target": "We met on Friday.",
+              "reading": "",
+              "meaningMm": "သောကြာနေ့တွင် တွေ့ခဲ့သည်။"
+            },
+            {
+              "target": "She was born in 2005.",
+              "reading": "",
+              "meaningMm": "သူမ ၂၀၀၅ ခုနှစ်တွင် မွေးဖွားခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "နေရာ — in / on / at",
+          "bodyMm": "at + အမှတ်နေရာ (at school, at the station)၊ on + မျက်နှာပြင်/လမ်း/အထပ် (on the table, on the second floor)၊ in + အတွင်းပိုင်း/မြို့/နိုင်ငံ (in the room, in Yangon) ဖြစ်သည်။ arrive at (နေရာသေး) နှင့် arrive in (မြို့/နိုင်ငံ) ခွဲသုံးပါ။",
+          "examples": [
+            {
+              "target": "She is waiting at the bus stop.",
+              "reading": "",
+              "meaningMm": "သူမ ဘတ်စ်မှတ်တိုင်တွင် စောင့်နေသည်။"
+            },
+            {
+              "target": "The keys are on the desk.",
+              "reading": "",
+              "meaningMm": "သော့များ စားပွဲပေါ်တွင် ရှိသည်။"
+            },
+            {
+              "target": "They live in a small village.",
+              "reading": "",
+              "meaningMm": "သူတို့ ရွာသေးလေးတစ်ရွာတွင် နေထိုင်ကြသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "by / until / during / for",
+          "bodyMm": "by = နောက်ဆုံးထားပြီး (by Friday — သောကြာနေ့မတိုင်မီ/နေ့တွင် အပြီး)၊ until = ထိုအချိန်ထိ ဆက်ဖြစ်၊ during + noun (during the meeting)၊ for + ကြာချိန် (for two hours) ဖြစ်သည်။ during နှင့် for ကို မရောပါနှင့်။",
+          "examples": [
+            {
+              "target": "Please submit the form by Monday.",
+              "reading": "",
+              "meaningMm": "တနင်္လာနေ့ နောက်ဆုံးထားပြီး ဖောင်တင်ပါ။"
+            },
+            {
+              "target": "I waited until six o'clock.",
+              "reading": "",
+              "meaningMm": "ခြောက်နာရီထိ စောင့်ခဲ့သည်။"
+            },
+            {
+              "target": "He slept during the film.",
+              "reading": "",
+              "meaningMm": "ရုပ်ရှင်ပြနေစဉ် သူ အိပ်ပျော်သွားသည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deadline",
+          "reading": "/ˈdedlaɪn/",
+          "meaningMm": "နောက်ဆုံးရက်"
+        },
+        {
+          "word": "during",
+          "reading": "/ˈdjʊərɪŋ/",
+          "meaningMm": "အတောအတွင်း"
+        },
+        {
+          "word": "until",
+          "reading": "/ʌnˈtɪl/",
+          "meaningMm": "ထိတိုင်အောင်"
+        },
+        {
+          "word": "by",
+          "reading": "/baɪ/",
+          "meaningMm": "နောက်ဆုံးထားပြီး"
+        },
+        {
+          "word": "arrive",
+          "reading": "/əˈraɪv/",
+          "meaningMm": "ရောက်ရှိသည်"
+        },
+        {
+          "word": "opposite",
+          "reading": "/ˈɒpəzɪt/",
+          "meaningMm": "မျက်နှာချင်းဆိုင်"
+        },
+        {
+          "word": "between",
+          "reading": "/bɪˈtwiːn/",
+          "meaningMm": "နှစ်ခုကြား"
+        },
+        {
+          "word": "among",
+          "reading": "/əˈmʌŋ/",
+          "meaningMm": "အများကြား"
+        },
+        {
+          "word": "above",
+          "reading": "/əˈbʌv/",
+          "meaningMm": "အပေါ်တွင်"
+        },
+        {
+          "word": "below",
+          "reading": "/bɪˈləʊ/",
+          "meaningMm": "အောက်တွင်"
+        },
+        {
+          "word": "corner",
+          "reading": "/ˈkɔːnə/",
+          "meaningMm": "ထောင့်"
+        },
+        {
+          "word": "floor",
+          "reading": "/flɔː/",
+          "meaningMm": "အထပ်/ကြမ်းပြင်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "The meeting is ___ Monday morning.",
+          "options": [
+            "at",
+            "by",
+            "on",
+            "in"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "ရက်ပါသောကြောင့် on သုံးသည်။"
+        },
+        {
+          "prompt": "Finish the report ___ Friday at the latest.",
+          "options": [
+            "for",
+            "until",
+            "by",
+            "during"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "နောက်ဆုံးအချိန်ကို ပြသောကြောင့် by သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"deadline\" mean?",
+          "options": [
+            "နောက်ဆုံးထားပြီး",
+            "ထိတိုင်အောင်",
+            "နောက်ဆုံးရက်",
+            "အတောအတွင်း"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"deadline\" ၏ အဓိပ္ပာယ်မှာ \"နောက်ဆုံးရက်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"မျက်နှာချင်းဆိုင်\"?",
+          "options": [
+            "until",
+            "during",
+            "opposite",
+            "deadline"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"မျက်နှာချင်းဆိုင်\" ကို အင်္ဂလိပ်လို \"opposite\" /ˈɒpəzɪt/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"He slept during the film.\"",
+          "options": [
+            "သောကြာနေ့တွင် တွေ့ခဲ့သည်။",
+            "အတန်း ကိုးနာရီတွင် စသည်။",
+            "ရုပ်ရှင်ပြနေစဉ် သူ အိပ်ပျော်သွားသည်။",
+            "သူမ ၂၀၀၅ ခုနှစ်တွင် မွေးဖွားခဲ့သည်။"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ရုပ်ရှင်ပြနေစဉ် သူ အိပ်ပျော်သွားသည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "prepositions",
+        "in on at"
+      ]
+    },
+    {
+      "id": "en-grammar-09-dependent-prepositions",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 9,
+      "title": "Dependent Prepositions & Collocations",
+      "titleMm": "Verb/adjective နှင့် တွဲသုံးရသည့် preposition များ",
+      "level": "B1",
+      "objectivesMm": [
+        "interested in, depend on စသည့် တွဲဖက်မှုများ သိမည်",
+        "verb + preposition ပုံစံများ မှတ်တတ်မည်",
+        "collocation ဖြင့် သဘာဝကျကျ ရေးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Adjective + preposition",
+          "bodyMm": "interested in, good at, afraid of, different from, married to, responsible for, proud of, similar to စသည်တို့ကို အတွဲလိုက် မှတ်ရသည်။ မြန်မာဘာသာပြန်အတိုင်း preposition ကို ခန့်မှန်း၍မရပါ — 'good in English' မဟုတ်ဘဲ 'good at English' ဖြစ်သည်။",
+          "examples": [
+            {
+              "target": "She is interested in photography.",
+              "reading": "",
+              "meaningMm": "သူမ ဓာတ်ပုံပညာကို စိတ်ဝင်စားသည်။"
+            },
+            {
+              "target": "He is good at mathematics.",
+              "reading": "",
+              "meaningMm": "သူ သင်္ချာတွင် တော်သည်။"
+            },
+            {
+              "target": "This book is different from that one.",
+              "reading": "",
+              "meaningMm": "ဤစာအုပ်သည် ထိုစာအုပ်နှင့် မတူပါ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Verb + preposition",
+          "bodyMm": "depend on, belong to, listen to, wait for, look after, apply for, succeed in, apologise for စသည်တို့ဖြစ်သည်။ preposition နောက်တွင် noun သို့မဟုတ် verb-ing လာရသည် — interested in learning (to learn မဟုတ်)။",
+          "examples": [
+            {
+              "target": "Success depends on hard work.",
+              "reading": "",
+              "meaningMm": "အောင်မြင်မှုသည် ကြိုးစားမှုပေါ် မူတည်သည်။"
+            },
+            {
+              "target": "She applied for a scholarship.",
+              "reading": "",
+              "meaningMm": "သူမ ပညာသင်ဆုအတွက် လျှောက်ထားခဲ့သည်။"
+            },
+            {
+              "target": "Thank you for helping me.",
+              "reading": "",
+              "meaningMm": "ကူညီသည့်အတွက် ကျေးဇူးတင်ပါသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Collocation — သဘာဝကျသည့် စကားတွဲ",
+          "bodyMm": "make a decision, do homework, take a photo, have a break ကဲ့သို့ native speaker များ တွဲသုံးသည့်ပုံစံများကို collocation ဟု ခေါ်သည်။ IELTS/TOEIC တွင် collocation မှန်ကန်မှုက lexical resource အမှတ်ကို မြှင့်ပေးသည်။ စကားလုံးတစ်ခုတည်းမဟုတ်ဘဲ အတွဲလိုက် လေ့လာပါ။",
+          "examples": [
+            {
+              "target": "We need to make a decision today.",
+              "reading": "",
+              "meaningMm": "ဒီနေ့ ဆုံးဖြတ်ချက် ချရန် လိုအပ်သည်။"
+            },
+            {
+              "target": "Let's take a short break.",
+              "reading": "",
+              "meaningMm": "ခဏ အနားယူကြရအောင်။"
+            },
+            {
+              "target": "He did his homework carefully.",
+              "reading": "",
+              "meaningMm": "သူ အိမ်စာကို ဂရုတစိုက် လုပ်ခဲ့သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "depend on",
+          "reading": "/dɪˈpend ɒn/",
+          "meaningMm": "မူတည်သည်"
+        },
+        {
+          "word": "belong to",
+          "reading": "/bɪˈlɒŋ tuː/",
+          "meaningMm": "ပိုင်ဆိုင်သည်"
+        },
+        {
+          "word": "apply for",
+          "reading": "/əˈplaɪ fɔː/",
+          "meaningMm": "လျှောက်ထားသည်"
+        },
+        {
+          "word": "succeed in",
+          "reading": "/səkˈsiːd ɪn/",
+          "meaningMm": "အောင်မြင်သည်"
+        },
+        {
+          "word": "responsible for",
+          "reading": "/rɪˈspɒnsəbəl fɔː/",
+          "meaningMm": "တာဝန်ရှိသော"
+        },
+        {
+          "word": "proud of",
+          "reading": "/praʊd ɒv/",
+          "meaningMm": "ဂုဏ်ယူသော"
+        },
+        {
+          "word": "afraid of",
+          "reading": "/əˈfreɪd ɒv/",
+          "meaningMm": "ကြောက်သော"
+        },
+        {
+          "word": "similar to",
+          "reading": "/ˈsɪmɪlə tuː/",
+          "meaningMm": "ဆင်တူသော"
+        },
+        {
+          "word": "collocation",
+          "reading": "/ˌkɒləˈkeɪʃən/",
+          "meaningMm": "စကားတွဲ"
+        },
+        {
+          "word": "decision",
+          "reading": "/dɪˈsɪʒən/",
+          "meaningMm": "ဆုံးဖြတ်ချက်"
+        },
+        {
+          "word": "apologise",
+          "reading": "/əˈpɒlədʒaɪz/",
+          "meaningMm": "တောင်းပန်သည်"
+        },
+        {
+          "word": "concentrate on",
+          "reading": "/ˈkɒnsəntreɪt ɒn/",
+          "meaningMm": "အာရုံစိုက်သည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "She is interested ___ learning Japanese.",
+          "options": [
+            "for",
+            "on",
+            "at",
+            "in"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "interested in ဟု တွဲသုံးရသည်။"
+        },
+        {
+          "prompt": "Our plan depends ___ the weather.",
+          "options": [
+            "at",
+            "of",
+            "on",
+            "in"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "depend on ဟု တွဲသုံးရသည်။"
+        },
+        {
+          "prompt": "What does \"depend on\" mean?",
+          "options": [
+            "မူတည်သည်",
+            "ပိုင်ဆိုင်သည်",
+            "အောင်မြင်သည်",
+            "လျှောက်ထားသည်"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"depend on\" ၏ အဓိပ္ပာယ်မှာ \"မူတည်သည်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ဂုဏ်ယူသော\"?",
+          "options": [
+            "belong to",
+            "depend on",
+            "proud of",
+            "apply for"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"ဂုဏ်ယူသော\" ကို အင်္ဂလိပ်လို \"proud of\" /praʊd ɒv/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"He did his homework carefully.\"",
+          "options": [
+            "သူ အိမ်စာကို ဂရုတစိုက် လုပ်ခဲ့သည်။",
+            "ဤစာအုပ်သည် ထိုစာအုပ်နှင့် မတူပါ။",
+            "သူမ ဓာတ်ပုံပညာကို စိတ်ဝင်စားသည်။",
+            "သူ သင်္ချာတွင် တော်သည်။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"သူ အိမ်စာကို ဂရုတစိုက် လုပ်ခဲ့သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "collocations",
+        "dependent prepositions"
+      ]
+    },
+    {
+      "id": "en-grammar-10-comparatives-superlatives",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 10,
+      "title": "Comparatives & Superlatives",
+      "titleMm": "နှိုင်းယှဉ်ပုံစံများ — comparative / superlative",
+      "level": "A2",
+      "objectivesMm": [
+        "-er/-est နှင့် more/most ကို ရွေးတတ်မည်",
+        "as...as, than, the most ကို မှန်ကန်စွာ သုံးတတ်မည်",
+        "IELTS Task 1 တွင် နှိုင်းယှဉ်စာကြောင်း ရေးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Comparative — နှစ်ခုနှိုင်းယှဉ်",
+          "bodyMm": "တိုသော adjective တွင် -er + than (bigger than)၊ ရှည်သော adjective တွင် more + adjective + than (more expensive than) သုံးသည်။ good→better, bad→worse, far→further စသည့် irregular ပုံစံများ မှတ်ပါ။ 'more better' ဟု နှစ်ထပ်မသုံးရပါ။",
+          "examples": [
+            {
+              "target": "Yangon is bigger than Mandalay.",
+              "reading": "",
+              "meaningMm": "ရန်ကုန်သည် မန္တလေးထက် ပိုကြီးသည်။"
+            },
+            {
+              "target": "This phone is more expensive than that one.",
+              "reading": "",
+              "meaningMm": "ဤဖုန်းသည် ထိုဖုန်းထက် ပိုစျေးကြီးသည်။"
+            },
+            {
+              "target": "Her English is better than mine.",
+              "reading": "",
+              "meaningMm": "သူမ၏ အင်္ဂလိပ်စာသည် ကျွန်တော့်ထက် ပိုကောင်းသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Superlative — အမြင့်ဆုံး",
+          "bodyMm": "the + -est သို့မဟုတ် the most + adjective ဖြစ်သည်။ in + နေရာ/အဖွဲ့ (the tallest building in the city)၊ of + အစု (the best of all) တွဲသုံးသည်။ the ကို မမေ့ပါနှင့်။",
+          "examples": [
+            {
+              "target": "Mount Everest is the highest mountain in the world.",
+              "reading": "",
+              "meaningMm": "ဧဝရတ်တောင်သည် ကမ္ဘာ့အမြင့်ဆုံးတောင် ဖြစ်သည်။"
+            },
+            {
+              "target": "She is the most careful driver I know.",
+              "reading": "",
+              "meaningMm": "သူမသည် ကျွန်တော်သိသမျှ အဂရုစိုက်ဆုံး ယာဉ်မောင်းသူ ဖြစ်သည်။"
+            },
+            {
+              "target": "This is the worst film I have ever seen.",
+              "reading": "",
+              "meaningMm": "ဒါသည် ကျွန်တော် ကြည့်ဖူးသမျှ အဆိုးဆုံး ရုပ်ရှင် ဖြစ်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "as...as နှင့် အဆင့်ပြ ပုံစံများ",
+          "bodyMm": "as + adjective + as ဖြင့် တူညီကြောင်း၊ not as...as ဖြင့် မတူကြောင်း ပြသည်။ much/far + comparative ဖြင့် ကွာခြားချက်ကြီးကြောင်း၊ slightly + comparative ဖြင့် အနည်းငယ်ကွာကြောင်း ပြနိုင်သည် — Task 1 တွင် အသုံးဝင်သည်။",
+          "examples": [
+            {
+              "target": "He is as tall as his father.",
+              "reading": "",
+              "meaningMm": "သူသည် သူ့ဖခင်နှင့် အရပ်တူသည်။"
+            },
+            {
+              "target": "Sales were much higher in June.",
+              "reading": "",
+              "meaningMm": "ဇွန်လတွင် ရောင်းအား အများကြီး ပိုမြင့်ခဲ့သည်။"
+            },
+            {
+              "target": "The second option is slightly cheaper.",
+              "reading": "",
+              "meaningMm": "ဒုတိယရွေးချယ်မှုသည် အနည်းငယ် ပိုစျေးသက်သာသည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "compare",
+          "reading": "/kəmˈpeə/",
+          "meaningMm": "နှိုင်းယှဉ်သည်"
+        },
+        {
+          "word": "expensive",
+          "reading": "/ɪkˈspensɪv/",
+          "meaningMm": "စျေးကြီးသော"
+        },
+        {
+          "word": "cheap",
+          "reading": "/tʃiːp/",
+          "meaningMm": "စျေးသက်သာသော"
+        },
+        {
+          "word": "slightly",
+          "reading": "/ˈslaɪtli/",
+          "meaningMm": "အနည်းငယ်"
+        },
+        {
+          "word": "much higher",
+          "reading": "/mʌtʃ ˈhaɪə/",
+          "meaningMm": "အများကြီး ပိုမြင့်"
+        },
+        {
+          "word": "equal",
+          "reading": "/ˈiːkwəl/",
+          "meaningMm": "တူညီသော"
+        },
+        {
+          "word": "difference",
+          "reading": "/ˈdɪfrəns/",
+          "meaningMm": "ကွာခြားချက်"
+        },
+        {
+          "word": "similar",
+          "reading": "/ˈsɪmɪlə/",
+          "meaningMm": "ဆင်တူသော"
+        },
+        {
+          "word": "popular",
+          "reading": "/ˈpɒpjələ/",
+          "meaningMm": "လူကြိုက်များသော"
+        },
+        {
+          "word": "comfortable",
+          "reading": "/ˈkʌmftəbəl/",
+          "meaningMm": "သက်တောင့်သက်သာရှိသော"
+        },
+        {
+          "word": "dangerous",
+          "reading": "/ˈdeɪndʒərəs/",
+          "meaningMm": "အန္တရာယ်ရှိသော"
+        },
+        {
+          "word": "useful",
+          "reading": "/ˈjuːsfəl/",
+          "meaningMm": "အသုံးဝင်သော"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "This exercise is ___ than the last one.",
+          "options": [
+            "most easy",
+            "more easy",
+            "easier",
+            "easiest"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "easy သည် တိုသော adjective ဖြစ်ပြီး y ကို i ပြောင်း၍ -er ထည့်သည်။"
+        },
+        {
+          "prompt": "She is the ___ student in the class.",
+          "options": [
+            "best",
+            "good",
+            "better",
+            "more good"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "အမြင့်ဆုံးအတွက် the best သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"compare\" mean?",
+          "options": [
+            "နှိုင်းယှဉ်သည်",
+            "အနည်းငယ်",
+            "စျေးကြီးသော",
+            "စျေးသက်သာသော"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"compare\" ၏ အဓိပ္ပာယ်မှာ \"နှိုင်းယှဉ်သည်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"တူညီသော\"?",
+          "options": [
+            "equal",
+            "compare",
+            "expensive",
+            "cheap"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"တူညီသော\" ကို အင်္ဂလိပ်လို \"equal\" /ˈiːkwəl/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"The second option is slightly cheaper.\"",
+          "options": [
+            "သူမ၏ အင်္ဂလိပ်စာသည် ကျွန်တော့်ထက် ပိုကောင်းသည်။",
+            "ရန်ကုန်သည် မန္တလေးထက် ပိုကြီးသည်။",
+            "ဒုတိယရွေးချယ်မှုသည် အနည်းငယ် ပိုစျေးသက်သာသည်။",
+            "ဤဖုန်းသည် ထိုဖုန်းထက် ပိုစျေးကြီးသည်။"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ဒုတိယရွေးချယ်မှုသည် အနည်းငယ် ပိုစျေးသက်သာသည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "comparatives",
+        "superlatives",
+        "task 1"
+      ]
+    },
+    {
+      "id": "en-grammar-11-modals-ability-permission",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 11,
+      "title": "Modals: Ability, Permission & Requests",
+      "titleMm": "Modal verb များ — စွမ်းရည်၊ ခွင့်ပြုချက်၊ တောင်းဆိုမှု",
+      "level": "A2",
+      "objectivesMm": [
+        "can/could/be able to ကို ခွဲခြားသုံးတတ်မည်",
+        "may/might ဖြင့် ခွင့်ပြုချက်တောင်းတတ်မည်",
+        "ယဉ်ကျေးသော တောင်းဆိုမှုပုံစံများ သုံးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Ability — can / could / be able to",
+          "bodyMm": "လက်ရှိစွမ်းရည်အတွက် can၊ အတိတ်စွမ်းရည်ယေဘုယျအတွက် could၊ အတိတ်တွင် အမှန်တကယ် အောင်မြင်ခဲ့လျှင် was able to / managed to သုံးသည်။ modal နောက်တွင် base verb လိုက်ပြီး to မထည့်ပါ — 'can to swim' မဟုတ်ပါ။",
+          "examples": [
+            {
+              "target": "She can speak three languages.",
+              "reading": "",
+              "meaningMm": "သူမ ဘာသာစကား သုံးမျိုး ပြောနိုင်သည်။"
+            },
+            {
+              "target": "When I was young, I could run very fast.",
+              "reading": "",
+              "meaningMm": "ငယ်စဉ်က အလွန်မြန်မြန် ပြေးနိုင်ခဲ့သည်။"
+            },
+            {
+              "target": "After months of practice, he was able to pass the test.",
+              "reading": "",
+              "meaningMm": "လပေါင်းများစွာ လေ့ကျင့်ပြီးနောက် သူ စာမေးပွဲ အောင်နိုင်ခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Permission — can / could / may",
+          "bodyMm": "ခွင့်ပြုချက်တောင်းရာတွင် can က ပုံမှန်၊ could က ပိုယဉ်ကျေး၊ may က အတရားဝင်ဆုံး ဖြစ်သည်။ အဖြေပေးရာတွင် 'Yes, you can' / 'Of course' သုံးနိုင်သည်။ may not သည် 'ခွင့်မပြု' ဟု အဓိပ္ပာယ်ရသည်။",
+          "examples": [
+            {
+              "target": "May I come in?",
+              "reading": "",
+              "meaningMm": "ဝင်လာလို့ ရပါသလား။"
+            },
+            {
+              "target": "Could I borrow your pen?",
+              "reading": "",
+              "meaningMm": "သင့်ဘောပင် ငှားလို့ ရမလား။"
+            },
+            {
+              "target": "You may not park here.",
+              "reading": "",
+              "meaningMm": "ဒီနေရာတွင် ကားရပ်၍ မရပါ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Requests — ယဉ်ကျေးစွာ တောင်းဆိုခြင်း",
+          "bodyMm": "Could you...? / Would you mind + verb-ing? / Would you please...? ပုံစံများသည် တိုက်ရိုက် imperative ထက် ပိုယဉ်ကျေးသည်။ TOEIC နှင့် အလုပ်ခွင်အီးမေးလ်တွင် အရေးကြီးသည်။ Would you mind နောက်တွင် -ing လိုက်သည်ကို သတိထားပါ။",
+          "examples": [
+            {
+              "target": "Could you send me the report, please?",
+              "reading": "",
+              "meaningMm": "အစီရင်ခံစာ ပို့ပေးနိုင်မလား။"
+            },
+            {
+              "target": "Would you mind closing the window?",
+              "reading": "",
+              "meaningMm": "ပြတင်းပေါက် ပိတ်ပေးလို့ ရမလား။"
+            },
+            {
+              "target": "Would you please repeat that?",
+              "reading": "",
+              "meaningMm": "ကျေးဇူးပြု၍ ထပ်ပြောပေးပါ။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ability",
+          "reading": "/əˈbɪləti/",
+          "meaningMm": "စွမ်းရည်"
+        },
+        {
+          "word": "permission",
+          "reading": "/pəˈmɪʃən/",
+          "meaningMm": "ခွင့်ပြုချက်"
+        },
+        {
+          "word": "request",
+          "reading": "/rɪˈkwest/",
+          "meaningMm": "တောင်းဆိုမှု"
+        },
+        {
+          "word": "polite",
+          "reading": "/pəˈlaɪt/",
+          "meaningMm": "ယဉ်ကျေးသော"
+        },
+        {
+          "word": "borrow",
+          "reading": "/ˈbɒrəʊ/",
+          "meaningMm": "ငှားယူသည်"
+        },
+        {
+          "word": "lend",
+          "reading": "/lend/",
+          "meaningMm": "ငှားပေးသည်"
+        },
+        {
+          "word": "manage to",
+          "reading": "/ˈmænɪdʒ tuː/",
+          "meaningMm": "အောင်မြင်စွာ လုပ်နိုင်သည်"
+        },
+        {
+          "word": "formal",
+          "reading": "/ˈfɔːməl/",
+          "meaningMm": "တရားဝင်ဆန်သော"
+        },
+        {
+          "word": "informal",
+          "reading": "/ɪnˈfɔːməl/",
+          "meaningMm": "ပေါ့ပေါ့ပါးပါး"
+        },
+        {
+          "word": "repeat",
+          "reading": "/rɪˈpiːt/",
+          "meaningMm": "ထပ်ပြောသည်"
+        },
+        {
+          "word": "allow",
+          "reading": "/əˈlaʊ/",
+          "meaningMm": "ခွင့်ပြုသည်"
+        },
+        {
+          "word": "refuse",
+          "reading": "/rɪˈfjuːz/",
+          "meaningMm": "ငြင်းပယ်သည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "___ you mind opening the door?",
+          "options": [
+            "Do",
+            "Would",
+            "Will to",
+            "Are"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "Would you mind + verb-ing သည် ယဉ်ကျေးသော တောင်းဆိုမှုပုံစံ ဖြစ်သည်။"
+        },
+        {
+          "prompt": "She ___ swim when she was five.",
+          "options": [
+            "is can",
+            "cans",
+            "can",
+            "could"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "အတိတ်စွမ်းရည်အတွက် could သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"ability\" mean?",
+          "options": [
+            "ခွင့်ပြုချက်",
+            "ယဉ်ကျေးသော",
+            "တောင်းဆိုမှု",
+            "စွမ်းရည်"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"ability\" ၏ အဓိပ္ပာယ်မှာ \"စွမ်းရည်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ငှားပေးသည်\"?",
+          "options": [
+            "permission",
+            "request",
+            "lend",
+            "ability"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"ငှားပေးသည်\" ကို အင်္ဂလိပ်လို \"lend\" /lend/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Would you please repeat that?\"",
+          "options": [
+            "လပေါင်းများစွာ လေ့ကျင့်ပြီးနောက် သူ စာမေးပွဲ အောင်နိုင်ခဲ့သည်။",
+            "ငယ်စဉ်က အလွန်မြန်မြန် ပြေးနိုင်ခဲ့သည်။",
+            "သူမ ဘာသာစကား သုံးမျိုး ပြောနိုင်သည်။",
+            "ကျေးဇူးပြု၍ ထပ်ပြောပေးပါ။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ကျေးဇူးပြု၍ ထပ်ပြောပေးပါ။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "modals",
+        "can could",
+        "requests"
+      ]
+    },
+    {
+      "id": "en-grammar-12-modals-obligation-advice",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 12,
+      "title": "Modals: Obligation, Advice & Necessity",
+      "titleMm": "Modal verb များ — တာဝန်၊ အကြံဉာဏ်၊ လိုအပ်ချက်",
+      "level": "B1",
+      "objectivesMm": [
+        "must/have to/should/ought to ကို ခွဲခြားတတ်မည်",
+        "mustn't နှင့် don't have to ကွာခြားချက် သိမည်",
+        "အကြံပေးစာကြောင်းများ ရေးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "must နှင့် have to",
+          "bodyMm": "must သည် ပြောသူ၏ ခိုင်မာသောခံစားချက်/စည်းမျဉ်း၊ have to သည် ပြင်ပအခြေအနေအရ လိုအပ်ချက်ကို ပြသည်။ အတိတ်အတွက် had to သုံးရသည် — must ၏ အတိတ်ပုံစံ မရှိပါ။",
+          "examples": [
+            {
+              "target": "You must wear a helmet on a motorbike.",
+              "reading": "",
+              "meaningMm": "ဆိုင်ကယ်စီးလျှင် ဦးထုပ် ဆောင်းရမည်။"
+            },
+            {
+              "target": "I have to leave early today.",
+              "reading": "",
+              "meaningMm": "ဒီနေ့ စောစော ထွက်ရမည်။"
+            },
+            {
+              "target": "We had to wait for two hours.",
+              "reading": "",
+              "meaningMm": "နှစ်နာရီ စောင့်ခဲ့ရသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "mustn't နှင့် don't have to — အရေးကြီး ကွာခြားချက်",
+          "bodyMm": "mustn't = လုံးဝမလုပ်ရ (တားမြစ်)၊ don't have to = လုပ်ရန်မလို (ရွေးချယ်နိုင်) ဖြစ်သည်။ ဤနှစ်ခုကို ရောမိလျှင် အဓိပ္ပာယ် လုံးဝပြောင်းသွားသည်။ စာမေးပွဲများတွင် မကြာခဏ စစ်ဆေးသည်။",
+          "examples": [
+            {
+              "target": "You mustn't smoke in the hospital.",
+              "reading": "",
+              "meaningMm": "ဆေးရုံတွင် ဆေးလိပ် မသောက်ရ။"
+            },
+            {
+              "target": "You don't have to come tomorrow.",
+              "reading": "",
+              "meaningMm": "မနက်ဖြန် လာရန် မလိုပါ။"
+            },
+            {
+              "target": "Students must not use phones during the exam.",
+              "reading": "",
+              "meaningMm": "စာမေးပွဲအတွင်း ကျောင်းသားများ ဖုန်း မသုံးရ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "should / ought to / had better — အကြံဉာဏ်",
+          "bodyMm": "should သည် ယေဘုယျအကြံ၊ had better သည် ပိုခိုင်မာပြီး မလုပ်လျှင် ဆိုးကျိုးရှိမည်ဟု သတိပေးသည့်သဘော ဆောင်သည်။ should have + V3 ဖြင့် အတိတ်က လုပ်သင့်ခဲ့သည်ကို နောင်တသဘော ဖော်ပြနိုင်သည်။",
+          "examples": [
+            {
+              "target": "You should drink more water.",
+              "reading": "",
+              "meaningMm": "ရေ ပိုသောက်သင့်သည်။"
+            },
+            {
+              "target": "We had better hurry or we will miss the bus.",
+              "reading": "",
+              "meaningMm": "မြန်မြန်လုပ်သင့်သည်၊ မဟုတ်လျှင် ဘတ်စ်ကား လွတ်မည်။"
+            },
+            {
+              "target": "I should have studied harder.",
+              "reading": "",
+              "meaningMm": "ပိုကြိုးစား လေ့လာခဲ့သင့်သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "obligation",
+          "reading": "/ˌɒblɪˈɡeɪʃən/",
+          "meaningMm": "တာဝန်"
+        },
+        {
+          "word": "advice",
+          "reading": "/ədˈvaɪs/",
+          "meaningMm": "အကြံဉာဏ်"
+        },
+        {
+          "word": "necessary",
+          "reading": "/ˈnesəsəri/",
+          "meaningMm": "လိုအပ်သော"
+        },
+        {
+          "word": "forbidden",
+          "reading": "/fəˈbɪdən/",
+          "meaningMm": "တားမြစ်ထားသော"
+        },
+        {
+          "word": "rule",
+          "reading": "/ruːl/",
+          "meaningMm": "စည်းမျဉ်း"
+        },
+        {
+          "word": "helmet",
+          "reading": "/ˈhelmɪt/",
+          "meaningMm": "ဦးထုပ်"
+        },
+        {
+          "word": "hurry",
+          "reading": "/ˈhʌri/",
+          "meaningMm": "အမြန်လုပ်သည်"
+        },
+        {
+          "word": "regret",
+          "reading": "/rɪˈɡret/",
+          "meaningMm": "နောင်တ"
+        },
+        {
+          "word": "recommend",
+          "reading": "/ˌrekəˈmend/",
+          "meaningMm": "အကြံပြုသည်"
+        },
+        {
+          "word": "uniform",
+          "reading": "/ˈjuːnɪfɔːm/",
+          "meaningMm": "ဝတ်စုံ"
+        },
+        {
+          "word": "law",
+          "reading": "/lɔː/",
+          "meaningMm": "ဥပဒေ"
+        },
+        {
+          "word": "optional",
+          "reading": "/ˈɒpʃənəl/",
+          "meaningMm": "ရွေးချယ်နိုင်သော"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "You ___ pay for the ticket; it is free.",
+          "options": [
+            "should not to",
+            "mustn't",
+            "don't have to",
+            "must"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "အခမဲ့ဖြစ်သောကြောင့် ပေးရန် မလိုပါ — don't have to သုံးသည်။"
+        },
+        {
+          "prompt": "Visitors ___ touch the paintings.",
+          "options": [
+            "mustn't",
+            "needn't to",
+            "don't have to",
+            "had better to"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "တားမြစ်ချက်ဖြစ်သောကြောင့် mustn't သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"obligation\" mean?",
+          "options": [
+            "တားမြစ်ထားသော",
+            "အကြံဉာဏ်",
+            "တာဝန်",
+            "လိုအပ်သော"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"obligation\" ၏ အဓိပ္ပာယ်မှာ \"တာဝန်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ဦးထုပ်\"?",
+          "options": [
+            "obligation",
+            "necessary",
+            "advice",
+            "helmet"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"ဦးထုပ်\" ကို အင်္ဂလိပ်လို \"helmet\" /ˈhelmɪt/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"I should have studied harder.\"",
+          "options": [
+            "ဆိုင်ကယ်စီးလျှင် ဦးထုပ် ဆောင်းရမည်။",
+            "ပိုကြိုးစား လေ့လာခဲ့သင့်သည်။",
+            "နှစ်နာရီ စောင့်ခဲ့ရသည်။",
+            "ဒီနေ့ စောစော ထွက်ရမည်။"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ပိုကြိုးစား လေ့လာခဲ့သင့်သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "modals",
+        "must",
+        "should"
+      ]
+    },
+    {
+      "id": "en-grammar-13-modals-deduction",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 13,
+      "title": "Modals of Deduction & Possibility",
+      "titleMm": "Modal verb များ — ခန့်မှန်းကောက်ချက်",
+      "level": "B2",
+      "objectivesMm": [
+        "must/can't/might ဖြင့် ခန့်မှန်းချက် အဆင့်ခွဲတတ်မည်",
+        "အတိတ်ခန့်မှန်းချက် modal + have + V3 သုံးတတ်မည်",
+        "may/might/could ဖြစ်နိုင်ခြေ ဖော်ပြတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "လက်ရှိ ခန့်မှန်းချက်",
+          "bodyMm": "သေချာသလောက်ရှိလျှင် must (He must be tired — တစ်နေ့လုံး အလုပ်လုပ်ခဲ့သည်)၊ မဖြစ်နိုင်ဟု သေချာလျှင် can't၊ ဖြစ်နိုင်ခြေရှိရုံဆိုလျှင် may/might/could သုံးသည်။ must ၏ ဆန့်ကျင်ဘက်မှာ mustn't မဟုတ်ဘဲ can't ဖြစ်သည်ကို သတိထားပါ။",
+          "examples": [
+            {
+              "target": "She must be at home; the lights are on.",
+              "reading": "",
+              "meaningMm": "မီးလင်းနေသောကြောင့် သူမ အိမ်တွင် ရှိနေရမည်။"
+            },
+            {
+              "target": "That can't be true.",
+              "reading": "",
+              "meaningMm": "ဒါ မမှန်နိုင်ပါ။"
+            },
+            {
+              "target": "He might be late because of traffic.",
+              "reading": "",
+              "meaningMm": "ယာဉ်ကြောပိတ်သောကြောင့် သူ နောက်ကျနိုင်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အတိတ် ခန့်မှန်းချက်",
+          "bodyMm": "modal + have + past participle ပုံစံဖြစ်သည် — must have left (ထွက်သွားပြီး ဖြစ်ရမည်)၊ can't have seen (မမြင်ခဲ့ရနိုင်ပါ)၊ might have forgotten (မေ့သွားနိုင်သည်)။ Listening တွင် ပြောသူ၏ ယုံကြည်မှုအဆင့်ကို နားလည်ရန် အရေးကြီးသည်။",
+          "examples": [
+            {
+              "target": "She must have missed the bus.",
+              "reading": "",
+              "meaningMm": "သူမ ဘတ်စ်ကား လွတ်သွားပြီး ဖြစ်ရမည်။"
+            },
+            {
+              "target": "He can't have finished already.",
+              "reading": "",
+              "meaningMm": "သူ ပြီးသွားပြီး မဖြစ်နိုင်ပါ။"
+            },
+            {
+              "target": "They might have taken a different road.",
+              "reading": "",
+              "meaningMm": "သူတို့ လမ်းအခြား ယူသွားနိုင်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "ဖြစ်နိုင်ခြေ ဖော်ပြနည်း အဆင့်များ",
+          "bodyMm": "will certainly > will probably > may/might/could > probably won't > certainly won't ဟု အဆင့်ခွဲနိုင်သည်။ IELTS Writing တွင် အနာဂတ်အကြောင်း ရေးရာတွင် ဤ hedging (မသေချာမှုပြခြင်း) က academic style ကို ပြသည်။",
+          "examples": [
+            {
+              "target": "Prices may rise next year.",
+              "reading": "",
+              "meaningMm": "နောက်နှစ် စျေးနှုန်းများ တက်နိုင်သည်။"
+            },
+            {
+              "target": "This policy could reduce pollution.",
+              "reading": "",
+              "meaningMm": "ဤမူဝါဒသည် ညစ်ညမ်းမှုကို လျှော့ချနိုင်သည်။"
+            },
+            {
+              "target": "The plan will probably succeed.",
+              "reading": "",
+              "meaningMm": "အစီအစဉ်သည် အောင်မြင်ရန် ဖြစ်နိုင်ခြေများသည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deduction",
+          "reading": "/dɪˈdʌkʃən/",
+          "meaningMm": "ကောက်ချက်"
+        },
+        {
+          "word": "certainly",
+          "reading": "/ˈsɜːtənli/",
+          "meaningMm": "သေချာစွာ"
+        },
+        {
+          "word": "possibly",
+          "reading": "/ˈpɒsəbli/",
+          "meaningMm": "ဖြစ်နိုင်ခြေရှိစွာ"
+        },
+        {
+          "word": "evidence",
+          "reading": "/ˈevɪdəns/",
+          "meaningMm": "သက်သေ"
+        },
+        {
+          "word": "likely",
+          "reading": "/ˈlaɪkli/",
+          "meaningMm": "ဖြစ်နိုင်ခြေများသော"
+        },
+        {
+          "word": "unlikely",
+          "reading": "/ʌnˈlaɪkli/",
+          "meaningMm": "ဖြစ်နိုင်ခြေနည်းသော"
+        },
+        {
+          "word": "forget",
+          "reading": "/fəˈɡet/",
+          "meaningMm": "မေ့သည်"
+        },
+        {
+          "word": "traffic",
+          "reading": "/ˈtræfɪk/",
+          "meaningMm": "ယာဉ်ကြော"
+        },
+        {
+          "word": "conclusion",
+          "reading": "/kənˈkluːʒən/",
+          "meaningMm": "နိဂုံးချုပ်"
+        },
+        {
+          "word": "assume",
+          "reading": "/əˈsjuːm/",
+          "meaningMm": "ယူဆသည်"
+        },
+        {
+          "word": "guess",
+          "reading": "/ɡes/",
+          "meaningMm": "ခန့်မှန်းသည်"
+        },
+        {
+          "word": "perhaps",
+          "reading": "/pəˈhæps/",
+          "meaningMm": "ဖြစ်ကောင်းဖြစ်မည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "He worked all night, so he ___ be exhausted.",
+          "options": [
+            "mustn't",
+            "can't",
+            "shouldn't to",
+            "must"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "သက်သေအရ သေချာသလောက်ရှိသောကြောင့် must သုံးသည်။"
+        },
+        {
+          "prompt": "She ___ have forgotten the meeting; she is not here.",
+          "options": [
+            "might",
+            "can to",
+            "would to",
+            "must to"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "အတိတ်ဖြစ်နိုင်ခြေအတွက် might have + V3 သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"deduction\" mean?",
+          "options": [
+            "ဖြစ်နိုင်ခြေရှိစွာ",
+            "သက်သေ",
+            "ကောက်ချက်",
+            "သေချာစွာ"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"deduction\" ၏ အဓိပ္ပာယ်မှာ \"ကောက်ချက်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ဖြစ်နိုင်ခြေနည်းသော\"?",
+          "options": [
+            "possibly",
+            "certainly",
+            "unlikely",
+            "deduction"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"ဖြစ်နိုင်ခြေနည်းသော\" ကို အင်္ဂလိပ်လို \"unlikely\" /ʌnˈlaɪkli/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"The plan will probably succeed.\"",
+          "options": [
+            "ဒါ မမှန်နိုင်ပါ။",
+            "အစီအစဉ်သည် အောင်မြင်ရန် ဖြစ်နိုင်ခြေများသည်။",
+            "ယာဉ်ကြောပိတ်သောကြောင့် သူ နောက်ကျနိုင်သည်။",
+            "မီးလင်းနေသောကြောင့် သူမ အိမ်တွင် ရှိနေရမည်။"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"အစီအစဉ်သည် အောင်မြင်ရန် ဖြစ်နိုင်ခြေများသည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "modals",
+        "deduction",
+        "possibility"
+      ]
+    },
+    {
+      "id": "en-grammar-14-conditionals-zero-first",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 14,
+      "title": "Conditionals: Zero & First",
+      "titleMm": "Conditionals — Zero နှင့် First",
+      "level": "B1",
+      "objectivesMm": [
+        "အမြဲမှန်သည့် zero conditional သုံးတတ်မည်",
+        "ဖြစ်နိုင်သည့် first conditional သုံးတတ်မည်",
+        "unless / as long as / in case ကို ခွဲခြားတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Zero conditional — အမြဲမှန်သည့် စည်းမျဉ်း",
+          "bodyMm": "If + Present Simple, Present Simple ဖြစ်သည်။ သိပ္ပံအမှန်တရား၊ အလေ့အထ၊ ညွှန်ကြားချက်များအတွက် သုံးသည်။ if အစား when သုံးနိုင်လျှင် zero conditional ဖြစ်ကြောင်း သိနိုင်သည်။",
+          "examples": [
+            {
+              "target": "If you heat ice, it melts.",
+              "reading": "",
+              "meaningMm": "ရေခဲကို အပူပေးလျှင် အရည်ပျော်သည်။"
+            },
+            {
+              "target": "If I drink coffee at night, I cannot sleep.",
+              "reading": "",
+              "meaningMm": "ညဘက် ကော်ဖီသောက်လျှင် မအိပ်နိုင်ပါ။"
+            },
+            {
+              "target": "Plants die if they do not get water.",
+              "reading": "",
+              "meaningMm": "ရေမရလျှင် အပင်များ သေသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "First conditional — ဖြစ်နိုင်သည့် အနာဂတ်",
+          "bodyMm": "If + Present Simple, will + base verb ဖြစ်သည်။ if အပိုင်းတွင် will မထည့်ရပါ — 'If it will rain' မဟုတ်ပါ။ အနာဂတ်တွင် အမှန်တကယ် ဖြစ်နိုင်သည်ဟု ယူဆသည့် အခြေအနေများအတွက် သုံးသည်။",
+          "examples": [
+            {
+              "target": "If it rains tomorrow, we will stay at home.",
+              "reading": "",
+              "meaningMm": "မနက်ဖြန် မိုးရွာလျှင် အိမ်တွင် နေမည်။"
+            },
+            {
+              "target": "She will pass if she studies hard.",
+              "reading": "",
+              "meaningMm": "ကြိုးစားလေ့လာလျှင် သူမ အောင်မည်။"
+            },
+            {
+              "target": "If you hurry, you will catch the train.",
+              "reading": "",
+              "meaningMm": "မြန်မြန်လုပ်လျှင် ရထား မီမည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "unless / as long as / in case",
+          "bodyMm": "unless = if...not (Unless you study, you will fail)၊ as long as = အခြေအနေပြည့်စုံသရွေ့၊ in case = ကြိုတင်သတိအနေဖြင့် (Take an umbrella in case it rains) ဖြစ်သည်။ in case နောက်တွင် Present Simple လိုက်သည်။",
+          "examples": [
+            {
+              "target": "You will not pass unless you practise.",
+              "reading": "",
+              "meaningMm": "မလေ့ကျင့်လျှင် အောင်မည် မဟုတ်ပါ။"
+            },
+            {
+              "target": "You can borrow my car as long as you drive carefully.",
+              "reading": "",
+              "meaningMm": "ဂရုတစိုက် မောင်းသရွေ့ ကား ငှားနိုင်သည်။"
+            },
+            {
+              "target": "Take some water in case you get thirsty.",
+              "reading": "",
+              "meaningMm": "ရေဆာလျှင် သောက်ရန် ရေ အနည်းငယ် ယူသွားပါ။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "condition",
+          "reading": "/kənˈdɪʃən/",
+          "meaningMm": "အခြေအနေ"
+        },
+        {
+          "word": "melt",
+          "reading": "/melt/",
+          "meaningMm": "အရည်ပျော်သည်"
+        },
+        {
+          "word": "unless",
+          "reading": "/ʌnˈles/",
+          "meaningMm": "မဟုတ်လျှင်"
+        },
+        {
+          "word": "in case",
+          "reading": "/ɪn keɪs/",
+          "meaningMm": "ဖြစ်လာလျှင်ဟု ကြိုတင်"
+        },
+        {
+          "word": "as long as",
+          "reading": "/æz lɒŋ æz/",
+          "meaningMm": "သရွေ့"
+        },
+        {
+          "word": "result",
+          "reading": "/rɪˈzʌlt/",
+          "meaningMm": "ရလဒ်"
+        },
+        {
+          "word": "warning",
+          "reading": "/ˈwɔːnɪŋ/",
+          "meaningMm": "သတိပေးချက်"
+        },
+        {
+          "word": "promise",
+          "reading": "/ˈprɒmɪs/",
+          "meaningMm": "ကတိ"
+        },
+        {
+          "word": "threat",
+          "reading": "/θret/",
+          "meaningMm": "ခြိမ်းခြောက်မှု"
+        },
+        {
+          "word": "likely",
+          "reading": "/ˈlaɪkli/",
+          "meaningMm": "ဖြစ်နိုင်ခြေများသော"
+        },
+        {
+          "word": "freeze",
+          "reading": "/friːz/",
+          "meaningMm": "ခဲသည်"
+        },
+        {
+          "word": "boil",
+          "reading": "/bɔɪl/",
+          "meaningMm": "ဆူသည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "If she ___ hard, she will pass.",
+          "options": [
+            "studying",
+            "studied yesterday",
+            "will study",
+            "studies"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "first conditional ၏ if အပိုင်းတွင် Present Simple သုံးသည်။"
+        },
+        {
+          "prompt": "___ you hurry, you will miss the bus.",
+          "options": [
+            "If not to",
+            "Unless",
+            "As long",
+            "In case of"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "unless သည် if...not အဓိပ္ပာယ် ဖြစ်သည်။"
+        },
+        {
+          "prompt": "What does \"condition\" mean?",
+          "options": [
+            "အခြေအနေ",
+            "ဖြစ်လာလျှင်ဟု ကြိုတင်",
+            "မဟုတ်လျှင်",
+            "အရည်ပျော်သည်"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"condition\" ၏ အဓိပ္ပာယ်မှာ \"အခြေအနေ\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ရလဒ်\"?",
+          "options": [
+            "unless",
+            "melt",
+            "condition",
+            "result"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"ရလဒ်\" ကို အင်္ဂလိပ်လို \"result\" /rɪˈzʌlt/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Take some water in case you get thirsty.\"",
+          "options": [
+            "ရေမရလျှင် အပင်များ သေသည်။",
+            "ညဘက် ကော်ဖီသောက်လျှင် မအိပ်နိုင်ပါ။",
+            "ရေခဲကို အပူပေးလျှင် အရည်ပျော်သည်။",
+            "ရေဆာလျှင် သောက်ရန် ရေ အနည်းငယ် ယူသွားပါ။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ရေဆာလျှင် သောက်ရန် ရေ အနည်းငယ် ယူသွားပါ။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "conditionals",
+        "first conditional"
+      ]
+    },
+    {
+      "id": "en-grammar-15-conditionals-second-third",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 15,
+      "title": "Conditionals: Second & Third",
+      "titleMm": "Conditionals — Second နှင့် Third",
+      "level": "B2",
+      "objectivesMm": [
+        "စိတ်ကူးယဉ် second conditional သုံးတတ်မည်",
+        "အတိတ်နောင်တ third conditional သုံးတတ်မည်",
+        "if I were you အကြံပေးပုံစံ သုံးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Second conditional — စိတ်ကူးယဉ်/မဖြစ်နိုင်သလောက်",
+          "bodyMm": "If + Past Simple, would + base verb ဖြစ်သည်။ လက်ရှိအမှန်နှင့် ဆန့်ကျင်သည့် စိတ်ကူးယဉ်အခြေအနေအတွက် သုံးသည်။ be verb ဆိုလျှင် လူတိုင်းအတွက် were သုံးနိုင်သည် — If I were rich... အကြံပေးရာတွင် If I were you, I would... ဟု သုံးသည်။",
+          "examples": [
+            {
+              "target": "If I had more time, I would travel around Myanmar.",
+              "reading": "",
+              "meaningMm": "အချိန်ပိုရှိလျှင် မြန်မာပြည်အနှံ့ ခရီးသွားမည်။"
+            },
+            {
+              "target": "If I were you, I would accept the job.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော်သာ သင်ဆိုလျှင် အလုပ်ကို လက်ခံမည်။"
+            },
+            {
+              "target": "She would buy a house if she won the lottery.",
+              "reading": "",
+              "meaningMm": "ထီပေါက်လျှင် သူမ အိမ်ဝယ်မည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Third conditional — အတိတ် မပြောင်းနိုင်တော့",
+          "bodyMm": "If + Past Perfect, would have + past participle ဖြစ်သည်။ အတိတ်တွင် မဖြစ်ခဲ့သည့်အရာကို စိတ်ကူးယဉ်ပြီး နောင်တ/ဝေဖန်မှုကို ဖော်ပြသည်။",
+          "examples": [
+            {
+              "target": "If you had left earlier, you would have caught the train.",
+              "reading": "",
+              "meaningMm": "စောစော ထွက်ခဲ့လျှင် ရထား မီခဲ့မည်။"
+            },
+            {
+              "target": "She would have passed if she had studied.",
+              "reading": "",
+              "meaningMm": "လေ့လာခဲ့လျှင် သူမ အောင်ခဲ့မည်။"
+            },
+            {
+              "target": "If it had not rained, we would have played football.",
+              "reading": "",
+              "meaningMm": "မိုးမရွာခဲ့လျှင် ဘောလုံး ကစားခဲ့မည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "would / could / might ရွေးချယ်မှု",
+          "bodyMm": "would က သေချာသောရလဒ်၊ could က စွမ်းရည်/အခွင့်အလမ်း၊ might က ဖြစ်နိုင်ခြေကို ပြသည်။ အဓိပ္ပာယ်အလိုက် ရွေးပါ။",
+          "examples": [
+            {
+              "target": "If I lived near the sea, I could swim every day.",
+              "reading": "",
+              "meaningMm": "ပင်လယ်အနီး နေလျှင် နေ့တိုင်း ရေကူးနိုင်မည်။"
+            },
+            {
+              "target": "If we had saved money, we might have bought a car.",
+              "reading": "",
+              "meaningMm": "ငွေစုခဲ့လျှင် ကား ဝယ်နိုင်ခဲ့မည်။"
+            },
+            {
+              "target": "He would help you if he could.",
+              "reading": "",
+              "meaningMm": "လုပ်နိုင်လျှင် သူ ကူညီမည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "imaginary",
+          "reading": "/ɪˈmædʒɪnəri/",
+          "meaningMm": "စိတ်ကူးယဉ်"
+        },
+        {
+          "word": "lottery",
+          "reading": "/ˈlɒtəri/",
+          "meaningMm": "ထီ"
+        },
+        {
+          "word": "regret",
+          "reading": "/rɪˈɡret/",
+          "meaningMm": "နောင်တ"
+        },
+        {
+          "word": "advice",
+          "reading": "/ədˈvaɪs/",
+          "meaningMm": "အကြံဉာဏ်"
+        },
+        {
+          "word": "opportunity",
+          "reading": "/ˌɒpəˈtjuːnəti/",
+          "meaningMm": "အခွင့်အလမ်း"
+        },
+        {
+          "word": "suppose",
+          "reading": "/səˈpəʊz/",
+          "meaningMm": "ယူဆသည်"
+        },
+        {
+          "word": "wish",
+          "reading": "/wɪʃ/",
+          "meaningMm": "ဆန္ဒရှိသည်"
+        },
+        {
+          "word": "instead",
+          "reading": "/ɪnˈsted/",
+          "meaningMm": "အစားထိုး"
+        },
+        {
+          "word": "blame",
+          "reading": "/bleɪm/",
+          "meaningMm": "အပြစ်တင်သည်"
+        },
+        {
+          "word": "situation",
+          "reading": "/ˌsɪtʃuˈeɪʃən/",
+          "meaningMm": "အခြေအနေ"
+        },
+        {
+          "word": "dream",
+          "reading": "/driːm/",
+          "meaningMm": "အိပ်မက်"
+        },
+        {
+          "word": "rich",
+          "reading": "/rɪtʃ/",
+          "meaningMm": "ချမ်းသာသော"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "If I ___ you, I would rest.",
+          "options": [
+            "will be",
+            "am",
+            "were",
+            "be"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "second conditional အကြံပေးပုံစံတွင် were သုံးသည်။"
+        },
+        {
+          "prompt": "If she had studied, she ___ passed.",
+          "options": [
+            "would has",
+            "would have",
+            "had would",
+            "will have"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "third conditional တွင် would have + V3 သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"imaginary\" mean?",
+          "options": [
+            "အကြံဉာဏ်",
+            "နောင်တ",
+            "စိတ်ကူးယဉ်",
+            "ထီ"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"imaginary\" ၏ အဓိပ္ပာယ်မှာ \"စိတ်ကူးယဉ်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ယူဆသည်\"?",
+          "options": [
+            "regret",
+            "imaginary",
+            "lottery",
+            "suppose"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"ယူဆသည်\" ကို အင်္ဂလိပ်လို \"suppose\" /səˈpəʊz/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"He would help you if he could.\"",
+          "options": [
+            "ထီပေါက်လျှင် သူမ အိမ်ဝယ်မည်။",
+            "အချိန်ပိုရှိလျှင် မြန်မာပြည်အနှံ့ ခရီးသွားမည်။",
+            "ကျွန်တော်သာ သင်ဆိုလျှင် အလုပ်ကို လက်ခံမည်။",
+            "လုပ်နိုင်လျှင် သူ ကူညီမည်။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"လုပ်နိုင်လျှင် သူ ကူညီမည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "conditionals",
+        "second conditional",
+        "third conditional"
+      ]
+    },
+    {
+      "id": "en-grammar-16-mixed-conditionals-wish",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 16,
+      "title": "Mixed Conditionals & Wish / If only",
+      "titleMm": "Mixed conditional နှင့် wish ပုံစံများ",
+      "level": "B2",
+      "objectivesMm": [
+        "အတိတ်အကြောင်း-လက်ရှိရလဒ် mixed conditional သုံးတတ်မည်",
+        "wish + Past Simple/Perfect ကို ခွဲခြားတတ်မည်",
+        "if only ဖြင့် နောင်တ ဖော်ပြတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Mixed conditional — အချိန်နှစ်ခု ရော",
+          "bodyMm": "အတိတ်အခြေအနေက လက်ရှိရလဒ်ကို သက်ရောက်လျှင် If + Past Perfect, would + base verb သုံးသည် — If I had saved money (အတိတ်), I would be rich now (လက်ရှိ)။ လက်ရှိအခြေအနေက အတိတ်ရလဒ်ကို သက်ရောက်သည့် ပုံစံလည်း ရှိသည်။",
+          "examples": [
+            {
+              "target": "If I had studied medicine, I would be a doctor now.",
+              "reading": "",
+              "meaningMm": "ဆေးပညာ လေ့လာခဲ့လျှင် ယခု ဆရာဝန် ဖြစ်နေမည်။"
+            },
+            {
+              "target": "If she were more careful, she would not have made that mistake.",
+              "reading": "",
+              "meaningMm": "ပိုဂရုစိုက်သူဆိုလျှင် ထိုအမှား လုပ်ခဲ့မည် မဟုတ်ပါ။"
+            },
+            {
+              "target": "If we had taken the map, we would not be lost now.",
+              "reading": "",
+              "meaningMm": "မြေပုံ ယူခဲ့လျှင် ယခု လမ်းပျောက်နေမည် မဟုတ်ပါ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "wish — လက်ရှိ/အတိတ် ဆန္ဒ",
+          "bodyMm": "လက်ရှိအမှန်နှင့် ဆန့်ကျင်သည့် ဆန္ဒအတွက် wish + Past Simple (I wish I knew)၊ အတိတ်နောင်တအတွက် wish + Past Perfect (I wish I had known)၊ အခြားသူ၏ အပြုအမူပြောင်းစေချင်လျှင် wish + would (I wish you would listen) သုံးသည်။",
+          "examples": [
+            {
+              "target": "I wish I could speak Japanese.",
+              "reading": "",
+              "meaningMm": "ဂျပန်စကား ပြောနိုင်ချင်သည်။"
+            },
+            {
+              "target": "She wishes she had not said that.",
+              "reading": "",
+              "meaningMm": "ထိုစကား မပြောခဲ့မိချင်ဟု သူမ ဆန္ဒရှိသည်။"
+            },
+            {
+              "target": "I wish it would stop raining.",
+              "reading": "",
+              "meaningMm": "မိုး တိတ်သွားစေချင်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "if only — ပိုပြင်းထန်သော နောင်တ",
+          "bodyMm": "if only သည် wish ထက် ပိုပြင်းထန်သော ခံစားချက်ကို ပြပြီး ပုံစံတူညီသည်။ Speaking တွင် ခံစားချက်ဖော်ပြရာ၌ အသုံးဝင်သော်လည်း အလွန်အကျွံ မသုံးပါနှင့်။",
+          "examples": [
+            {
+              "target": "If only I had more time!",
+              "reading": "",
+              "meaningMm": "အချိန်ပိုရှိလျှင် ကောင်းမှာပဲ!"
+            },
+            {
+              "target": "If only we had booked earlier.",
+              "reading": "",
+              "meaningMm": "စောစော ကြိုမှာခဲ့လျှင် ကောင်းမှာပဲ။"
+            },
+            {
+              "target": "If only he would apologise.",
+              "reading": "",
+              "meaningMm": "သူ တောင်းပန်လျှင် ကောင်းမှာပဲ။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mixed",
+          "reading": "/mɪkst/",
+          "meaningMm": "ရောနှောသော"
+        },
+        {
+          "word": "regret",
+          "reading": "/rɪˈɡret/",
+          "meaningMm": "နောင်တ"
+        },
+        {
+          "word": "wish",
+          "reading": "/wɪʃ/",
+          "meaningMm": "ဆန္ဒ"
+        },
+        {
+          "word": "instead",
+          "reading": "/ɪnˈsted/",
+          "meaningMm": "အစားထိုး"
+        },
+        {
+          "word": "careful",
+          "reading": "/ˈkeəfəl/",
+          "meaningMm": "ဂရုစိုက်သော"
+        },
+        {
+          "word": "mistake",
+          "reading": "/mɪˈsteɪk/",
+          "meaningMm": "အမှား"
+        },
+        {
+          "word": "lost",
+          "reading": "/lɒst/",
+          "meaningMm": "လမ်းပျောက်သော"
+        },
+        {
+          "word": "apologise",
+          "reading": "/əˈpɒlədʒaɪz/",
+          "meaningMm": "တောင်းပန်သည်"
+        },
+        {
+          "word": "present",
+          "reading": "/ˈprezənt/",
+          "meaningMm": "လက်ရှိ"
+        },
+        {
+          "word": "past",
+          "reading": "/pɑːst/",
+          "meaningMm": "အတိတ်"
+        },
+        {
+          "word": "result",
+          "reading": "/rɪˈzʌlt/",
+          "meaningMm": "ရလဒ်"
+        },
+        {
+          "word": "cause",
+          "reading": "/kɔːz/",
+          "meaningMm": "အကြောင်းရင်း"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "I wish I ___ taller.",
+          "options": [
+            "be",
+            "am",
+            "will be",
+            "were"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "လက်ရှိဆန္ဒအတွက် wish + Past Simple (were) သုံးသည်။"
+        },
+        {
+          "prompt": "If I had saved money, I ___ rich now.",
+          "options": [
+            "would be",
+            "am",
+            "will be yesterday",
+            "would have been yesterday"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "အတိတ်အကြောင်း၊ လက်ရှိရလဒ်အတွက် would + base verb သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"mixed\" mean?",
+          "options": [
+            "ဆန္ဒ",
+            "နောင်တ",
+            "ရောနှောသော",
+            "အစားထိုး"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"mixed\" ၏ အဓိပ္ပာယ်မှာ \"ရောနှောသော\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"အမှား\"?",
+          "options": [
+            "mixed",
+            "regret",
+            "wish",
+            "mistake"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"အမှား\" ကို အင်္ဂလိပ်လို \"mistake\" /mɪˈsteɪk/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"If only he would apologise.\"",
+          "options": [
+            "သူ တောင်းပန်လျှင် ကောင်းမှာပဲ။",
+            "ပိုဂရုစိုက်သူဆိုလျှင် ထိုအမှား လုပ်ခဲ့မည် မဟုတ်ပါ။",
+            "မြေပုံ ယူခဲ့လျှင် ယခု လမ်းပျောက်နေမည် မဟုတ်ပါ။",
+            "ဆေးပညာ လေ့လာခဲ့လျှင် ယခု ဆရာဝန် ဖြစ်နေမည်။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"သူ တောင်းပန်လျှင် ကောင်းမှာပဲ။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "mixed conditional",
+        "wish",
+        "if only"
+      ]
+    },
+    {
+      "id": "en-grammar-17-passive-voice",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 17,
+      "title": "Passive Voice",
+      "titleMm": "Passive voice — ခံရသူကို အလေးပေးခြင်း",
+      "level": "B1",
+      "objectivesMm": [
+        "be + past participle ပုံစံကို tense အလိုက် ပြောင်းတတ်မည်",
+        "passive ကို ဘယ်အချိန်သုံးရမည်ကို သိမည်",
+        "by + agent လိုအပ်သည့်အခါ ထည့်တတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "ပုံသေနည်း — be + past participle",
+          "bodyMm": "Active: Someone built this house. Passive: This house was built (in 1990). be verb ကိုသာ tense အလိုက် ပြောင်းပြီး main verb မှာ အမြဲ V3 ဖြစ်သည်။ is made, was made, will be made, has been made, is being made စသည်ဖြင့် ပြောင်းသည်။",
+          "examples": [
+            {
+              "target": "This bridge was built in 1980.",
+              "reading": "",
+              "meaningMm": "ဤတံတားကို ၁၉၈၀ တွင် ဆောက်လုပ်ခဲ့သည်။"
+            },
+            {
+              "target": "English is spoken in many countries.",
+              "reading": "",
+              "meaningMm": "အင်္ဂလိပ်စကားကို နိုင်ငံများစွာတွင် ပြောဆိုကြသည်။"
+            },
+            {
+              "target": "The report will be finished tomorrow.",
+              "reading": "",
+              "meaningMm": "အစီရင်ခံစာကို မနက်ဖြန် ပြီးစီးမည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "ဘယ်အချိန် passive သုံးရမည်နည်း",
+          "bodyMm": "လုပ်သူကို မသိ/အရေးမကြီး/ထင်ရှားနေသည့်အခါ၊ လုပ်ဆောင်ခံရသည့်အရာကို အလေးပေးချင်သည့်အခါ၊ တရားဝင်/သိပ္ပံရေးသားမှုတွင် passive သုံးသည်။ IELTS Task 1 process diagram တွင် passive အဓိက သုံးရသည်။",
+          "examples": [
+            {
+              "target": "My bicycle was stolen last night.",
+              "reading": "",
+              "meaningMm": "မနေ့ညက ကျွန်တော့်စက်ဘီး အခိုးခံခဲ့ရသည်။"
+            },
+            {
+              "target": "The rice is washed and then cooked.",
+              "reading": "",
+              "meaningMm": "ဆန်ကို ဆေးပြီး ချက်သည်။"
+            },
+            {
+              "target": "Smoking is not allowed here.",
+              "reading": "",
+              "meaningMm": "ဒီနေရာတွင် ဆေးလိပ်သောက်ခွင့် မပြုပါ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "by + agent နှင့် အခြားပုံစံများ",
+          "bodyMm": "လုပ်သူအရေးကြီးလျှင်သာ by ဖြင့် ထည့်ပါ။ get + V3 သည် ပေါ့ပေါ့ပါးပါး ပုံစံ (He got injured) ဖြစ်သည်။ modal + be + V3 (must be done) လည်း အသုံးများသည်။",
+          "examples": [
+            {
+              "target": "The novel was written by a famous author.",
+              "reading": "",
+              "meaningMm": "ဝတ္ထုကို နာမည်ကြီးစာရေးဆရာတစ်ဦးက ရေးခဲ့သည်။"
+            },
+            {
+              "target": "This form must be completed today.",
+              "reading": "",
+              "meaningMm": "ဤဖောင်ကို ဒီနေ့ ဖြည့်ရမည်။"
+            },
+            {
+              "target": "He got hurt while playing football.",
+              "reading": "",
+              "meaningMm": "ဘောလုံးကစားရင်း သူ ဒဏ်ရာရခဲ့သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "passive",
+          "reading": "/ˈpæsɪv/",
+          "meaningMm": "passive ပုံစံ"
+        },
+        {
+          "word": "active",
+          "reading": "/ˈæktɪv/",
+          "meaningMm": "active ပုံစံ"
+        },
+        {
+          "word": "agent",
+          "reading": "/ˈeɪdʒənt/",
+          "meaningMm": "လုပ်သူ"
+        },
+        {
+          "word": "process",
+          "reading": "/ˈprəʊses/",
+          "meaningMm": "လုပ်ငန်းစဉ်"
+        },
+        {
+          "word": "invent",
+          "reading": "/ɪnˈvent/",
+          "meaningMm": "တီထွင်သည်"
+        },
+        {
+          "word": "discover",
+          "reading": "/dɪˈskʌvə/",
+          "meaningMm": "ရှာဖွေတွေ့ရှိသည်"
+        },
+        {
+          "word": "produce",
+          "reading": "/prəˈdjuːs/",
+          "meaningMm": "ထုတ်လုပ်သည်"
+        },
+        {
+          "word": "allow",
+          "reading": "/əˈlaʊ/",
+          "meaningMm": "ခွင့်ပြုသည်"
+        },
+        {
+          "word": "steal",
+          "reading": "/stiːl/",
+          "meaningMm": "ခိုးသည်"
+        },
+        {
+          "word": "injure",
+          "reading": "/ˈɪndʒə/",
+          "meaningMm": "ဒဏ်ရာရစေသည်"
+        },
+        {
+          "word": "complete",
+          "reading": "/kəmˈpliːt/",
+          "meaningMm": "ဖြည့်စွက်သည်"
+        },
+        {
+          "word": "publish",
+          "reading": "/ˈpʌblɪʃ/",
+          "meaningMm": "ထုတ်ဝေသည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "The house ___ in 1990.",
+          "options": [
+            "built",
+            "was built",
+            "builds",
+            "is build"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "အိမ်သည် ဆောက်လုပ်ခံရသောကြောင့် passive 'was built' သုံးသည်။"
+        },
+        {
+          "prompt": "This letter must ___ today.",
+          "options": [
+            "be sent",
+            "send",
+            "sent yesterday",
+            "sending"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "modal + be + V3 ပုံစံ 'must be sent' သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"passive\" mean?",
+          "options": [
+            "လုပ်ငန်းစဉ်",
+            "လုပ်သူ",
+            "active ပုံစံ",
+            "passive ပုံစံ"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"passive\" ၏ အဓိပ္ပာယ်မှာ \"passive ပုံစံ\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ရှာဖွေတွေ့ရှိသည်\"?",
+          "options": [
+            "active",
+            "agent",
+            "passive",
+            "discover"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"ရှာဖွေတွေ့ရှိသည်\" ကို အင်္ဂလိပ်လို \"discover\" /dɪˈskʌvə/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"He got hurt while playing football.\"",
+          "options": [
+            "အင်္ဂလိပ်စကားကို နိုင်ငံများစွာတွင် ပြောဆိုကြသည်။",
+            "အစီရင်ခံစာကို မနက်ဖြန် ပြီးစီးမည်။",
+            "ဘောလုံးကစားရင်း သူ ဒဏ်ရာရခဲ့သည်။",
+            "ဤတံတားကို ၁၉၈၀ တွင် ဆောက်လုပ်ခဲ့သည်။"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ဘောလုံးကစားရင်း သူ ဒဏ်ရာရခဲ့သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "passive voice",
+        "process writing"
+      ]
+    },
+    {
+      "id": "en-grammar-18-passive-reporting",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 18,
+      "title": "Advanced Passive & Reporting Structures",
+      "titleMm": "အဆင့်မြင့် passive နှင့် reporting ပုံစံများ",
+      "level": "B2",
+      "objectivesMm": [
+        "It is said that... ပုံစံ သုံးတတ်မည်",
+        "have something done ပုံစံ သုံးတတ်မည်",
+        "academic writing တွင် passive သင့်တော်စွာ သုံးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Reporting passive — It is believed that...",
+          "bodyMm": "သတင်း/academic ရေးသားမှုတွင် It is said/believed/thought that... နှင့် He is said to be... ပုံစံများ သုံးသည်။ အချက်အလက်ကို တိုက်ရိုက်မပြောဘဲ အများအမြင်အဖြစ် တင်ပြရာ၌ အသုံးဝင်သည်။",
+          "examples": [
+            {
+              "target": "It is believed that exercise improves memory.",
+              "reading": "",
+              "meaningMm": "လေ့ကျင့်ခန်းသည် မှတ်ဉာဏ်ကို တိုးတက်စေသည်ဟု ယုံကြည်ကြသည်။"
+            },
+            {
+              "target": "The company is expected to grow next year.",
+              "reading": "",
+              "meaningMm": "ကုမ္ပဏီသည် နောက်နှစ် ကြီးထွားမည်ဟု မျှော်လင့်ကြသည်။"
+            },
+            {
+              "target": "He is known to be an honest man.",
+              "reading": "",
+              "meaningMm": "သူသည် ရိုးသားသူအဖြစ် လူသိများသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "have / get something done",
+          "bodyMm": "ကိုယ်တိုင်မလုပ်ဘဲ အခြားသူကို လုပ်ခိုင်းသည့်အခါ have + object + V3 သုံးသည် — I had my hair cut (ဆံပင်ညှပ်ခံသည်၊ ကိုယ်တိုင်ညှပ်သည်မဟုတ်)။ မကောင်းသည့်ဖြစ်ရပ်အတွက်လည်း သုံးနိုင်သည် — She had her bag stolen.",
+          "examples": [
+            {
+              "target": "We had our house painted last month.",
+              "reading": "",
+              "meaningMm": "ပြီးခဲ့သည့်လက အိမ်ကို ဆေးသုတ်ခိုင်းခဲ့သည်။"
+            },
+            {
+              "target": "He had his car repaired yesterday.",
+              "reading": "",
+              "meaningMm": "မနေ့က သူ ကား ပြင်ခိုင်းခဲ့သည်။"
+            },
+            {
+              "target": "She had her phone stolen at the market.",
+              "reading": "",
+              "meaningMm": "စျေးတွင် သူမ ဖုန်း အခိုးခံခဲ့ရသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Passive အလွန်အကျွံ မသုံးရန်",
+          "bodyMm": "Passive များလွန်းလျှင် စာလေးလံပြီး လုပ်သူပျောက်သွားတတ်သည်။ ယေဘုယျရေးသားမှုတွင် active က ပိုရှင်းလင်းသည်။ process/တရားဝင်ကြေညာချက်တွင်သာ passive ကို အဓိကထားပြီး အခြားနေရာတွင် ရောသုံးပါ။",
+          "examples": [
+            {
+              "target": "Researchers conducted the study in 2023.",
+              "reading": "",
+              "meaningMm": "သုတေသီများသည် ၂၀၂၃ တွင် လေ့လာမှု ပြုလုပ်ခဲ့သည်။"
+            },
+            {
+              "target": "The data were collected from 500 students.",
+              "reading": "",
+              "meaningMm": "အချက်အလက်များကို ကျောင်းသား ၅၀၀ ထံမှ စုဆောင်းခဲ့သည်။"
+            },
+            {
+              "target": "Mistakes were made during the process.",
+              "reading": "",
+              "meaningMm": "လုပ်ငန်းစဉ်အတွင်း အမှားများ ဖြစ်ခဲ့သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "believe",
+          "reading": "/bɪˈliːv/",
+          "meaningMm": "ယုံကြည်သည်"
+        },
+        {
+          "word": "expect",
+          "reading": "/ɪkˈspekt/",
+          "meaningMm": "မျှော်လင့်သည်"
+        },
+        {
+          "word": "report",
+          "reading": "/rɪˈpɔːt/",
+          "meaningMm": "အစီရင်ခံသည်"
+        },
+        {
+          "word": "repair",
+          "reading": "/rɪˈpeə/",
+          "meaningMm": "ပြင်ဆင်သည်"
+        },
+        {
+          "word": "research",
+          "reading": "/rɪˈsɜːtʃ/",
+          "meaningMm": "သုတေသန"
+        },
+        {
+          "word": "data",
+          "reading": "/ˈdeɪtə/",
+          "meaningMm": "အချက်အလက်များ"
+        },
+        {
+          "word": "collect",
+          "reading": "/kəˈlekt/",
+          "meaningMm": "စုဆောင်းသည်"
+        },
+        {
+          "word": "academic",
+          "reading": "/ˌækəˈdemɪk/",
+          "meaningMm": "ပညာရပ်ဆိုင်ရာ"
+        },
+        {
+          "word": "formal",
+          "reading": "/ˈfɔːməl/",
+          "meaningMm": "တရားဝင်ဆန်သော"
+        },
+        {
+          "word": "service",
+          "reading": "/ˈsɜːvɪs/",
+          "meaningMm": "ဝန်ဆောင်မှု"
+        },
+        {
+          "word": "cut",
+          "reading": "/kʌt/",
+          "meaningMm": "ညှပ်သည်/ဖြတ်သည်"
+        },
+        {
+          "word": "paint",
+          "reading": "/peɪnt/",
+          "meaningMm": "ဆေးသုတ်သည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "I had my hair ___ yesterday.",
+          "options": [
+            "cut",
+            "cutting yesterday",
+            "to cut",
+            "cuts"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "have + object + V3 ပုံစံတွင် 'cut' (V3) သုံးသည်။"
+        },
+        {
+          "prompt": "It is ___ that the Earth is round.",
+          "options": [
+            "knowing",
+            "known",
+            "knows",
+            "know"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "It is known that... သည် reporting passive ပုံစံ ဖြစ်သည်။"
+        },
+        {
+          "prompt": "What does \"believe\" mean?",
+          "options": [
+            "ယုံကြည်သည်",
+            "မျှော်လင့်သည်",
+            "အစီရင်ခံသည်",
+            "ပြင်ဆင်သည်"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"believe\" ၏ အဓိပ္ပာယ်မှာ \"ယုံကြည်သည်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"အချက်အလက်များ\"?",
+          "options": [
+            "believe",
+            "expect",
+            "report",
+            "data"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"အချက်အလက်များ\" ကို အင်္ဂလိပ်လို \"data\" /ˈdeɪtə/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Mistakes were made during the process.\"",
+          "options": [
+            "လုပ်ငန်းစဉ်အတွင်း အမှားများ ဖြစ်ခဲ့သည်။",
+            "ကုမ္ပဏီသည် နောက်နှစ် ကြီးထွားမည်ဟု မျှော်လင့်ကြသည်။",
+            "လေ့ကျင့်ခန်းသည် မှတ်ဉာဏ်ကို တိုးတက်စေသည်ဟု ယုံကြည်ကြသည်။",
+            "သူသည် ရိုးသားသူအဖြစ် လူသိများသည်။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"လုပ်ငန်းစဉ်အတွင်း အမှားများ ဖြစ်ခဲ့သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "passive",
+        "reporting",
+        "causative"
+      ]
+    },
+    {
+      "id": "en-grammar-19-reported-speech",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 19,
+      "title": "Reported Speech: Statements",
+      "titleMm": "Reported speech — ပြောစကားကို ပြန်ပြောခြင်း",
+      "level": "B1",
+      "objectivesMm": [
+        "tense တစ်ဆင့်နောက်ဆုတ်သည့် စည်းမျဉ်း သိမည်",
+        "pronoun နှင့် အချိန်စကားလုံးများ ပြောင်းတတ်မည်",
+        "say နှင့် tell ခွဲခြားသုံးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Tense နောက်ဆုတ်ခြင်း",
+          "bodyMm": "Reporting verb အတိတ်ဖြစ်လျှင် မူလ tense ကို တစ်ဆင့်နောက်ဆုတ်သည် — present→past, past→past perfect, will→would, can→could. သို့သော် အမြဲမှန်သည့်အချက်/ယခုထိမှန်နေလျှင် မပြောင်းဘဲလည်း ရသည်။",
+          "examples": [
+            {
+              "target": "She said, \"I am busy.\" → She said she was busy.",
+              "reading": "",
+              "meaningMm": "သူမ အလုပ်များကြောင်း ပြောခဲ့သည်။"
+            },
+            {
+              "target": "He said he would come the next day.",
+              "reading": "",
+              "meaningMm": "နောက်နေ့ လာမည်ဟု သူ ပြောခဲ့သည်။"
+            },
+            {
+              "target": "They said they had finished the work.",
+              "reading": "",
+              "meaningMm": "အလုပ် ပြီးပြီဟု သူတို့ ပြောခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Pronoun နှင့် အချိန်ပြောင်းလဲမှု",
+          "bodyMm": "I→he/she, my→his/her, today→that day, tomorrow→the next day, yesterday→the day before, here→there, this→that ဟု ပြောင်းရသည်။ ပြောသူ/နားထောင်သူ အမြင်မှ စဉ်းစားပါ။",
+          "examples": [
+            {
+              "target": "She said she would call me the following day.",
+              "reading": "",
+              "meaningMm": "နောက်နေ့ ဖုန်းခေါ်မည်ဟု သူမ ပြောခဲ့သည်။"
+            },
+            {
+              "target": "He told me he had seen her the day before.",
+              "reading": "",
+              "meaningMm": "အရင်နေ့က သူမကို မြင်ခဲ့ဟု သူ ပြောခဲ့သည်။"
+            },
+            {
+              "target": "They said they were living there at that time.",
+              "reading": "",
+              "meaningMm": "ထိုအချိန်တွင် ထိုနေရာ၌ နေထိုင်နေဟု သူတို့ ပြောခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "say နှင့် tell",
+          "bodyMm": "tell နောက်တွင် လူ (object) မဖြစ်မနေ လိုက်ရသည် — tell me, tell him. say နောက်တွင် လူတိုက်ရိုက်မလိုက် — say that... / say to me ဟု သုံးသည်။ 'He said me' ဟု မပြောရပါ။",
+          "examples": [
+            {
+              "target": "He told me the news.",
+              "reading": "",
+              "meaningMm": "သူ သတင်းကို ကျွန်တော့်အား ပြောခဲ့သည်။"
+            },
+            {
+              "target": "She said that she was tired.",
+              "reading": "",
+              "meaningMm": "ပင်ပန်းကြောင်း သူမ ပြောခဲ့သည်။"
+            },
+            {
+              "target": "Please tell us the truth.",
+              "reading": "",
+              "meaningMm": "အမှန်ကို ပြောပြပါ။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "report",
+          "reading": "/rɪˈpɔːt/",
+          "meaningMm": "ပြန်ပြောသည်"
+        },
+        {
+          "word": "direct",
+          "reading": "/daɪˈrekt/",
+          "meaningMm": "တိုက်ရိုက်"
+        },
+        {
+          "word": "indirect",
+          "reading": "/ˌɪndəˈrekt/",
+          "meaningMm": "သွယ်ဝိုက်"
+        },
+        {
+          "word": "following day",
+          "reading": "/ˈfɒləʊɪŋ deɪ/",
+          "meaningMm": "နောက်နေ့"
+        },
+        {
+          "word": "previous",
+          "reading": "/ˈpriːviəs/",
+          "meaningMm": "အရင်"
+        },
+        {
+          "word": "truth",
+          "reading": "/truːθ/",
+          "meaningMm": "အမှန်တရား"
+        },
+        {
+          "word": "news",
+          "reading": "/njuːz/",
+          "meaningMm": "သတင်း"
+        },
+        {
+          "word": "busy",
+          "reading": "/ˈbɪzi/",
+          "meaningMm": "အလုပ်များသော"
+        },
+        {
+          "word": "promise",
+          "reading": "/ˈprɒmɪs/",
+          "meaningMm": "ကတိပေးသည်"
+        },
+        {
+          "word": "explain",
+          "reading": "/ɪkˈspleɪn/",
+          "meaningMm": "ရှင်းပြသည်"
+        },
+        {
+          "word": "mention",
+          "reading": "/ˈmenʃən/",
+          "meaningMm": "ဖော်ပြသည်"
+        },
+        {
+          "word": "admit",
+          "reading": "/ədˈmɪt/",
+          "meaningMm": "ဝန်ခံသည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "He said, \"I will help you.\" → He said he ___ help me.",
+          "options": [
+            "helps",
+            "will",
+            "would to",
+            "would"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "will သည် reported speech တွင် would ဖြစ်သွားသည်။"
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "He said me the news.",
+            "He said to tell me.",
+            "He told me the news.",
+            "He told to me news."
+          ],
+          "answerIndex": 2,
+          "explanationMm": "tell နောက်တွင် လူ object လိုက်ရသည်။"
+        },
+        {
+          "prompt": "What does \"report\" mean?",
+          "options": [
+            "သွယ်ဝိုက်",
+            "တိုက်ရိုက်",
+            "နောက်နေ့",
+            "ပြန်ပြောသည်"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"report\" ၏ အဓိပ္ပာယ်မှာ \"ပြန်ပြောသည်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"အမှန်တရား\"?",
+          "options": [
+            "truth",
+            "indirect",
+            "direct",
+            "report"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"အမှန်တရား\" ကို အင်္ဂလိပ်လို \"truth\" /truːθ/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Please tell us the truth.\"",
+          "options": [
+            "အမှန်ကို ပြောပြပါ။",
+            "အလုပ် ပြီးပြီဟု သူတို့ ပြောခဲ့သည်။",
+            "သူမ အလုပ်များကြောင်း ပြောခဲ့သည်။",
+            "နောက်နေ့ လာမည်ဟု သူ ပြောခဲ့သည်။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"အမှန်ကို ပြောပြပါ။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "reported speech",
+        "say tell"
+      ]
+    },
+    {
+      "id": "en-grammar-20-reported-questions",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 20,
+      "title": "Reported Questions, Commands & Requests",
+      "titleMm": "Reported speech — မေးခွန်း၊ အမိန့်၊ တောင်းဆိုမှု",
+      "level": "B2",
+      "objectivesMm": [
+        "reported question တွင် word order ပြောင်းတတ်မည်",
+        "if/whether သုံးတတ်မည်",
+        "tell/ask + to-infinitive ပုံစံ သုံးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Reported questions — မေးခွန်းပုံစံ ပျောက်သွားသည်",
+          "bodyMm": "Reported question တွင် subject + verb အစဉ်ဖြစ်ပြီး do/does/did ပျောက်သွားသည်၊ question mark မပါပါ။ Wh- မေးခွန်းတွင် wh- စကားလုံးကို ထိန်းထားပြီး yes/no မေးခွန်းတွင် if/whether ထည့်ရသည်။",
+          "examples": [
+            {
+              "target": "She asked where I lived.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော် ဘယ်မှာ နေသလဲဟု သူမ မေးခဲ့သည်။"
+            },
+            {
+              "target": "He asked if I was ready.",
+              "reading": "",
+              "meaningMm": "အဆင်သင့် ဖြစ်ပြီလားဟု သူ မေးခဲ့သည်။"
+            },
+            {
+              "target": "They asked what time the train left.",
+              "reading": "",
+              "meaningMm": "ရထား ဘယ်အချိန် ထွက်သလဲဟု သူတို့ မေးခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Commands နှင့် requests",
+          "bodyMm": "အမိန့်အတွက် tell + person + to-infinitive၊ တောင်းဆိုမှုအတွက် ask + person + to-infinitive၊ အငြင်းအတွက် not to သုံးသည်။ warn, advise, remind စသည့် verb များလည်း ဤပုံစံဖြင့် သုံးနိုင်သည်။",
+          "examples": [
+            {
+              "target": "The teacher told us to be quiet.",
+              "reading": "",
+              "meaningMm": "ဆရာက တိတ်တိတ်နေရန် ပြောခဲ့သည်။"
+            },
+            {
+              "target": "She asked me not to be late.",
+              "reading": "",
+              "meaningMm": "နောက်မကျရန် သူမ တောင်းဆိုခဲ့သည်။"
+            },
+            {
+              "target": "He warned us not to touch the wire.",
+              "reading": "",
+              "meaningMm": "ဝါယာကြိုးကို မထိရန် သူ သတိပေးခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Reporting verbs အဆင့်မြင့်",
+          "bodyMm": "suggest + verb-ing, apologise for + verb-ing, deny + verb-ing, promise to + verb, offer to + verb စသည်ဖြင့် verb အလိုက် ပုံစံကွဲသည်။ IELTS Speaking/Writing တွင် ပြောစကားပြန်ပြောရာ၌ စကားလုံးကြွယ်ဝမှု ပြနိုင်သည်။",
+          "examples": [
+            {
+              "target": "He suggested taking a break.",
+              "reading": "",
+              "meaningMm": "အနားယူရန် သူ အကြံပြုခဲ့သည်။"
+            },
+            {
+              "target": "She apologised for being late.",
+              "reading": "",
+              "meaningMm": "နောက်ကျသည့်အတွက် သူမ တောင်းပန်ခဲ့သည်။"
+            },
+            {
+              "target": "They offered to help us.",
+              "reading": "",
+              "meaningMm": "ကူညီရန် သူတို့ ကမ်းလှမ်းခဲ့သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "whether",
+          "reading": "/ˈweðə/",
+          "meaningMm": "လား (if အစား)"
+        },
+        {
+          "word": "command",
+          "reading": "/kəˈmɑːnd/",
+          "meaningMm": "အမိန့်"
+        },
+        {
+          "word": "warn",
+          "reading": "/wɔːn/",
+          "meaningMm": "သတိပေးသည်"
+        },
+        {
+          "word": "advise",
+          "reading": "/ədˈvaɪz/",
+          "meaningMm": "အကြံပေးသည်"
+        },
+        {
+          "word": "remind",
+          "reading": "/rɪˈmaɪnd/",
+          "meaningMm": "သတိပေးသည်"
+        },
+        {
+          "word": "suggest",
+          "reading": "/səˈdʒest/",
+          "meaningMm": "အကြံပြုသည်"
+        },
+        {
+          "word": "deny",
+          "reading": "/dɪˈnaɪ/",
+          "meaningMm": "ငြင်းဆိုသည်"
+        },
+        {
+          "word": "offer",
+          "reading": "/ˈɒfə/",
+          "meaningMm": "ကမ်းလှမ်းသည်"
+        },
+        {
+          "word": "refuse",
+          "reading": "/rɪˈfjuːz/",
+          "meaningMm": "ငြင်းပယ်သည်"
+        },
+        {
+          "word": "invite",
+          "reading": "/ɪnˈvaɪt/",
+          "meaningMm": "ဖိတ်ခေါ်သည်"
+        },
+        {
+          "word": "order",
+          "reading": "/ˈɔːdə/",
+          "meaningMm": "အမိန့်ပေးသည်"
+        },
+        {
+          "word": "request",
+          "reading": "/rɪˈkwest/",
+          "meaningMm": "တောင်းဆိုမှု"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "She asked me where ___.",
+          "options": [
+            "I lived",
+            "did I live",
+            "do I live",
+            "live I"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "reported question တွင် subject + verb အစဉ်ဖြစ်သည်။"
+        },
+        {
+          "prompt": "He told us ___ quiet.",
+          "options": [
+            "being yesterday",
+            "to be",
+            "be",
+            "are"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "tell + person + to-infinitive ပုံစံ သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"whether\" mean?",
+          "options": [
+            "သတိပေးသည်",
+            "လား (if အစား)",
+            "အမိန့်",
+            "အကြံပေးသည်"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"whether\" ၏ အဓိပ္ပာယ်မှာ \"လား (if အစား)\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"အကြံပြုသည်\"?",
+          "options": [
+            "command",
+            "warn",
+            "suggest",
+            "whether"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"အကြံပြုသည်\" ကို အင်္ဂလိပ်လို \"suggest\" /səˈdʒest/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"They offered to help us.\"",
+          "options": [
+            "ကူညီရန် သူတို့ ကမ်းလှမ်းခဲ့သည်။",
+            "အဆင်သင့် ဖြစ်ပြီလားဟု သူ မေးခဲ့သည်။",
+            "ကျွန်တော် ဘယ်မှာ နေသလဲဟု သူမ မေးခဲ့သည်။",
+            "ရထား ဘယ်အချိန် ထွက်သလဲဟု သူတို့ မေးခဲ့သည်။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ကူညီရန် သူတို့ ကမ်းလှမ်းခဲ့သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "reported questions",
+        "reporting verbs"
+      ]
+    },
+    {
+      "id": "en-grammar-21-relative-clauses",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 21,
+      "title": "Relative Clauses",
+      "titleMm": "Relative clause — who / which / that / whose",
+      "level": "B1",
+      "objectivesMm": [
+        "who/which/that/whose/where ကို ရွေးတတ်မည်",
+        "defining/non-defining clause ခွဲခြားတတ်မည်",
+        "relative pronoun ချန်ထားနိုင်သည့်နေရာ သိမည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Defining relative clause",
+          "bodyMm": "Noun ကို အတိအကျသတ်မှတ်ပေးပြီး comma မပါပါ။ လူအတွက် who/that၊ အရာဝတ္ထုအတွက် which/that၊ ပိုင်ဆိုင်မှုအတွက် whose၊ နေရာအတွက် where၊ အချိန်အတွက် when သုံးသည်။",
+          "examples": [
+            {
+              "target": "The woman who lives next door is a doctor.",
+              "reading": "",
+              "meaningMm": "ဘေးအိမ်တွင် နေထိုင်သော အမျိုးသမီးသည် ဆရာဝန် ဖြစ်သည်။"
+            },
+            {
+              "target": "This is the book that I bought yesterday.",
+              "reading": "",
+              "meaningMm": "ဒါသည် မနေ့က ဝယ်ခဲ့သော စာအုပ် ဖြစ်သည်။"
+            },
+            {
+              "target": "I know a place where we can eat cheaply.",
+              "reading": "",
+              "meaningMm": "စျေးသက်သာစွာ စားနိုင်သော နေရာတစ်ခု သိသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Non-defining relative clause",
+          "bodyMm": "အပိုအချက်အလက်ပေးပြီး comma နှစ်ခု ကြားတွင် ထားရသည်။ that ကို မသုံးရပါ။ which ဖြင့် ဝါကျတစ်ခုလုံးကို ရည်ညွှန်းနိုင်သည် — He passed the exam, which surprised everyone.",
+          "examples": [
+            {
+              "target": "My brother, who lives in Japan, is visiting us.",
+              "reading": "",
+              "meaningMm": "ဂျပန်တွင် နေထိုင်သော ကျွန်တော့်အစ်ကိုသည် လာလည်နေသည်။"
+            },
+            {
+              "target": "Yangon, which is the largest city, is very busy.",
+              "reading": "",
+              "meaningMm": "အကြီးဆုံးမြို့ဖြစ်သော ရန်ကုန်သည် အလွန်စည်ကားသည်။"
+            },
+            {
+              "target": "She arrived late, which annoyed the teacher.",
+              "reading": "",
+              "meaningMm": "သူမ နောက်ကျရောက်လာခြင်းက ဆရာ့ကို စိတ်အနှောင့်အယှက် ဖြစ်စေခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Relative pronoun ချန်ထားခြင်း",
+          "bodyMm": "Relative pronoun သည် object ဖြစ်လျှင် defining clause တွင် ချန်ထားနိုင်သည် — the book (that) I read. သို့သော် subject ဖြစ်လျှင် မချန်ရပါ — the man who called (who ချန်၍မရ)။",
+          "examples": [
+            {
+              "target": "The film we watched was exciting.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော်တို့ ကြည့်ခဲ့သော ရုပ်ရှင်သည် စိတ်လှုပ်ရှားဖွယ် ဖြစ်သည်။"
+            },
+            {
+              "target": "The student who won the prize is my friend.",
+              "reading": "",
+              "meaningMm": "ဆုရသော ကျောင်းသားသည် ကျွန်တော့်သူငယ်ချင်း ဖြစ်သည်။"
+            },
+            {
+              "target": "This is the house my grandfather built.",
+              "reading": "",
+              "meaningMm": "ဒါသည် အဘိုး ဆောက်ခဲ့သော အိမ် ဖြစ်သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "relative",
+          "reading": "/ˈrelətɪv/",
+          "meaningMm": "ဆက်စပ်သော"
+        },
+        {
+          "word": "clause",
+          "reading": "/klɔːz/",
+          "meaningMm": "ဝါကျအပိုင်း"
+        },
+        {
+          "word": "define",
+          "reading": "/dɪˈfaɪn/",
+          "meaningMm": "သတ်မှတ်သည်"
+        },
+        {
+          "word": "neighbour",
+          "reading": "/ˈneɪbə/",
+          "meaningMm": "အိမ်နီးချင်း"
+        },
+        {
+          "word": "prize",
+          "reading": "/praɪz/",
+          "meaningMm": "ဆု"
+        },
+        {
+          "word": "annoy",
+          "reading": "/əˈnɔɪ/",
+          "meaningMm": "စိတ်အနှောင့်အယှက်ဖြစ်စေသည်"
+        },
+        {
+          "word": "surprise",
+          "reading": "/səˈpraɪz/",
+          "meaningMm": "အံ့အားသင့်စေသည်"
+        },
+        {
+          "word": "whose",
+          "reading": "/huːz/",
+          "meaningMm": "မည်သူ၏"
+        },
+        {
+          "word": "whom",
+          "reading": "/huːm/",
+          "meaningMm": "မည်သူ့ကို"
+        },
+        {
+          "word": "omit",
+          "reading": "/əˈmɪt/",
+          "meaningMm": "ချန်ထားသည်"
+        },
+        {
+          "word": "essential",
+          "reading": "/ɪˈsenʃəl/",
+          "meaningMm": "မရှိမဖြစ်"
+        },
+        {
+          "word": "extra",
+          "reading": "/ˈekstrə/",
+          "meaningMm": "အပို"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "The man ___ called you is my uncle.",
+          "options": [
+            "who",
+            "which",
+            "whose",
+            "where"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "လူ subject အတွက် who သုံးသည်။"
+        },
+        {
+          "prompt": "My sister, ___ lives in Mandalay, is a nurse.",
+          "options": [
+            "which thing",
+            "that",
+            "whom thing",
+            "who"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "non-defining clause တွင် လူအတွက် who သုံးပြီး that မသုံးရပါ။"
+        },
+        {
+          "prompt": "What does \"relative\" mean?",
+          "options": [
+            "ဆက်စပ်သော",
+            "ဝါကျအပိုင်း",
+            "သတ်မှတ်သည်",
+            "အိမ်နီးချင်း"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"relative\" ၏ အဓိပ္ပာယ်မှာ \"ဆက်စပ်သော\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"စိတ်အနှောင့်အယှက်ဖြစ်စေသည်\"?",
+          "options": [
+            "define",
+            "clause",
+            "annoy",
+            "relative"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"စိတ်အနှောင့်အယှက်ဖြစ်စေသည်\" ကို အင်္ဂလိပ်လို \"annoy\" /əˈnɔɪ/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"This is the house my grandfather built.\"",
+          "options": [
+            "စျေးသက်သာစွာ စားနိုင်သော နေရာတစ်ခု သိသည်။",
+            "ဒါသည် အဘိုး ဆောက်ခဲ့သော အိမ် ဖြစ်သည်။",
+            "ဒါသည် မနေ့က ဝယ်ခဲ့သော စာအုပ် ဖြစ်သည်။",
+            "ဘေးအိမ်တွင် နေထိုင်သော အမျိုးသမီးသည် ဆရာဝန် ဖြစ်သည်။"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ဒါသည် အဘိုး ဆောက်ခဲ့သော အိမ် ဖြစ်သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "relative clauses",
+        "who which that"
+      ]
+    },
+    {
+      "id": "en-grammar-22-gerund-infinitive",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 22,
+      "title": "Gerund vs Infinitive",
+      "titleMm": "Gerund (-ing) နှင့် Infinitive (to + verb)",
+      "level": "B1",
+      "objectivesMm": [
+        "verb အလိုက် -ing/to ရွေးတတ်မည်",
+        "stop/remember/try အဓိပ္ပာယ်ပြောင်းပုံ သိမည်",
+        "preposition နောက်တွင် -ing သုံးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Verb + verb-ing နှင့် Verb + to-infinitive",
+          "bodyMm": "enjoy, finish, avoid, suggest, mind, practise နောက်တွင် -ing လိုက်သည်။ want, decide, hope, promise, agree, learn နောက်တွင် to-infinitive လိုက်သည်။ like/love/start/begin နှစ်မျိုးလုံး ရသည်။ အတွဲလိုက် မှတ်ရမည့် အမျိုးအစားဖြစ်သည်။",
+          "examples": [
+            {
+              "target": "She enjoys reading novels.",
+              "reading": "",
+              "meaningMm": "သူမ ဝတ္ထုဖတ်ရသည်ကို နှစ်သက်သည်။"
+            },
+            {
+              "target": "We decided to leave early.",
+              "reading": "",
+              "meaningMm": "စောစော ထွက်ရန် ဆုံးဖြတ်ခဲ့သည်။"
+            },
+            {
+              "target": "He avoided answering the question.",
+              "reading": "",
+              "meaningMm": "မေးခွန်းဖြေခြင်းကို သူ ရှောင်ခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အဓိပ္ပာယ်ပြောင်းသည့် verb များ",
+          "bodyMm": "stop doing = လုပ်နေသည်ကို ရပ်၊ stop to do = လုပ်ရန် ရပ်။ remember doing = လုပ်ခဲ့သည်ကို မှတ်မိ၊ remember to do = လုပ်ရန် မမေ့။ try doing = စမ်းလုပ်၊ try to do = ကြိုးစားလုပ်။ ဤကွာခြားချက်ကို စာမေးပွဲတွင် မကြာခဏ စစ်သည်။",
+          "examples": [
+            {
+              "target": "He stopped smoking last year.",
+              "reading": "",
+              "meaningMm": "မနှစ်က သူ ဆေးလိပ်သောက်ခြင်း ရပ်ခဲ့သည်။"
+            },
+            {
+              "target": "We stopped to buy some water.",
+              "reading": "",
+              "meaningMm": "ရေဝယ်ရန် ရပ်ခဲ့သည်။"
+            },
+            {
+              "target": "Please remember to lock the door.",
+              "reading": "",
+              "meaningMm": "တံခါး သော့ခတ်ရန် မမေ့ပါနှင့်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Preposition နောက်တွင် -ing",
+          "bodyMm": "Preposition (in, on, for, about, without, before, after) နောက်တွင် verb ပါလျှင် -ing ပုံစံ ဖြစ်ရသည်။ to သည် preposition ဖြစ်သည့် look forward to, be used to ပုံစံများတွင်လည်း -ing လိုက်သည် — I look forward to seeing you.",
+          "examples": [
+            {
+              "target": "Thank you for coming.",
+              "reading": "",
+              "meaningMm": "လာရောက်သည့်အတွက် ကျေးဇူးတင်ပါသည်။"
+            },
+            {
+              "target": "She left without saying goodbye.",
+              "reading": "",
+              "meaningMm": "နှုတ်မဆက်ဘဲ သူမ ထွက်သွားခဲ့သည်။"
+            },
+            {
+              "target": "I look forward to hearing from you.",
+              "reading": "",
+              "meaningMm": "သင့်ထံမှ သတင်းကြားရရန် မျှော်လင့်ပါသည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "enjoy",
+          "reading": "/ɪnˈdʒɔɪ/",
+          "meaningMm": "နှစ်သက်သည်"
+        },
+        {
+          "word": "avoid",
+          "reading": "/əˈvɔɪd/",
+          "meaningMm": "ရှောင်သည်"
+        },
+        {
+          "word": "decide",
+          "reading": "/dɪˈsaɪd/",
+          "meaningMm": "ဆုံးဖြတ်သည်"
+        },
+        {
+          "word": "promise",
+          "reading": "/ˈprɒmɪs/",
+          "meaningMm": "ကတိပေးသည်"
+        },
+        {
+          "word": "practise",
+          "reading": "/ˈpræktɪs/",
+          "meaningMm": "လေ့ကျင့်သည်"
+        },
+        {
+          "word": "remember",
+          "reading": "/rɪˈmembə/",
+          "meaningMm": "မှတ်မိသည်"
+        },
+        {
+          "word": "forget",
+          "reading": "/fəˈɡet/",
+          "meaningMm": "မေ့သည်"
+        },
+        {
+          "word": "without",
+          "reading": "/wɪˈðaʊt/",
+          "meaningMm": "မပါဘဲ"
+        },
+        {
+          "word": "forward",
+          "reading": "/ˈfɔːwəd/",
+          "meaningMm": "ရှေ့သို့"
+        },
+        {
+          "word": "suggest",
+          "reading": "/səˈdʒest/",
+          "meaningMm": "အကြံပြုသည်"
+        },
+        {
+          "word": "agree",
+          "reading": "/əˈɡriː/",
+          "meaningMm": "သဘောတူသည်"
+        },
+        {
+          "word": "refuse",
+          "reading": "/rɪˈfjuːz/",
+          "meaningMm": "ငြင်းပယ်သည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "She enjoys ___ to music.",
+          "options": [
+            "listen",
+            "listens",
+            "listening",
+            "to listen yesterday"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "enjoy နောက်တွင် verb-ing လိုက်သည်။"
+        },
+        {
+          "prompt": "I look forward to ___ you soon.",
+          "options": [
+            "seen",
+            "see",
+            "seeing",
+            "sees"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "look forward to တွင် to သည် preposition ဖြစ်သောကြောင့် -ing လိုက်သည်။"
+        },
+        {
+          "prompt": "What does \"enjoy\" mean?",
+          "options": [
+            "ကတိပေးသည်",
+            "ဆုံးဖြတ်သည်",
+            "ရှောင်သည်",
+            "နှစ်သက်သည်"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"enjoy\" ၏ အဓိပ္ပာယ်မှာ \"နှစ်သက်သည်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"မှတ်မိသည်\"?",
+          "options": [
+            "enjoy",
+            "remember",
+            "avoid",
+            "decide"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"မှတ်မိသည်\" ကို အင်္ဂလိပ်လို \"remember\" /rɪˈmembə/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"I look forward to hearing from you.\"",
+          "options": [
+            "မေးခွန်းဖြေခြင်းကို သူ ရှောင်ခဲ့သည်။",
+            "သင့်ထံမှ သတင်းကြားရရန် မျှော်လင့်ပါသည်။",
+            "စောစော ထွက်ရန် ဆုံးဖြတ်ခဲ့သည်။",
+            "သူမ ဝတ္ထုဖတ်ရသည်ကို နှစ်သက်သည်။"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"သင့်ထံမှ သတင်းကြားရရန် မျှော်လင့်ပါသည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "gerund",
+        "infinitive"
+      ]
+    },
+    {
+      "id": "en-grammar-23-phrasal-verbs",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 23,
+      "title": "Phrasal Verbs for Exams & Work",
+      "titleMm": "Phrasal verb များ — စာမေးပွဲနှင့် အလုပ်ခွင်",
+      "level": "B1",
+      "objectivesMm": [
+        "အသုံးများသော phrasal verb ၂၀ ကျော် သိမည်",
+        "separable/inseparable ပုံစံ ခွဲခြားတတ်မည်",
+        "formal writing တွင် အစားထိုးစကားလုံး ရွေးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "အသုံးများသည့် phrasal verb များ",
+          "bodyMm": "look for (ရှာသည်), look after (စောင့်ရှောက်သည်), give up (လက်လျှော့သည်), put off (ရွှေ့ဆိုင်းသည်), take off (လေယာဉ်ထွက်/ချွတ်သည်), turn on/off, find out (သိရှိလာသည်), run out of (ကုန်သွားသည်) စသည်တို့သည် နေ့စဉ်စကားနှင့် TOEIC တွင် အလွန်အသုံးများသည်။",
+          "examples": [
+            {
+              "target": "We ran out of petrol on the way.",
+              "reading": "",
+              "meaningMm": "လမ်းတွင် ဓာတ်ဆီ ကုန်သွားခဲ့သည်။"
+            },
+            {
+              "target": "She gave up smoking two years ago.",
+              "reading": "",
+              "meaningMm": "လွန်ခဲ့သည့် နှစ်နှစ်က သူမ ဆေးလိပ်သောက်ခြင်း လက်လျှော့ခဲ့သည်။"
+            },
+            {
+              "target": "Please turn off the lights when you leave.",
+              "reading": "",
+              "meaningMm": "ထွက်လျှင် မီးများ ပိတ်ပေးပါ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Object ထားရာနေရာ",
+          "bodyMm": "Separable phrasal verb တွင် object ကို ကြားထဲထည့်နိုင်သည် — turn it off (turn off it မဟုတ်)။ pronoun ဆိုလျှင် ကြားထဲ မဖြစ်မနေ ထည့်ရသည်။ look after ကဲ့သို့ inseparable များတွင် ကြားမထည့်ရပါ။",
+          "examples": [
+            {
+              "target": "I will pick you up at the station.",
+              "reading": "",
+              "meaningMm": "ဘူတာတွင် လာကြိုမည်။"
+            },
+            {
+              "target": "She looks after her younger brother.",
+              "reading": "",
+              "meaningMm": "သူမ မောင်ငယ်ကို စောင့်ရှောက်သည်။"
+            },
+            {
+              "target": "Please fill in this form.",
+              "reading": "",
+              "meaningMm": "ဤဖောင်ကို ဖြည့်ပေးပါ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Formal အစားထိုးပုံစံများ",
+          "bodyMm": "IELTS Writing ကဲ့သို့ formal ရေးသားမှုတွင် phrasal verb အစား တစ်လုံးတည်း verb သုံးလျှင် ပိုသင့်တော်သည် — put off → postpone, find out → discover, look into → investigate, bring about → cause. Speaking တွင်မူ phrasal verb က သဘာဝကျသည်။",
+          "examples": [
+            {
+              "target": "The meeting was postponed until Friday.",
+              "reading": "",
+              "meaningMm": "အစည်းအဝေးကို သောကြာနေ့ထိ ရွှေ့ဆိုင်းခဲ့သည်။"
+            },
+            {
+              "target": "Scientists discovered a new species.",
+              "reading": "",
+              "meaningMm": "သိပ္ပံပညာရှင်များသည် မျိုးစိတ်အသစ် ရှာဖွေတွေ့ရှိခဲ့သည်။"
+            },
+            {
+              "target": "We need to investigate the problem.",
+              "reading": "",
+              "meaningMm": "ပြဿနာကို စုံစမ်းစစ်ဆေးရန် လိုအပ်သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "look for",
+          "reading": "/lʊk fɔː/",
+          "meaningMm": "ရှာဖွေသည်"
+        },
+        {
+          "word": "give up",
+          "reading": "/ɡɪv ʌp/",
+          "meaningMm": "လက်လျှော့သည်"
+        },
+        {
+          "word": "put off",
+          "reading": "/pʊt ɒf/",
+          "meaningMm": "ရွှေ့ဆိုင်းသည်"
+        },
+        {
+          "word": "run out of",
+          "reading": "/rʌn aʊt ɒv/",
+          "meaningMm": "ကုန်သွားသည်"
+        },
+        {
+          "word": "find out",
+          "reading": "/faɪnd aʊt/",
+          "meaningMm": "သိရှိလာသည်"
+        },
+        {
+          "word": "pick up",
+          "reading": "/pɪk ʌp/",
+          "meaningMm": "လာကြိုသည်/ကောက်ယူသည်"
+        },
+        {
+          "word": "fill in",
+          "reading": "/fɪl ɪn/",
+          "meaningMm": "ဖြည့်စွက်သည်"
+        },
+        {
+          "word": "set up",
+          "reading": "/set ʌp/",
+          "meaningMm": "တည်ထောင်သည်"
+        },
+        {
+          "word": "carry out",
+          "reading": "/ˈkæri aʊt/",
+          "meaningMm": "ဆောင်ရွက်သည်"
+        },
+        {
+          "word": "deal with",
+          "reading": "/diːl wɪð/",
+          "meaningMm": "ကိုင်တွယ်သည်"
+        },
+        {
+          "word": "come up with",
+          "reading": "/kʌm ʌp wɪð/",
+          "meaningMm": "အကြံထုတ်သည်"
+        },
+        {
+          "word": "look forward to",
+          "reading": "/lʊk ˈfɔːwəd tuː/",
+          "meaningMm": "မျှော်လင့်သည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "Please turn ___ the TV; I cannot hear you.",
+          "options": [
+            "up with",
+            "after",
+            "out of",
+            "off"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "turn off သည် ပိတ်သည် အဓိပ္ပာယ် ဖြစ်သည်။"
+        },
+        {
+          "prompt": "We need to ___ a solution to this problem.",
+          "options": [
+            "run out",
+            "come up with",
+            "give up to",
+            "look after to"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "come up with သည် အကြံထုတ်သည် အဓိပ္ပာယ် ဖြစ်သည်။"
+        },
+        {
+          "prompt": "What does \"look for\" mean?",
+          "options": [
+            "လက်လျှော့သည်",
+            "ရွှေ့ဆိုင်းသည်",
+            "ရှာဖွေသည်",
+            "ကုန်သွားသည်"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"look for\" ၏ အဓိပ္ပာယ်မှာ \"ရှာဖွေသည်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"လာကြိုသည်/ကောက်ယူသည်\"?",
+          "options": [
+            "look for",
+            "put off",
+            "give up",
+            "pick up"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"လာကြိုသည်/ကောက်ယူသည်\" ကို အင်္ဂလိပ်လို \"pick up\" /pɪk ʌp/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"We need to investigate the problem.\"",
+          "options": [
+            "ထွက်လျှင် မီးများ ပိတ်ပေးပါ။",
+            "လမ်းတွင် ဓာတ်ဆီ ကုန်သွားခဲ့သည်။",
+            "ပြဿနာကို စုံစမ်းစစ်ဆေးရန် လိုအပ်သည်။",
+            "လွန်ခဲ့သည့် နှစ်နှစ်က သူမ ဆေးလိပ်သောက်ခြင်း လက်လျှော့ခဲ့သည်။"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ပြဿနာကို စုံစမ်းစစ်ဆေးရန် လိုအပ်သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "phrasal verbs",
+        "collocations"
+      ]
+    },
+    {
+      "id": "en-grammar-24-linking-cohesion",
+      "track": "english",
+      "unit": "Grammar",
+      "order": 24,
+      "title": "Sentence Structure, Linking & Cohesion",
+      "titleMm": "ဝါကျတည်ဆောက်ပုံ၊ ဆက်သွယ်စကားလုံးနှင့် cohesion",
+      "level": "C1",
+      "objectivesMm": [
+        "linking word အမျိုးအစားများ မှန်ကန်စွာ သုံးတတ်မည်",
+        "complex sentence များ ရေးတတ်မည်",
+        "inversion အခြေခံ သိမည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Linking words အမျိုးအစား",
+          "bodyMm": "အကြောင်းပြရန် because/since/as၊ ရလဒ်ပြရန် therefore/consequently၊ ဆန့်ကျင်ပြရန် however/although/despite၊ ထပ်ဖြည့်ရန် moreover/in addition၊ ဥပမာပေးရန် for example/such as သုံးသည်။ although + clause၊ despite + noun/-ing ဖြစ်သည်ကို ခွဲခြားပါ — Despite the rain / Although it rained.",
+          "examples": [
+            {
+              "target": "Although it was expensive, we bought it.",
+              "reading": "",
+              "meaningMm": "စျေးကြီးသော်လည်း ဝယ်ခဲ့သည်။"
+            },
+            {
+              "target": "Despite the heavy rain, the match continued.",
+              "reading": "",
+              "meaningMm": "မိုးသည်းထန်သော်လည်း ပွဲ ဆက်ကစားခဲ့သည်။"
+            },
+            {
+              "target": "The plan failed; therefore, we changed our strategy.",
+              "reading": "",
+              "meaningMm": "အစီအစဉ် မအောင်မြင်သောကြောင့် နည်းဗျူဟာ ပြောင်းခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Complex sentence တည်ဆောက်ခြင်း",
+          "bodyMm": "Main clause တစ်ခုနှင့် subordinate clause များကို ပေါင်းစပ်ခြင်းဖြင့် စာပိုဒ်၏ အဆင့်မြင့်လာသည်။ သို့သော် ဝါကျတိုင်း ရှည်နေလျှင် ဖတ်ရခက်သည် — အတို/အရှည် ရောသုံးခြင်းက ကောင်းသော writing style ဖြစ်သည်။ IELTS တွင် sentence variety ကို အမှတ်ပေးသည်။",
+          "examples": [
+            {
+              "target": "While technology has improved communication, it has also created new problems.",
+              "reading": "",
+              "meaningMm": "နည်းပညာသည် ဆက်သွယ်ရေးကို တိုးတက်စေခဲ့သော်လည်း ပြဿနာအသစ်များလည်း ဖန်တီးခဲ့သည်။"
+            },
+            {
+              "target": "Students who study regularly tend to perform better.",
+              "reading": "",
+              "meaningMm": "ပုံမှန်လေ့လာသော ကျောင်းသားများသည် ပိုမိုကောင်းမွန်စွာ လုပ်ဆောင်တတ်သည်။"
+            },
+            {
+              "target": "This trend is likely to continue.",
+              "reading": "",
+              "meaningMm": "ဤလမ်းကြောင်းသည် ဆက်လက်ဖြစ်ပေါ်ရန် ဖြစ်နိုင်ခြေများသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Inversion — အလေးပေးပုံစံ",
+          "bodyMm": "Never, Rarely, Not only, Hardly စသည့် အနုတ်သဘောစကားလုံးဖြင့် ဝါကျစလျှင် auxiliary + subject အစဉ် ပြောင်းသည် — Never have I seen such a view. Formal writing/speaking တွင် အလေးပေးရန် သုံးပြီး အလွန်အကျွံ မသုံးရပါ။",
+          "examples": [
+            {
+              "target": "Never have I seen such a beautiful sunset.",
+              "reading": "",
+              "meaningMm": "ဤမျှလှပသော နေဝင်ချိန်ကို တစ်ခါမျှ မမြင်ဖူးပါ။"
+            },
+            {
+              "target": "Not only did she pass, but she also got the highest score.",
+              "reading": "",
+              "meaningMm": "သူမ အောင်ရုံသာမက အမြင့်ဆုံးအမှတ်လည်း ရခဲ့သည်။"
+            },
+            {
+              "target": "Hardly had we arrived when it started to rain.",
+              "reading": "",
+              "meaningMm": "ရောက်ရုံရှိသေးချိန်တွင် မိုးစရွာခဲ့သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "however",
+          "reading": "/haʊˈevə/",
+          "meaningMm": "သို့သော်"
+        },
+        {
+          "word": "therefore",
+          "reading": "/ˈðeəfɔː/",
+          "meaningMm": "ထို့ကြောင့်"
+        },
+        {
+          "word": "although",
+          "reading": "/ɔːlˈðəʊ/",
+          "meaningMm": "သော်လည်း"
+        },
+        {
+          "word": "despite",
+          "reading": "/dɪˈspaɪt/",
+          "meaningMm": "သော်လည်း (noun နှင့်)"
+        },
+        {
+          "word": "moreover",
+          "reading": "/mɔːˈrəʊvə/",
+          "meaningMm": "ထို့အပြင်"
+        },
+        {
+          "word": "consequently",
+          "reading": "/ˈkɒnsɪkwəntli/",
+          "meaningMm": "ရလဒ်အဖြစ်"
+        },
+        {
+          "word": "cohesion",
+          "reading": "/kəʊˈhiːʒən/",
+          "meaningMm": "ဆက်စပ်မှုကောင်းခြင်း"
+        },
+        {
+          "word": "complex",
+          "reading": "/ˈkɒmpleks/",
+          "meaningMm": "ရှုပ်ထွေးသော"
+        },
+        {
+          "word": "subordinate",
+          "reading": "/səˈbɔːdɪnət/",
+          "meaningMm": "လက်အောက်ခံ"
+        },
+        {
+          "word": "trend",
+          "reading": "/trend/",
+          "meaningMm": "လမ်းကြောင်း"
+        },
+        {
+          "word": "strategy",
+          "reading": "/ˈstrætədʒi/",
+          "meaningMm": "နည်းဗျူဟာ"
+        },
+        {
+          "word": "rarely",
+          "reading": "/ˈreəli/",
+          "meaningMm": "ရှားရှားပါးပါး"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "___ the bad weather, we went out.",
+          "options": [
+            "Because",
+            "Although",
+            "Therefore",
+            "Despite"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "despite နောက်တွင် noun လိုက်သည်။"
+        },
+        {
+          "prompt": "Never ___ such a strange story.",
+          "options": [
+            "I heard have",
+            "heard I have",
+            "I have heard",
+            "have I heard"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "Never ဖြင့် စလျှင် inversion ဖြစ်သည် — have I heard."
+        },
+        {
+          "prompt": "What does \"however\" mean?",
+          "options": [
+            "သော်လည်း (noun နှင့်)",
+            "သို့သော်",
+            "သော်လည်း",
+            "ထို့ကြောင့်"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"however\" ၏ အဓိပ္ပာယ်မှာ \"သို့သော်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ရလဒ်အဖြစ်\"?",
+          "options": [
+            "therefore",
+            "however",
+            "although",
+            "consequently"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"ရလဒ်အဖြစ်\" ကို အင်္ဂလိပ်လို \"consequently\" /ˈkɒnsɪkwəntli/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Hardly had we arrived when it started to rain.\"",
+          "options": [
+            "မိုးသည်းထန်သော်လည်း ပွဲ ဆက်ကစားခဲ့သည်။",
+            "အစီအစဉ် မအောင်မြင်သောကြောင့် နည်းဗျူဟာ ပြောင်းခဲ့သည်။",
+            "စျေးကြီးသော်လည်း ဝယ်ခဲ့သည်။",
+            "ရောက်ရုံရှိသေးချိန်တွင် မိုးစရွာခဲ့သည်။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ရောက်ရုံရှိသေးချိန်တွင် မိုးစရွာခဲ့သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "linking words",
+        "cohesion",
+        "inversion"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1850 @@
+{
+  "packId": "english-lessons-speaking",
+  "track": "english",
+  "title": "English Speaking Skills Lessons",
+  "lessons": [
+    {
+      "id": "en-speaking-01-ielts-speaking-part1",
+      "track": "english",
+      "unit": "Speaking Skills",
+      "order": 1,
+      "title": "Speaking: IELTS Part 1 — Introduction & Interview",
+      "titleMm": "Speaking — IELTS Part 1 မိတ်ဆက်နှင့် အင်တာဗျူး",
+      "level": "B1",
+      "objectivesMm": [
+        "နေ့စဉ်အကြောင်းအရာများကို သဘာဝကျကျ ဖြေတတ်မည်",
+        "အဖြေကို အကြောင်းရင်းဖြင့် တိုးချဲ့တတ်မည်",
+        "အလွတ်ကျက်ထားသည့်အဖြေ မသုံးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "အဖြေတိုးချဲ့နည်း",
+          "bodyMm": "တစ်လုံးတည်း မဖြေဘဲ အဖြေ + အကြောင်းရင်း/ဥပမာ ပေးပါ — 'Yes, I do. I enjoy reading because it helps me relax after work.' သုံးဝါကျခန့် ဖြေခြင်းသည် Part 1 အတွက် သင့်တော်သည်။",
+          "examples": [
+            {
+              "target": "I live in Yangon, which is the largest city in Myanmar.",
+              "reading": "",
+              "meaningMm": "မြန်မာနိုင်ငံ၏ အကြီးဆုံးမြို့ဖြစ်သော ရန်ကုန်တွင် နေထိုင်သည်။"
+            },
+            {
+              "target": "In my free time, I enjoy cooking for my family.",
+              "reading": "",
+              "meaningMm": "အားလပ်ချိန်တွင် မိသားစုအတွက် ချက်ပြုတ်ရသည်ကို နှစ်သက်သည်။"
+            },
+            {
+              "target": "I prefer tea to coffee because it is lighter.",
+              "reading": "",
+              "meaningMm": "ပိုပေါ့ပါးသောကြောင့် ကော်ဖီထက် လက်ဖက်ရည်ကို ပိုနှစ်သက်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အဖြစ်များသော အကြောင်းအရာများ",
+          "bodyMm": "အိမ်၊ အလုပ်/ပညာ၊ အားလပ်ချိန်၊ အစားအစာ၊ ရာသီဥတု၊ နည်းပညာ စသည်တို့ဖြစ်သည်။ ကိုယ်ပိုင်အတွေ့အကြုံဖြင့် ဖြေပါ — အလွတ်ကျက်ထားသည့်အဖြေကို စစ်ဆေးသူက သိနိုင်ပြီး အမှတ်လျော့သည်။",
+          "examples": [
+            {
+              "target": "I work as a teacher at a primary school.",
+              "reading": "",
+              "meaningMm": "မူလတန်းကျောင်းတွင် ဆရာအဖြစ် အလုပ်လုပ်သည်။"
+            },
+            {
+              "target": "My hometown is famous for its pagodas.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော့်မွေးရပ်မြေသည် ဘုရားများအတွက် နာမည်ကြီးသည်။"
+            },
+            {
+              "target": "I use my phone mainly for studying and messaging.",
+              "reading": "",
+              "meaningMm": "ဖုန်းကို အဓိကအားဖြင့် လေ့လာရန်နှင့် စာပို့ရန် သုံးသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "သဘာဝကျသော စကားပြောပုံစံ",
+          "bodyMm": "Well, Actually, To be honest, I would say... စသည့် စကားစပုံစံများဖြင့် သဘာဝကျစေပါ။ မသိသည့်စကားလုံးရှိလျှင် ရှင်းပြပြောပါ — ရပ်တန့်သွားခြင်းထက် ဆက်ပြောခြင်းက ကောင်းသည်။",
+          "examples": [
+            {
+              "target": "Well, to be honest, I am not very good at sports.",
+              "reading": "",
+              "meaningMm": "အမှန်ပြောရလျှင် အားကစားတွင် သိပ်မတော်ပါ။"
+            },
+            {
+              "target": "Actually, I have never tried that before.",
+              "reading": "",
+              "meaningMm": "အမှန်တော့ အရင်က တစ်ခါမျှ မစမ်းဖူးပါ။"
+            },
+            {
+              "target": "I would say my favourite season is winter.",
+              "reading": "",
+              "meaningMm": "အနှစ်သက်ဆုံး ရာသီမှာ ဆောင်းရာသီဟု ပြောချင်သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hometown",
+          "reading": "/ˈhəʊmtaʊn/",
+          "meaningMm": "မွေးရပ်မြေ"
+        },
+        {
+          "word": "free time",
+          "reading": "/friː taɪm/",
+          "meaningMm": "အားလပ်ချိန်"
+        },
+        {
+          "word": "enjoy",
+          "reading": "/ɪnˈdʒɔɪ/",
+          "meaningMm": "နှစ်သက်သည်"
+        },
+        {
+          "word": "prefer",
+          "reading": "/prɪˈfɜː/",
+          "meaningMm": "ပိုနှစ်သက်သည်"
+        },
+        {
+          "word": "mainly",
+          "reading": "/ˈmeɪnli/",
+          "meaningMm": "အဓိကအားဖြင့်"
+        },
+        {
+          "word": "famous",
+          "reading": "/ˈfeɪməs/",
+          "meaningMm": "နာမည်ကြီးသော"
+        },
+        {
+          "word": "honest",
+          "reading": "/ˈɒnɪst/",
+          "meaningMm": "ရိုးသားသော"
+        },
+        {
+          "word": "actually",
+          "reading": "/ˈæktʃuəli/",
+          "meaningMm": "အမှန်တော့"
+        },
+        {
+          "word": "favourite",
+          "reading": "/ˈfeɪvərɪt/",
+          "meaningMm": "အနှစ်သက်ဆုံး"
+        },
+        {
+          "word": "season",
+          "reading": "/ˈsiːzən/",
+          "meaningMm": "ရာသီ"
+        },
+        {
+          "word": "relax",
+          "reading": "/rɪˈlæks/",
+          "meaningMm": "အနားယူသည်"
+        },
+        {
+          "word": "natural",
+          "reading": "/ˈnætʃrəl/",
+          "meaningMm": "သဘာဝကျသော"
+        },
+        {
+          "word": "answer",
+          "reading": "/ˈɑːnsə/",
+          "meaningMm": "အဖြေ"
+        },
+        {
+          "word": "reason",
+          "reading": "/ˈriːzən/",
+          "meaningMm": "အကြောင်းရင်း"
+        },
+        {
+          "word": "example",
+          "reading": "/ɪɡˈzɑːmpəl/",
+          "meaningMm": "ဥပမာ"
+        },
+        {
+          "word": "extend",
+          "reading": "/ɪkˈstend/",
+          "meaningMm": "တိုးချဲ့သည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "In Part 1, a good answer is about ___ sentences.",
+          "options": [
+            "one word",
+            "twenty",
+            "two to three",
+            "none"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "နှစ်ဝါကျ/သုံးဝါကျခန့် ဖြေခြင်းသည် သင့်တော်သည်။"
+        },
+        {
+          "prompt": "Memorised answers are ___.",
+          "options": [
+            "always perfect",
+            "not good; examiners notice them",
+            "recommended",
+            "required"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "အလွတ်ကျက်အဖြေကို စစ်ဆေးသူ သိနိုင်ပြီး အမှတ်လျော့သည်။"
+        },
+        {
+          "prompt": "What does \"hometown\" mean?",
+          "options": [
+            "မွေးရပ်မြေ",
+            "ပိုနှစ်သက်သည်",
+            "နှစ်သက်သည်",
+            "အားလပ်ချိန်"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"hometown\" ၏ အဓိပ္ပာယ်မှာ \"မွေးရပ်မြေ\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"နာမည်ကြီးသော\"?",
+          "options": [
+            "famous",
+            "hometown",
+            "enjoy",
+            "free time"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"နာမည်ကြီးသော\" ကို အင်္ဂလိပ်လို \"famous\" /ˈfeɪməs/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"I would say my favourite season is winter.\"",
+          "options": [
+            "မြန်မာနိုင်ငံ၏ အကြီးဆုံးမြို့ဖြစ်သော ရန်ကုန်တွင် နေထိုင်သည်။",
+            "ပိုပေါ့ပါးသောကြောင့် ကော်ဖီထက် လက်ဖက်ရည်ကို ပိုနှစ်သက်သည်။",
+            "အားလပ်ချိန်တွင် မိသားစုအတွက် ချက်ပြုတ်ရသည်ကို နှစ်သက်သည်။",
+            "အနှစ်သက်ဆုံး ရာသီမှာ ဆောင်းရာသီဟု ပြောချင်သည်။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"အနှစ်သက်ဆုံး ရာသီမှာ ဆောင်းရာသီဟု ပြောချင်သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "speaking",
+        "ielts part 1"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Examiner",
+          "target": "Where do you live?",
+          "reading": "/weə duː juː lɪv/",
+          "meaningMm": "ဘယ်မှာ နေထိုင်သလဲ။"
+        },
+        {
+          "speaker": "Candidate",
+          "target": "I live in Mandalay with my family. It is a historic city in central Myanmar.",
+          "reading": "/aɪ lɪv ɪn/",
+          "meaningMm": "မိသားစုနှင့် မန္တလေးတွင် နေထိုင်သည်။ မြန်မာအလယ်ပိုင်းရှိ သမိုင်းဝင်မြို့ ဖြစ်သည်။"
+        },
+        {
+          "speaker": "Examiner",
+          "target": "What do you do in your free time?",
+          "reading": "/wɒt duː juː duː/",
+          "meaningMm": "အားလပ်ချိန်တွင် ဘာလုပ်သလဲ။"
+        },
+        {
+          "speaker": "Candidate",
+          "target": "I enjoy reading and playing football with my friends at weekends.",
+          "reading": "/aɪ ɪnˈdʒɔɪ ˈriːdɪŋ/",
+          "meaningMm": "စာဖတ်ရသည်ကို နှစ်သက်ပြီး ရက်သတ္တပတ်အဆုံးတွင် သူငယ်ချင်းများနှင့် ဘောလုံး ကစားသည်။"
+        }
+      ]
+    },
+    {
+      "id": "en-speaking-02-ielts-speaking-part2",
+      "track": "english",
+      "unit": "Speaking Skills",
+      "order": 2,
+      "title": "Speaking: IELTS Part 2 — Cue Card Talk",
+      "titleMm": "Speaking — IELTS Part 2 ခေါင်းစဉ်ကတ် ပြောဆိုမှု",
+      "level": "B1",
+      "objectivesMm": [
+        "တစ်မိနစ် ပြင်ဆင်၍ နှစ်မိနစ် ပြောတတ်မည်",
+        "အချက်/အစဉ်/ခံစားချက် ဖွဲ့စည်းပုံဖြင့် ပြောတတ်မည်",
+        "မှတ်စုတိုတို ရေးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "ပြင်ဆင်ချိန် တစ်မိနစ် သုံးနည်း",
+          "bodyMm": "ကတ်ပေါ်က အချက်တိုင်းအတွက် keyword တစ်လုံး/နှစ်လုံး မှတ်ပါ။ ဝါကျအပြည့် မရေးပါနှင့်။ အချက် (ဘာလဲ/မည်သူလဲ) → အသေးစိတ် → ခံစားချက်/အကြောင်းရင်း အစဉ်ဖြင့် စီစဉ်ပါ။",
+          "examples": [
+            {
+              "target": "I would like to talk about a trip I took last year.",
+              "reading": "",
+              "meaningMm": "မနှစ်က သွားခဲ့သော ခရီးတစ်ခုအကြောင်း ပြောချင်သည်။"
+            },
+            {
+              "target": "It happened when I was studying at university.",
+              "reading": "",
+              "meaningMm": "တက္ကသိုလ်တွင် လေ့လာနေစဉ် ဖြစ်ခဲ့သည်။"
+            },
+            {
+              "target": "I felt extremely happy because I was with my family.",
+              "reading": "",
+              "meaningMm": "မိသားစုနှင့် အတူရှိသောကြောင့် အလွန် ပျော်ရွှင်ခဲ့သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "နှစ်မိနစ် ဆက်ပြောနည်း",
+          "bodyMm": "အချက်တစ်ခုစီကို ဥပမာ/အသေးစိတ်ဖြင့် တိုးချဲ့ပါ။ အချိန်ကုန်မီ ရပ်သွားလျှင် အမှတ်လျော့သည်။ စစ်ဆေးသူ ရပ်ခိုင်းသည်အထိ ဆက်ပြောပါ။",
+          "examples": [
+            {
+              "target": "For example, we visited an old temple early in the morning.",
+              "reading": "",
+              "meaningMm": "ဥပမာအားဖြင့် မနက်စောစော ဘုရားဟောင်းတစ်ခုသို့ သွားရောက်ခဲ့သည်။"
+            },
+            {
+              "target": "What impressed me most was the kindness of the local people.",
+              "reading": "",
+              "meaningMm": "အထင်ကြီးဆုံးမှာ ဒေသခံများ၏ ကြင်နာမှု ဖြစ်သည်။"
+            },
+            {
+              "target": "I will never forget that experience.",
+              "reading": "",
+              "meaningMm": "ထိုအတွေ့အကြုံကို တစ်ခါမျှ မေ့မည် မဟုတ်ပါ။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အချိန်နှင့် ခံစားချက် စကားလုံးများ",
+          "bodyMm": "အတိတ်အတွေ့အကြုံအတွက် Past Simple/Continuous/Perfect ရောသုံးပါ။ ခံစားချက်အတွက် delighted, nervous, proud, grateful စသည့် တိကျသောစကားလုံးများ သုံးပါ — good/bad ချည်းသာ မသုံးပါနှင့်။",
+          "examples": [
+            {
+              "target": "At first, I was nervous, but gradually I became confident.",
+              "reading": "",
+              "meaningMm": "အစတွင် စိတ်လှုပ်ရှားခဲ့သော်လည်း တဖြည်းဖြည်း ယုံကြည်မှု ရှိလာခဲ့သည်။"
+            },
+            {
+              "target": "I was proud of what we had achieved.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော်တို့ ရရှိခဲ့သည့်အရာအတွက် ဂုဏ်ယူခဲ့သည်။"
+            },
+            {
+              "target": "Looking back, it was a turning point in my life.",
+              "reading": "",
+              "meaningMm": "ပြန်ကြည့်လျှင် ဒါသည် ဘဝ၏ အလှည့်အပြောင်းအမှတ် ဖြစ်သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cue card",
+          "reading": "/kjuː kɑːd/",
+          "meaningMm": "ခေါင်းစဉ်ကတ်"
+        },
+        {
+          "word": "prepare",
+          "reading": "/prɪˈpeə/",
+          "meaningMm": "ပြင်ဆင်သည်"
+        },
+        {
+          "word": "note",
+          "reading": "/nəʊt/",
+          "meaningMm": "မှတ်စု"
+        },
+        {
+          "word": "keyword",
+          "reading": "/ˈkiːwɜːd/",
+          "meaningMm": "အဓိကစကားလုံး"
+        },
+        {
+          "word": "experience",
+          "reading": "/ɪkˈspɪəriəns/",
+          "meaningMm": "အတွေ့အကြုံ"
+        },
+        {
+          "word": "impressed",
+          "reading": "/ɪmˈprest/",
+          "meaningMm": "အထင်ကြီးသော"
+        },
+        {
+          "word": "kindness",
+          "reading": "/ˈkaɪndnəs/",
+          "meaningMm": "ကြင်နာမှု"
+        },
+        {
+          "word": "forget",
+          "reading": "/fəˈɡet/",
+          "meaningMm": "မေ့သည်"
+        },
+        {
+          "word": "nervous",
+          "reading": "/ˈnɜːvəs/",
+          "meaningMm": "စိတ်လှုပ်ရှားသော"
+        },
+        {
+          "word": "confident",
+          "reading": "/ˈkɒnfɪdənt/",
+          "meaningMm": "ယုံကြည်မှုရှိသော"
+        },
+        {
+          "word": "proud",
+          "reading": "/praʊd/",
+          "meaningMm": "ဂုဏ်ယူသော"
+        },
+        {
+          "word": "grateful",
+          "reading": "/ˈɡreɪtfəl/",
+          "meaningMm": "ကျေးဇူးတင်သော"
+        },
+        {
+          "word": "gradually",
+          "reading": "/ˈɡrædʒuəli/",
+          "meaningMm": "တဖြည်းဖြည်း"
+        },
+        {
+          "word": "turning point",
+          "reading": "/ˈtɜːnɪŋ pɔɪnt/",
+          "meaningMm": "အလှည့်အပြောင်းအမှတ်"
+        },
+        {
+          "word": "detail",
+          "reading": "/ˈdiːteɪl/",
+          "meaningMm": "အသေးစိတ်"
+        },
+        {
+          "word": "feeling",
+          "reading": "/ˈfiːlɪŋ/",
+          "meaningMm": "ခံစားချက်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "In preparation time, write ___.",
+          "options": [
+            "keywords only",
+            "nothing",
+            "a story",
+            "full sentences"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "keyword များသာ မှတ်ရသည်။"
+        },
+        {
+          "prompt": "You should speak until ___.",
+          "options": [
+            "the examiner stops you",
+            "you feel tired",
+            "one minute",
+            "you repeat"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "စစ်ဆေးသူ ရပ်ခိုင်းသည်အထိ ဆက်ပြောရသည်။"
+        },
+        {
+          "prompt": "What does \"cue card\" mean?",
+          "options": [
+            "မှတ်စု",
+            "ခေါင်းစဉ်ကတ်",
+            "ပြင်ဆင်သည်",
+            "အဓိကစကားလုံး"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"cue card\" ၏ အဓိပ္ပာယ်မှာ \"ခေါင်းစဉ်ကတ်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"အထင်ကြီးသော\"?",
+          "options": [
+            "prepare",
+            "note",
+            "cue card",
+            "impressed"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"အထင်ကြီးသော\" ကို အင်္ဂလိပ်လို \"impressed\" /ɪmˈprest/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Looking back, it was a turning point in my life.\"",
+          "options": [
+            "တက္ကသိုလ်တွင် လေ့လာနေစဉ် ဖြစ်ခဲ့သည်။",
+            "မနှစ်က သွားခဲ့သော ခရီးတစ်ခုအကြောင်း ပြောချင်သည်။",
+            "ပြန်ကြည့်လျှင် ဒါသည် ဘဝ၏ အလှည့်အပြောင်းအမှတ် ဖြစ်သည်။",
+            "မိသားစုနှင့် အတူရှိသောကြောင့် အလွန် ပျော်ရွှင်ခဲ့သည်။"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ပြန်ကြည့်လျှင် ဒါသည် ဘဝ၏ အလှည့်အပြောင်းအမှတ် ဖြစ်သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "speaking",
+        "ielts part 2",
+        "cue card"
+      ]
+    },
+    {
+      "id": "en-speaking-03-ielts-speaking-part3",
+      "track": "english",
+      "unit": "Speaking Skills",
+      "order": 3,
+      "title": "Speaking: IELTS Part 3 — Discussion",
+      "titleMm": "Speaking — IELTS Part 3 ဆွေးနွေးမှု",
+      "level": "B2",
+      "objectivesMm": [
+        "ယေဘုယျအကြောင်းအရာများကို ဆွေးနွေးတတ်မည်",
+        "အမြင်ကို အကြောင်းရင်း/ဥပမာဖြင့် ထောက်ခံတတ်မည်",
+        "အနာဂတ်/အခြေအနေပုံစံများ သုံးတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Part 2 မှ Part 3 သို့",
+          "bodyMm": "Part 3 သည် ကိုယ်ပိုင်အတွေ့အကြုံမှ ယေဘုယျလူမှုအကြောင်းအရာသို့ ရွေ့သွားသည် — 'သင် ခရီးသွားရတာ ကြိုက်လား' မှ 'ခရီးသွားလုပ်ငန်းသည် ဒေသခံများကို မည်သို့ သက်ရောက်သလဲ' သို့ ပြောင်းသည်။ ယေဘုယျဖြေဆိုပါ။",
+          "examples": [
+            {
+              "target": "Tourism creates jobs, but it can also damage the environment.",
+              "reading": "",
+              "meaningMm": "ခရီးသွားလုပ်ငန်းသည် အလုပ်များ ဖန်တီးသော်လည်း ပတ်ဝန်းကျင်ကိုလည်း ထိခိုက်နိုင်သည်။"
+            },
+            {
+              "target": "In general, young people adapt to technology faster than older people.",
+              "reading": "",
+              "meaningMm": "ယေဘုယျအားဖြင့် လူငယ်များသည် သက်ကြီးရွယ်အိုများထက် နည်းပညာနှင့် ပိုမြန်မြန် လိုက်လျောညီထွေ ဖြစ်ကြသည်။"
+            },
+            {
+              "target": "It depends on the situation.",
+              "reading": "",
+              "meaningMm": "အခြေအနေပေါ် မူတည်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အမြင် ထောက်ခံပုံစံ",
+          "bodyMm": "အမြင် + အကြောင်းရင်း + ဥပမာ + ရလဒ် ပုံစံဖြင့် ဖြေပါ။ I believe... because... For instance... Therefore... ဟူ၍ ဆက်သွယ်ပါ။ တစ်ဖက်တည်းသာမက အခြားဖက်ကိုလည်း ဖော်ပြလျှင် ပိုကောင်းသည်။",
+          "examples": [
+            {
+              "target": "I believe governments should invest more in public transport because traffic is getting worse.",
+              "reading": "",
+              "meaningMm": "ယာဉ်ကြော ပိုဆိုးလာသောကြောင့် အစိုးရများသည် အများပြည်သူသယ်ယူပို့ဆောင်ရေးတွင် ပိုမို ရင်းနှီးမြှုပ်နှံသင့်သည်ဟု ယုံကြည်သည်။"
+            },
+            {
+              "target": "For instance, in many cities, buses are slow and crowded.",
+              "reading": "",
+              "meaningMm": "ဥပမာအားဖြင့် မြို့များစွာတွင် ဘတ်စ်ကားများ နှေးပြီး လူစည်ကားသည်။"
+            },
+            {
+              "target": "Therefore, better transport would improve daily life.",
+              "reading": "",
+              "meaningMm": "ထို့ကြောင့် သယ်ယူပို့ဆောင်ရေး ကောင်းမွန်ခြင်းသည် နေ့စဉ်ဘဝကို တိုးတက်စေမည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အဆင့်မြင့် ဂရမ်မာ ပြသနည်း",
+          "bodyMm": "Conditionals, passive, relative clause များကို သဘာဝကျကျ ထည့်သုံးပါ — If cities had better transport, fewer people would drive. အတင်းထည့်သုံးခြင်းထက် သဘာဝကျမှုက အရေးကြီးသည်။",
+          "examples": [
+            {
+              "target": "If cities had better transport, fewer people would drive.",
+              "reading": "",
+              "meaningMm": "မြို့များတွင် သယ်ယူပို့ဆောင်ရေး ပိုကောင်းလျှင် ကားမောင်းသူ နည်းသွားမည်။"
+            },
+            {
+              "target": "Children who read regularly tend to do better at school.",
+              "reading": "",
+              "meaningMm": "ပုံမှန်စာဖတ်သော ကလေးများသည် ကျောင်းတွင် ပိုကောင်းစွာ လုပ်ဆောင်တတ်သည်။"
+            },
+            {
+              "target": "In the future, more work will probably be done online.",
+              "reading": "",
+              "meaningMm": "အနာဂတ်တွင် အလုပ်ပိုများများကို အွန်လိုင်းတွင် လုပ်ဆောင်ရန် ဖြစ်နိုင်ခြေများသည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "discussion",
+          "reading": "/dɪˈskʌʃən/",
+          "meaningMm": "ဆွေးနွေးမှု"
+        },
+        {
+          "word": "general",
+          "reading": "/ˈdʒenərəl/",
+          "meaningMm": "ယေဘုယျ"
+        },
+        {
+          "word": "society",
+          "reading": "/səˈsaɪəti/",
+          "meaningMm": "လူမှုအဖွဲ့အစည်း"
+        },
+        {
+          "word": "tourism",
+          "reading": "/ˈtʊərɪzəm/",
+          "meaningMm": "ခရီးသွားလုပ်ငန်း"
+        },
+        {
+          "word": "damage",
+          "reading": "/ˈdæmɪdʒ/",
+          "meaningMm": "ထိခိုက်စေသည်"
+        },
+        {
+          "word": "adapt",
+          "reading": "/əˈdæpt/",
+          "meaningMm": "လိုက်လျောညီထွေ ဖြစ်သည်"
+        },
+        {
+          "word": "depend",
+          "reading": "/dɪˈpend/",
+          "meaningMm": "မူတည်သည်"
+        },
+        {
+          "word": "invest",
+          "reading": "/ɪnˈvest/",
+          "meaningMm": "ရင်းနှီးမြှုပ်နှံသည်"
+        },
+        {
+          "word": "improve",
+          "reading": "/ɪmˈpruːv/",
+          "meaningMm": "တိုးတက်စေသည်"
+        },
+        {
+          "word": "future",
+          "reading": "/ˈfjuːtʃə/",
+          "meaningMm": "အနာဂတ်"
+        },
+        {
+          "word": "probably",
+          "reading": "/ˈprɒbəbli/",
+          "meaningMm": "ဖြစ်နိုင်ခြေများစွာ"
+        },
+        {
+          "word": "tend to",
+          "reading": "/tend tuː/",
+          "meaningMm": "လုပ်ဆောင်တတ်သည်"
+        },
+        {
+          "word": "regularly",
+          "reading": "/ˈreɡjələli/",
+          "meaningMm": "ပုံမှန်"
+        },
+        {
+          "word": "opinion",
+          "reading": "/əˈpɪnjən/",
+          "meaningMm": "အမြင်"
+        },
+        {
+          "word": "reason",
+          "reading": "/ˈriːzən/",
+          "meaningMm": "အကြောင်းရင်း"
+        },
+        {
+          "word": "result",
+          "reading": "/rɪˈzʌlt/",
+          "meaningMm": "ရလဒ်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "Part 3 questions are about ___.",
+          "options": [
+            "grammar",
+            "your family only",
+            "general society topics",
+            "spelling"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "Part 3 သည် ယေဘုယျလူမှုအကြောင်းအရာများ ဖြစ်သည်။"
+        },
+        {
+          "prompt": "A strong answer gives opinion, reason and ___.",
+          "options": [
+            "a title",
+            "a song",
+            "an example",
+            "one word"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "အမြင် + အကြောင်းရင်း + ဥပမာ ပေးရသည်။"
+        },
+        {
+          "prompt": "What does \"discussion\" mean?",
+          "options": [
+            "ခရီးသွားလုပ်ငန်း",
+            "ယေဘုယျ",
+            "လူမှုအဖွဲ့အစည်း",
+            "ဆွေးနွေးမှု"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"discussion\" ၏ အဓိပ္ပာယ်မှာ \"ဆွေးနွေးမှု\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"လိုက်လျောညီထွေ ဖြစ်သည်\"?",
+          "options": [
+            "general",
+            "adapt",
+            "discussion",
+            "society"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"လိုက်လျောညီထွေ ဖြစ်သည်\" ကို အင်္ဂလိပ်လို \"adapt\" /əˈdæpt/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"In the future, more work will probably be done online.\"",
+          "options": [
+            "ယေဘုယျအားဖြင့် လူငယ်များသည် သက်ကြီးရွယ်အိုများထက် နည်းပညာနှင့် ပိုမြန်မြန် လိုက်လျောညီထွေ ဖြစ်ကြသည်။",
+            "အနာဂတ်တွင် အလုပ်ပိုများများကို အွန်လိုင်းတွင် လုပ်ဆောင်ရန် ဖြစ်နိုင်ခြေများသည်။",
+            "အခြေအနေပေါ် မူတည်သည်။",
+            "ခရီးသွားလုပ်ငန်းသည် အလုပ်များ ဖန်တီးသော်လည်း ပတ်ဝန်းကျင်ကိုလည်း ထိခိုက်နိုင်သည်။"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"အနာဂတ်တွင် အလုပ်ပိုများများကို အွန်လိုင်းတွင် လုပ်ဆောင်ရန် ဖြစ်နိုင်ခြေများသည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "speaking",
+        "ielts part 3",
+        "discussion"
+      ]
+    },
+    {
+      "id": "en-speaking-04-fluency-pronunciation",
+      "track": "english",
+      "unit": "Speaking Skills",
+      "order": 4,
+      "title": "Speaking: Fluency, Pronunciation & Repair Strategies",
+      "titleMm": "Speaking — ချောမွေ့မှု၊ အသံထွက်နှင့် ပြင်ဆင်ပြောဆိုနည်း",
+      "level": "B1",
+      "objectivesMm": [
+        "ရပ်တန့်မှုနည်းအောင် ဆက်ပြောတတ်မည်",
+        "အသံထွက်/အလေးပေး လေ့ကျင့်တတ်မည်",
+        "မသိသည့်စကားလုံးကို ရှင်းပြပြောတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Fluency — ဆက်ပြောနိုင်မှု",
+          "bodyMm": "မှားမည်ကြောက်၍ ရပ်နေခြင်းထက် ဆက်ပြောခြင်းက ကောင်းသည်။ Well, Let me think, What I mean is... စသည့် ပုံစံများဖြင့် စဉ်းစားချိန် ယူပါ။ ဝါကျတိုများဖြင့် စပြီး တဖြည်းဖြည်း ရှည်အောင် လေ့ကျင့်ပါ။",
+          "examples": [
+            {
+              "target": "Well, let me think about that for a moment.",
+              "reading": "",
+              "meaningMm": "ခဏ စဉ်းစားပါရစေ။"
+            },
+            {
+              "target": "What I mean is that practice is more important than talent.",
+              "reading": "",
+              "meaningMm": "ဆိုလိုသည်မှာ လေ့ကျင့်မှုသည် ပါရမီထက် ပိုအရေးကြီးသည်။"
+            },
+            {
+              "target": "How can I put it? It was a wonderful experience.",
+              "reading": "",
+              "meaningMm": "ဘယ်လို ပြောရမလဲ။ အံ့ဩဖွယ် အတွေ့အကြုံ ဖြစ်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Pronunciation — အသံထွက်",
+          "bodyMm": "စကားလုံးအလေးပေး (PHOtograph / phoTOgraphy), ဝါကျအလေးပေး၊ အသံဆက်ပြောမှုတို့ကို လေ့ကျင့်ပါ။ ကိုယ့်အသံကို ဖုန်းဖြင့် အသံသွင်း၍ ပြန်နားထောင်ခြင်းသည် အကောင်းဆုံး လေ့ကျင့်နည်း ဖြစ်သည်။ th, v/w, final -s/-ed အသံများကို မြန်မာကျောင်းသားများ အထူးလေ့ကျင့်ပါ။",
+          "examples": [
+            {
+              "target": "I think this is the best thing.",
+              "reading": "",
+              "meaningMm": "ဒါသည် အကောင်းဆုံးအရာဟု ထင်သည်။"
+            },
+            {
+              "target": "She worked hard and passed the test.",
+              "reading": "",
+              "meaningMm": "သူမ ကြိုးစားလုပ်ကိုင်ပြီး စာမေးပွဲ အောင်ခဲ့သည်။"
+            },
+            {
+              "target": "We live in a very big city.",
+              "reading": "",
+              "meaningMm": "အလွန်ကြီးသော မြို့တွင် နေထိုင်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "Repair — မသိသည့်စကားလုံး ရှင်းပြခြင်း",
+          "bodyMm": "စကားလုံးမေ့သွားလျှင် အဓိပ္ပာယ်တူစကားလုံး/ရှင်းပြချက်ဖြင့် ဆက်ပြောပါ — 'the thing you use to open a door' (key)။ ဤနည်းသည် စာမေးပွဲတွင် အမှတ်ရပြီး ရပ်တန့်ခြင်းထက် ကောင်းသည်။",
+          "examples": [
+            {
+              "target": "It is a tool that you use for cutting paper.",
+              "reading": "",
+              "meaningMm": "စက္ကူဖြတ်ရန် သုံးသော ကိရိယာ ဖြစ်သည်။"
+            },
+            {
+              "target": "I mean the place where you borrow books.",
+              "reading": "",
+              "meaningMm": "စာအုပ်ငှားသောနေရာကို ဆိုလိုသည်။"
+            },
+            {
+              "target": "Sorry, could you repeat the question, please?",
+              "reading": "",
+              "meaningMm": "ခွင့်လွှတ်ပါ၊ မေးခွန်းကို ထပ်ပြောပေးနိုင်မလား။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fluency",
+          "reading": "/ˈfluːənsi/",
+          "meaningMm": "ချောမွေ့စွာ ပြောနိုင်မှု"
+        },
+        {
+          "word": "pronunciation",
+          "reading": "/prəˌnʌnsiˈeɪʃən/",
+          "meaningMm": "အသံထွက်"
+        },
+        {
+          "word": "stress",
+          "reading": "/stres/",
+          "meaningMm": "အလေးပေးအသံ"
+        },
+        {
+          "word": "record",
+          "reading": "/rɪˈkɔːd/",
+          "meaningMm": "အသံသွင်းသည်"
+        },
+        {
+          "word": "practice",
+          "reading": "/ˈpræktɪs/",
+          "meaningMm": "လေ့ကျင့်ခြင်း"
+        },
+        {
+          "word": "talent",
+          "reading": "/ˈtælənt/",
+          "meaningMm": "ပါရမီ"
+        },
+        {
+          "word": "wonderful",
+          "reading": "/ˈwʌndəfəl/",
+          "meaningMm": "အံ့ဩဖွယ်ကောင်းသော"
+        },
+        {
+          "word": "tool",
+          "reading": "/tuːl/",
+          "meaningMm": "ကိရိယာ"
+        },
+        {
+          "word": "borrow",
+          "reading": "/ˈbɒrəʊ/",
+          "meaningMm": "ငှားယူသည်"
+        },
+        {
+          "word": "repeat",
+          "reading": "/rɪˈpiːt/",
+          "meaningMm": "ထပ်ပြောသည်"
+        },
+        {
+          "word": "explain",
+          "reading": "/ɪkˈspleɪn/",
+          "meaningMm": "ရှင်းပြသည်"
+        },
+        {
+          "word": "mistake",
+          "reading": "/mɪˈsteɪk/",
+          "meaningMm": "အမှား"
+        },
+        {
+          "word": "confident",
+          "reading": "/ˈkɒnfɪdənt/",
+          "meaningMm": "ယုံကြည်မှုရှိသော"
+        },
+        {
+          "word": "pause",
+          "reading": "/pɔːz/",
+          "meaningMm": "ခဏရပ်ခြင်း"
+        },
+        {
+          "word": "natural",
+          "reading": "/ˈnætʃrəl/",
+          "meaningMm": "သဘာဝကျသော"
+        },
+        {
+          "word": "improve",
+          "reading": "/ɪmˈpruːv/",
+          "meaningMm": "တိုးတက်စေသည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "If you forget a word, you should ___.",
+          "options": [
+            "speak Myanmar",
+            "stop talking",
+            "explain it in other words",
+            "leave"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "အခြားစကားလုံးများဖြင့် ရှင်းပြပြောရသည်။"
+        },
+        {
+          "prompt": "Recording yourself helps you check your ___.",
+          "options": [
+            "handwriting",
+            "pronunciation",
+            "memory only",
+            "spelling"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "အသံသွင်း၍ ပြန်နားထောင်ခြင်းက အသံထွက်ကို စစ်ဆေးစေသည်။"
+        },
+        {
+          "prompt": "What does \"fluency\" mean?",
+          "options": [
+            "အသံသွင်းသည်",
+            "အလေးပေးအသံ",
+            "ချောမွေ့စွာ ပြောနိုင်မှု",
+            "အသံထွက်"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"fluency\" ၏ အဓိပ္ပာယ်မှာ \"ချောမွေ့စွာ ပြောနိုင်မှု\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ပါရမီ\"?",
+          "options": [
+            "stress",
+            "pronunciation",
+            "fluency",
+            "talent"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"ပါရမီ\" ကို အင်္ဂလိပ်လို \"talent\" /ˈtælənt/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Sorry, could you repeat the question, please?\"",
+          "options": [
+            "ခွင့်လွှတ်ပါ၊ မေးခွန်းကို ထပ်ပြောပေးနိုင်မလား။",
+            "ဘယ်လို ပြောရမလဲ။ အံ့ဩဖွယ် အတွေ့အကြုံ ဖြစ်သည်။",
+            "ဆိုလိုသည်မှာ လေ့ကျင့်မှုသည် ပါရမီထက် ပိုအရေးကြီးသည်။",
+            "ခဏ စဉ်းစားပါရစေ။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ခွင့်လွှတ်ပါ၊ မေးခွန်းကို ထပ်ပြောပေးနိုင်မလား။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "speaking",
+        "fluency",
+        "pronunciation"
+      ]
+    },
+    {
+      "id": "en-speaking-05-det-speaking-read-photo",
+      "track": "english",
+      "unit": "Speaking Skills",
+      "order": 5,
+      "title": "Speaking: DET-Style Read Aloud & Speak About the Photo",
+      "titleMm": "Speaking — DET ပုံစံ အသံထွက်ဖတ်ခြင်းနှင့် ဓာတ်ပုံအကြောင်း ပြောခြင်း",
+      "level": "B1",
+      "objectivesMm": [
+        "စာကြောင်းကို ရှင်းလင်းစွာ အသံထွက်ဖတ်တတ်မည်",
+        "ဓာတ်ပုံကို အချိန်တိုအတွင်း ဖော်ပြတတ်မည်",
+        "အသံအနိမ့်အမြင့် သဘာဝကျအောင် ဖတ်တတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Read aloud နည်းဗျူဟာ",
+          "bodyMm": "မဖတ်မီ စာကြောင်းကို မျက်လုံးဖြင့် အမြန်ကြည့်ပြီး အဓိပ္ပာယ်ကို နားလည်ပါ။ စကားလုံးတစ်လုံးချင်း မဟုတ်ဘဲ အစုလိုက် (chunk) ဖတ်ပြီး ပုဒ်ဖြတ်နေရာများတွင် ခဏရပ်ပါ။ အမြန်လွန်းခြင်းထက် ရှင်းလင်းမှုက အရေးကြီးသည်။",
+          "examples": [
+            {
+              "target": "The quick brown fox jumps over the lazy dog.",
+              "reading": "",
+              "meaningMm": "မြန်ဆန်သော မြေခွေးညိုသည် ပျင်းရိသော ခွေးပေါ်မှ ခုန်ကျော်သည်။"
+            },
+            {
+              "target": "Learning a new language takes time and patience.",
+              "reading": "",
+              "meaningMm": "ဘာသာစကားအသစ် သင်ယူခြင်းသည် အချိန်နှင့် စိတ်ရှည်မှု လိုအပ်သည်။"
+            },
+            {
+              "target": "Please remember to bring your passport tomorrow.",
+              "reading": "",
+              "meaningMm": "မနက်ဖြန် နိုင်ငံကူးလက်မှတ် ယူလာရန် မမေ့ပါနှင့်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "ဓာတ်ပုံအကြောင်း ပြောနည်း",
+          "bodyMm": "လူများ၊ နေရာ၊ လုပ်ဆောင်မှု၊ ခံစားချက်၊ ခန့်မှန်းချက် အစဉ်ဖြင့် ပြောပါ။ အချိန်ကုန်သည်အထိ ဆက်ပြောပြီး ရပ်တန့်မသွားစေရန် အသေးစိတ်များ ထပ်ဖြည့်ပါ။",
+          "examples": [
+            {
+              "target": "This photo shows a busy market in the morning.",
+              "reading": "",
+              "meaningMm": "ဤဓာတ်ပုံသည် မနက်ခင်း စည်ကားသော စျေးတစ်ခုကို ပြသည်။"
+            },
+            {
+              "target": "People are buying vegetables and talking to sellers.",
+              "reading": "",
+              "meaningMm": "လူများသည် ဟင်းသီးဟင်းရွက်များ ဝယ်ယူ၍ ရောင်းသူများနှင့် စကားပြောနေကြသည်။"
+            },
+            {
+              "target": "It looks like a friendly and lively place.",
+              "reading": "",
+              "meaningMm": "ဖော်ရွေ၍ စည်ကားသောနေရာပုံ ပေါက်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အသံရှင်းလင်းမှု",
+          "bodyMm": "မိုက်ခရိုဖုန်းနှင့် သင့်တော်သော အကွာအဝေးထားပြီး နောက်ခံဆူညံမှု မရှိစေပါနှင့်။ စကားလုံးအဆုံးသံများ (-s, -ed, -t) ကို ရှင်းလင်းစွာ ထွက်ပါ။ ဤ app တွင် လေ့ကျင့်မှုသာ ဖြစ်ပြီး တရားဝင်အမှတ် မဟုတ်ပါ။",
+          "examples": [
+            {
+              "target": "She walks to school every day.",
+              "reading": "",
+              "meaningMm": "သူမ နေ့တိုင်း ကျောင်းသို့ လမ်းလျှောက်သွားသည်။"
+            },
+            {
+              "target": "We watched a film last night.",
+              "reading": "",
+              "meaningMm": "မနေ့ညက ရုပ်ရှင် ကြည့်ခဲ့သည်။"
+            },
+            {
+              "target": "The students asked many questions.",
+              "reading": "",
+              "meaningMm": "ကျောင်းသားများသည် မေးခွန်းများစွာ မေးခဲ့သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "aloud",
+          "reading": "/əˈlaʊd/",
+          "meaningMm": "အသံထွက်၍"
+        },
+        {
+          "word": "chunk",
+          "reading": "/tʃʌŋk/",
+          "meaningMm": "အစုလိုက်"
+        },
+        {
+          "word": "patience",
+          "reading": "/ˈpeɪʃəns/",
+          "meaningMm": "စိတ်ရှည်မှု"
+        },
+        {
+          "word": "passport",
+          "reading": "/ˈpɑːspɔːt/",
+          "meaningMm": "နိုင်ငံကူးလက်မှတ်"
+        },
+        {
+          "word": "market",
+          "reading": "/ˈmɑːkɪt/",
+          "meaningMm": "စျေး"
+        },
+        {
+          "word": "busy",
+          "reading": "/ˈbɪzi/",
+          "meaningMm": "စည်ကားသော"
+        },
+        {
+          "word": "seller",
+          "reading": "/ˈselə/",
+          "meaningMm": "ရောင်းသူ"
+        },
+        {
+          "word": "lively",
+          "reading": "/ˈlaɪvli/",
+          "meaningMm": "စည်ကားသော"
+        },
+        {
+          "word": "friendly",
+          "reading": "/ˈfrendli/",
+          "meaningMm": "ဖော်ရွေသော"
+        },
+        {
+          "word": "describe",
+          "reading": "/dɪˈskraɪb/",
+          "meaningMm": "ဖော်ပြသည်"
+        },
+        {
+          "word": "clear",
+          "reading": "/klɪə/",
+          "meaningMm": "ရှင်းလင်းသော"
+        },
+        {
+          "word": "speed",
+          "reading": "/spiːd/",
+          "meaningMm": "အမြန်နှုန်း"
+        },
+        {
+          "word": "pause",
+          "reading": "/pɔːz/",
+          "meaningMm": "ခဏရပ်ခြင်း"
+        },
+        {
+          "word": "meaning",
+          "reading": "/ˈmiːnɪŋ/",
+          "meaningMm": "အဓိပ္ပာယ်"
+        },
+        {
+          "word": "guess",
+          "reading": "/ɡes/",
+          "meaningMm": "ခန့်မှန်းသည်"
+        },
+        {
+          "word": "feeling",
+          "reading": "/ˈfiːlɪŋ/",
+          "meaningMm": "ခံစားချက်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "When reading aloud, clarity is more important than ___.",
+          "options": [
+            "pauses",
+            "stress",
+            "speed",
+            "meaning"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "အမြန်လွန်းခြင်းထက် ရှင်းလင်းမှုက အရေးကြီးသည်။"
+        },
+        {
+          "prompt": "Describing a photo, talk about people, place, action and ___.",
+          "options": [
+            "spelling",
+            "grammar rules",
+            "feelings",
+            "the camera"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "လူ၊ နေရာ၊ လုပ်ဆောင်မှု၊ ခံစားချက်ကို ပြောရသည်။"
+        },
+        {
+          "prompt": "What does \"aloud\" mean?",
+          "options": [
+            "စိတ်ရှည်မှု",
+            "နိုင်ငံကူးလက်မှတ်",
+            "အသံထွက်၍",
+            "အစုလိုက်"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"aloud\" ၏ အဓိပ္ပာယ်မှာ \"အသံထွက်၍\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"စည်ကားသော\"?",
+          "options": [
+            "busy",
+            "patience",
+            "chunk",
+            "aloud"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"စည်ကားသော\" ကို အင်္ဂလိပ်လို \"busy\" /ˈbɪzi/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"The students asked many questions.\"",
+          "options": [
+            "ကျောင်းသားများသည် မေးခွန်းများစွာ မေးခဲ့သည်။",
+            "မြန်ဆန်သော မြေခွေးညိုသည် ပျင်းရိသော ခွေးပေါ်မှ ခုန်ကျော်သည်။",
+            "မနက်ဖြန် နိုင်ငံကူးလက်မှတ် ယူလာရန် မမေ့ပါနှင့်။",
+            "ဘာသာစကားအသစ် သင်ယူခြင်းသည် အချိန်နှင့် စိတ်ရှည်မှု လိုအပ်သည်။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"ကျောင်းသားများသည် မေးခွန်းများစွာ မေးခဲ့သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "speaking",
+        "det",
+        "read aloud"
+      ]
+    },
+    {
+      "id": "en-speaking-06-det-speaking-interactive",
+      "track": "english",
+      "unit": "Speaking Skills",
+      "order": 6,
+      "title": "Speaking: DET-Style Interactive Speaking & Opinion",
+      "titleMm": "Speaking — DET ပုံစံ အပြန်အလှန်ပြောဆိုမှုနှင့် အမြင်",
+      "level": "B2",
+      "objectivesMm": [
+        "မေးခွန်းကို တိုက်ရိုက်ဖြေ၍ တိုးချဲ့တတ်မည်",
+        "အမြင်ကို အချိန်တိုအတွင်း စီစဉ်ပြောတတ်မည်",
+        "နားထောင်ပြီး သင့်တော်စွာ တုံ့ပြန်တတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "Interactive speaking နည်းဗျူဟာ",
+          "bodyMm": "မေးခွန်းကို သေချာနားထောင်ပြီး တိုက်ရိုက်အဖြေဖြင့် စပါ — ထို့နောက် အကြောင်းရင်း/ဥပမာ ထပ်ဖြည့်ပါ။ မေးခွန်းနှင့် မဆိုင်သည့်အရာများ မပြောပါနှင့်။ အချိန်ကုန်သည်အထိ ဆက်ပြောပါ။",
+          "examples": [
+            {
+              "target": "Yes, I think studying abroad is a great opportunity.",
+              "reading": "",
+              "meaningMm": "ဟုတ်ကဲ့၊ နိုင်ငံခြားတွင် လေ့လာခြင်းသည် အခွင့်အလမ်းကောင်း ဖြစ်သည်ဟု ထင်သည်။"
+            },
+            {
+              "target": "The main reason is that students become more independent.",
+              "reading": "",
+              "meaningMm": "အဓိကအကြောင်းရင်းမှာ ကျောင်းသားများ ပိုမို ကိုယ်ပိုင်ရပ်တည်နိုင်လာခြင်း ဖြစ်သည်။"
+            },
+            {
+              "target": "For example, they learn to manage money and cook for themselves.",
+              "reading": "",
+              "meaningMm": "ဥပမာအားဖြင့် ငွေစီမံရန်နှင့် ကိုယ်တိုင် ချက်ပြုတ်ရန် သင်ယူကြသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အမြင်စီစဉ်ပုံစံ",
+          "bodyMm": "အမြင် → အကြောင်းရင်း ၁ → ဥပမာ → အကြောင်းရင်း ၂ → နိဂုံး ပုံစံကို မှတ်ထားလျှင် မည်သည့်ခေါင်းစဉ်တွင်မဆို အသုံးပြုနိုင်သည်။ In my opinion / Firstly / For example / In conclusion ဆက်သွယ်စကားလုံးများ သုံးပါ။",
+          "examples": [
+            {
+              "target": "In my opinion, children should learn to swim.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော့်အမြင်အရ ကလေးများသည် ရေကူး သင်ယူသင့်သည်။"
+            },
+            {
+              "target": "Firstly, it is an important life skill.",
+              "reading": "",
+              "meaningMm": "ပထမ ဒါသည် အရေးကြီးသော ဘဝကျွမ်းကျင်မှု ဖြစ်သည်။"
+            },
+            {
+              "target": "In conclusion, swimming lessons should be part of school education.",
+              "reading": "",
+              "meaningMm": "နိဂုံးချုပ်အနေဖြင့် ရေကူးသင်ခန်းစာများသည် ကျောင်းပညာရေး၏ အစိတ်အပိုင်း ဖြစ်သင့်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "တုံ့ပြန်ပုံစံများ",
+          "bodyMm": "သဘောတူ/မတူ၊ အံ့အားသင့်၊ အကြံပြုပုံစံများ — That is interesting. / I see your point, but... / Why do you think so? ဟူ၍ သဘာဝကျကျ တုံ့ပြန်ပါ။",
+          "examples": [
+            {
+              "target": "That is an interesting point.",
+              "reading": "",
+              "meaningMm": "စိတ်ဝင်စားဖွယ် အချက် ဖြစ်သည်။"
+            },
+            {
+              "target": "I see your point, but I think cost is also important.",
+              "reading": "",
+              "meaningMm": "သင့်အချက်ကို နားလည်သော်လည်း ကုန်ကျစရိတ်လည်း အရေးကြီးသည်ဟု ထင်သည်။"
+            },
+            {
+              "target": "Could you explain that a little more?",
+              "reading": "",
+              "meaningMm": "အနည်းငယ် ပိုရှင်းပြပေးနိုင်မလား။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "interactive",
+          "reading": "/ˌɪntərˈæktɪv/",
+          "meaningMm": "အပြန်အလှန်"
+        },
+        {
+          "word": "opinion",
+          "reading": "/əˈpɪnjən/",
+          "meaningMm": "အမြင်"
+        },
+        {
+          "word": "opportunity",
+          "reading": "/ˌɒpəˈtjuːnəti/",
+          "meaningMm": "အခွင့်အလမ်း"
+        },
+        {
+          "word": "independent",
+          "reading": "/ˌɪndɪˈpendənt/",
+          "meaningMm": "ကိုယ်ပိုင်ရပ်တည်နိုင်သော"
+        },
+        {
+          "word": "manage",
+          "reading": "/ˈmænɪdʒ/",
+          "meaningMm": "စီမံသည်"
+        },
+        {
+          "word": "skill",
+          "reading": "/skɪl/",
+          "meaningMm": "ကျွမ်းကျင်မှု"
+        },
+        {
+          "word": "conclusion",
+          "reading": "/kənˈkluːʒən/",
+          "meaningMm": "နိဂုံး"
+        },
+        {
+          "word": "interesting",
+          "reading": "/ˈɪntrəstɪŋ/",
+          "meaningMm": "စိတ်ဝင်စားဖွယ်"
+        },
+        {
+          "word": "point",
+          "reading": "/pɔɪnt/",
+          "meaningMm": "အချက်"
+        },
+        {
+          "word": "explain",
+          "reading": "/ɪkˈspleɪn/",
+          "meaningMm": "ရှင်းပြသည်"
+        },
+        {
+          "word": "reason",
+          "reading": "/ˈriːzən/",
+          "meaningMm": "အကြောင်းရင်း"
+        },
+        {
+          "word": "example",
+          "reading": "/ɪɡˈzɑːmpəl/",
+          "meaningMm": "ဥပမာ"
+        },
+        {
+          "word": "abroad",
+          "reading": "/əˈbrɔːd/",
+          "meaningMm": "နိုင်ငံခြားတွင်"
+        },
+        {
+          "word": "direct",
+          "reading": "/daɪˈrekt/",
+          "meaningMm": "တိုက်ရိုက်"
+        },
+        {
+          "word": "respond",
+          "reading": "/rɪˈspɒnd/",
+          "meaningMm": "တုံ့ပြန်သည်"
+        },
+        {
+          "word": "agree",
+          "reading": "/əˈɡriː/",
+          "meaningMm": "သဘောတူသည်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "Start your answer with ___.",
+          "options": [
+            "a question",
+            "a direct answer",
+            "a long story",
+            "silence"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "တိုက်ရိုက်အဖြေဖြင့် စရသည်။"
+        },
+        {
+          "prompt": "A useful structure is opinion, reason, example and ___.",
+          "options": [
+            "pause",
+            "title",
+            "spelling",
+            "conclusion"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "အမြင်၊ အကြောင်းရင်း၊ ဥပမာ၊ နိဂုံး ပုံစံ သုံးရသည်။"
+        },
+        {
+          "prompt": "What does \"interactive\" mean?",
+          "options": [
+            "အပြန်အလှန်",
+            "အမြင်",
+            "အခွင့်အလမ်း",
+            "ကိုယ်ပိုင်ရပ်တည်နိုင်သော"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "\"interactive\" ၏ အဓိပ္ပာယ်မှာ \"အပြန်အလှန်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ကျွမ်းကျင်မှု\"?",
+          "options": [
+            "opinion",
+            "skill",
+            "opportunity",
+            "interactive"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"ကျွမ်းကျင်မှု\" ကို အင်္ဂလိပ်လို \"skill\" /skɪl/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Could you explain that a little more?\"",
+          "options": [
+            "ဟုတ်ကဲ့၊ နိုင်ငံခြားတွင် လေ့လာခြင်းသည် အခွင့်အလမ်းကောင်း ဖြစ်သည်ဟု ထင်သည်။",
+            "အဓိကအကြောင်းရင်းမှာ ကျောင်းသားများ ပိုမို ကိုယ်ပိုင်ရပ်တည်နိုင်လာခြင်း ဖြစ်သည်။",
+            "ဥပမာအားဖြင့် ငွေစီမံရန်နှင့် ကိုယ်တိုင် ချက်ပြုတ်ရန် သင်ယူကြသည်။",
+            "အနည်းငယ် ပိုရှင်းပြပေးနိုင်မလား။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"အနည်းငယ် ပိုရှင်းပြပေးနိုင်မလား။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "speaking",
+        "det",
+        "interactive"
+      ]
+    },
+    {
+      "id": "en-speaking-07-workplace-speaking",
+      "track": "english",
+      "unit": "Speaking Skills",
+      "order": 7,
+      "title": "Speaking: Workplace — Describing, Responding & Meetings",
+      "titleMm": "Speaking — အလုပ်ခွင် ဖော်ပြခြင်း၊ တုံ့ပြန်ခြင်းနှင့် အစည်းအဝေး",
+      "level": "B1",
+      "objectivesMm": [
+        "ပုံ/အခြေအနေကို အလုပ်ခွင်ပုံစံ ဖော်ပြတတ်မည်",
+        "အစည်းအဝေးတွင် အမြင်တင်ပြတတ်မည်",
+        "ယဉ်ကျေးစွာ သဘောမတူကြောင်း ပြောတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "အလုပ်ခွင် ဖော်ပြနည်း",
+          "bodyMm": "ရုံးခန်း/အစည်းအဝေး/ဖောက်သည်ဝန်ဆောင်မှု အခြေအနေများကို တိကျသော စကားလုံးများဖြင့် ဖော်ပြပါ — colleague, client, presentation, schedule, report စသည်တို့ဖြစ်သည်။",
+          "examples": [
+            {
+              "target": "In this picture, colleagues are having a meeting in an office.",
+              "reading": "",
+              "meaningMm": "ဤပုံတွင် လုပ်ဖော်ကိုင်ဖက်များသည် ရုံးခန်းတွင် အစည်းအဝေး လုပ်နေကြသည်။"
+            },
+            {
+              "target": "A woman is giving a presentation to her team.",
+              "reading": "",
+              "meaningMm": "အမျိုးသမီးတစ်ဦးသည် သူမ၏အဖွဲ့အား တင်ပြချက် ပေးနေသည်။"
+            },
+            {
+              "target": "The client is signing a contract.",
+              "reading": "",
+              "meaningMm": "ဖောက်သည်သည် စာချုပ် လက်မှတ်ထိုးနေသည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အစည်းအဝေး စကားပြောပုံစံ",
+          "bodyMm": "အမြင်တင်ပြရန် I suggest we... / In my opinion...၊ သဘောတူရန် I agree with...၊ အကျဉ်းချုပ်ရန် To sum up... ပုံစံများ သုံးပါ။ အခြားသူကို စကားဖြတ်မပြောဘဲ အလှည့်ကျ ပြောပါ။",
+          "examples": [
+            {
+              "target": "I suggest we start the project next week.",
+              "reading": "",
+              "meaningMm": "စီမံကိန်းကို နောက်အပတ် စတင်ရန် အကြံပြုသည်။"
+            },
+            {
+              "target": "I agree with Ma Thida's idea.",
+              "reading": "",
+              "meaningMm": "မသီတာ၏ အကြံကို သဘောတူသည်။"
+            },
+            {
+              "target": "To sum up, we need more time and a bigger budget.",
+              "reading": "",
+              "meaningMm": "အကျဉ်းချုပ်ရလျှင် အချိန်ပိုနှင့် ဘတ်ဂျက်ပိုကြီး လိုအပ်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "ယဉ်ကျေးစွာ သဘောမတူခြင်း",
+          "bodyMm": "I see your point, however... / I am afraid I disagree because... ပုံစံများဖြင့် ယဉ်ကျေးစွာ သဘောမတူကြောင်း ပြောပါ။ တိုက်ရိုက် 'You are wrong' ဟု မပြောပါနှင့်။",
+          "examples": [
+            {
+              "target": "I see your point; however, the cost may be too high.",
+              "reading": "",
+              "meaningMm": "သင့်အချက်ကို နားလည်သော်လည်း ကုန်ကျစရိတ် မြင့်လွန်းနိုင်သည်။"
+            },
+            {
+              "target": "I am afraid I disagree because the deadline is very soon.",
+              "reading": "",
+              "meaningMm": "နောက်ဆုံးရက် အလွန်နီးသောကြောင့် သဘောမတူနိုင်ပါ။"
+            },
+            {
+              "target": "Perhaps we could consider another option.",
+              "reading": "",
+              "meaningMm": "အခြားရွေးချယ်မှုတစ်ခု စဉ်းစားနိုင်မည် ထင်သည်။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "colleague",
+          "reading": "/ˈkɒliːɡ/",
+          "meaningMm": "လုပ်ဖော်ကိုင်ဖက်"
+        },
+        {
+          "word": "client",
+          "reading": "/ˈklaɪənt/",
+          "meaningMm": "ဖောက်သည်"
+        },
+        {
+          "word": "presentation",
+          "reading": "/ˌprezənˈteɪʃən/",
+          "meaningMm": "တင်ပြချက်"
+        },
+        {
+          "word": "meeting",
+          "reading": "/ˈmiːtɪŋ/",
+          "meaningMm": "အစည်းအဝေး"
+        },
+        {
+          "word": "schedule",
+          "reading": "/ˈʃedjuːl/",
+          "meaningMm": "အချိန်ဇယား"
+        },
+        {
+          "word": "report",
+          "reading": "/rɪˈpɔːt/",
+          "meaningMm": "အစီရင်ခံစာ"
+        },
+        {
+          "word": "suggest",
+          "reading": "/səˈdʒest/",
+          "meaningMm": "အကြံပြုသည်"
+        },
+        {
+          "word": "agree",
+          "reading": "/əˈɡriː/",
+          "meaningMm": "သဘောတူသည်"
+        },
+        {
+          "word": "disagree",
+          "reading": "/ˌdɪsəˈɡriː/",
+          "meaningMm": "သဘောမတူသည်"
+        },
+        {
+          "word": "budget",
+          "reading": "/ˈbʌdʒɪt/",
+          "meaningMm": "ဘတ်ဂျက်"
+        },
+        {
+          "word": "deadline",
+          "reading": "/ˈdedlaɪn/",
+          "meaningMm": "နောက်ဆုံးရက်"
+        },
+        {
+          "word": "option",
+          "reading": "/ˈɒpʃən/",
+          "meaningMm": "ရွေးချယ်မှု"
+        },
+        {
+          "word": "consider",
+          "reading": "/kənˈsɪdə/",
+          "meaningMm": "စဉ်းစားသည်"
+        },
+        {
+          "word": "polite",
+          "reading": "/pəˈlaɪt/",
+          "meaningMm": "ယဉ်ကျေးသော"
+        },
+        {
+          "word": "contract",
+          "reading": "/ˈkɒntrækt/",
+          "meaningMm": "စာချုပ်"
+        },
+        {
+          "word": "project",
+          "reading": "/ˈprɒdʒekt/",
+          "meaningMm": "စီမံကိန်း"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "A polite way to disagree is ___.",
+          "options": [
+            "I see your point, however...",
+            "No!",
+            "You are wrong.",
+            "Stop talking."
+          ],
+          "answerIndex": 0,
+          "explanationMm": "I see your point, however... သည် ယဉ်ကျေးသော ပုံစံ ဖြစ်သည်။"
+        },
+        {
+          "prompt": "'To sum up' is used to ___.",
+          "options": [
+            "give a summary",
+            "start a story",
+            "ask a question",
+            "apologise"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "အကျဉ်းချုပ်ရန် သုံးသည်။"
+        },
+        {
+          "prompt": "What does \"colleague\" mean?",
+          "options": [
+            "အစည်းအဝေး",
+            "တင်ပြချက်",
+            "ဖောက်သည်",
+            "လုပ်ဖော်ကိုင်ဖက်"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"colleague\" ၏ အဓိပ္ပာယ်မှာ \"လုပ်ဖော်ကိုင်ဖက်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"အစီရင်ခံစာ\"?",
+          "options": [
+            "presentation",
+            "report",
+            "colleague",
+            "client"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "\"အစီရင်ခံစာ\" ကို အင်္ဂလိပ်လို \"report\" /rɪˈpɔːt/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Perhaps we could consider another option.\"",
+          "options": [
+            "အခြားရွေးချယ်မှုတစ်ခု စဉ်းစားနိုင်မည် ထင်သည်။",
+            "အမျိုးသမီးတစ်ဦးသည် သူမ၏အဖွဲ့အား တင်ပြချက် ပေးနေသည်။",
+            "ဖောက်သည်သည် စာချုပ် လက်မှတ်ထိုးနေသည်။",
+            "ဤပုံတွင် လုပ်ဖော်ကိုင်ဖက်များသည် ရုံးခန်းတွင် အစည်းအဝေး လုပ်နေကြသည်။"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"အခြားရွေးချယ်မှုတစ်ခု စဉ်းစားနိုင်မည် ထင်သည်။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "speaking",
+        "workplace",
+        "meetings"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Manager",
+          "target": "What do you think about the new schedule?",
+          "reading": "/wɒt duː juː θɪŋk/",
+          "meaningMm": "အချိန်ဇယားအသစ်အကြောင်း ဘာထင်သလဲ။"
+        },
+        {
+          "speaker": "Staff",
+          "target": "I think it is better, but Friday may be too busy.",
+          "reading": "/aɪ θɪŋk ɪt ɪz ˈbetə/",
+          "meaningMm": "ပိုကောင်းသည်ဟု ထင်သော်လည်း သောကြာနေ့သည် အလုပ်များလွန်းနိုင်သည်။"
+        },
+        {
+          "speaker": "Manager",
+          "target": "That is a good point. Let us move one meeting to Thursday.",
+          "reading": "/ðæt ɪz ə ɡʊd pɔɪnt/",
+          "meaningMm": "ကောင်းသောအချက် ဖြစ်သည်။ အစည်းအဝေးတစ်ခုကို ကြာသပတေးနေ့သို့ ရွှေ့ကြရအောင်။"
+        },
+        {
+          "speaker": "Staff",
+          "target": "I agree. I will update the schedule today.",
+          "reading": "/aɪ əˈɡriː/",
+          "meaningMm": "သဘောတူသည်။ ဒီနေ့ အချိန်ဇယားကို ပြင်ဆင်ပါမည်။"
+        }
+      ]
+    },
+    {
+      "id": "en-speaking-08-opinion-negotiation",
+      "track": "english",
+      "unit": "Speaking Skills",
+      "order": 8,
+      "title": "Speaking: Giving Opinions & Negotiating",
+      "titleMm": "Speaking — အမြင်ပေးခြင်းနှင့် ညှိနှိုင်းခြင်း",
+      "level": "B2",
+      "objectivesMm": [
+        "အမြင်ကို ခိုင်မာစွာ တင်ပြတတ်မည်",
+        "အပေးအယူ/ညှိနှိုင်းပုံစံများ သုံးတတ်မည်",
+        "အခြေအနေပုံစံဖြင့် အကြံပြုတတ်မည်"
+      ],
+      "sections": [
+        {
+          "headingMm": "အမြင်တင်ပြပုံစံများ",
+          "bodyMm": "From my point of view... / As far as I am concerned... / I am convinced that... ပုံစံများဖြင့် အမြင်ကို တင်ပြပါ။ အမြင်တိုင်းကို အကြောင်းရင်းဖြင့် ထောက်ခံပါ။",
+          "examples": [
+            {
+              "target": "From my point of view, quality is more important than price.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော့်အမြင်အရ အရည်အသွေးသည် စျေးနှုန်းထက် ပိုအရေးကြီးသည်။"
+            },
+            {
+              "target": "As far as I am concerned, we should start immediately.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော့်အနေဖြင့် ချက်ချင်း စတင်သင့်သည်။"
+            },
+            {
+              "target": "I am convinced that this plan will succeed.",
+              "reading": "",
+              "meaningMm": "ဤအစီအစဉ် အောင်မြင်မည်ဟု ယုံကြည်သည်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "ညှိနှိုင်းပုံစံများ",
+          "bodyMm": "အဆိုပြုရန် What if we...? / How about...?၊ အပေးအယူလုပ်ရန် If you can..., we could...၊ သဘောတူညီချက်ရရန် That sounds reasonable. ပုံစံများ သုံးပါ။",
+          "examples": [
+            {
+              "target": "What if we divided the cost equally?",
+              "reading": "",
+              "meaningMm": "ကုန်ကျစရိတ်ကို ညီမျှစွာ ခွဲလျှင် ဘယ်လိုလဲ။"
+            },
+            {
+              "target": "If you can deliver by Friday, we could pay a little more.",
+              "reading": "",
+              "meaningMm": "သောကြာနေ့အမီ ပို့နိုင်လျှင် အနည်းငယ် ပိုပေးနိုင်သည်။"
+            },
+            {
+              "target": "That sounds reasonable. Let us agree on that.",
+              "reading": "",
+              "meaningMm": "ကျိုးကြောင်းဆီလျော်သည်။ ထိုအတိုင်း သဘောတူကြရအောင်။"
+            }
+          ]
+        },
+        {
+          "headingMm": "အခြေအနေဖြင့် အကြံပြုခြင်း",
+          "bodyMm": "Second conditional ဖြင့် ယဉ်ကျေးသော အကြံပြုချက်များ ပေးနိုင်သည် — If I were you, I would... / It would be better if... ဟူ၍ သုံးပါ။",
+          "examples": [
+            {
+              "target": "If I were you, I would check the contract carefully.",
+              "reading": "",
+              "meaningMm": "ကျွန်တော်သာ သင်ဆိုလျှင် စာချုပ်ကို ဂရုတစိုက် စစ်မည်။"
+            },
+            {
+              "target": "It would be better if we met earlier.",
+              "reading": "",
+              "meaningMm": "စောစော တွေ့လျှင် ပိုကောင်းမည်။"
+            },
+            {
+              "target": "Would you be willing to accept a lower price?",
+              "reading": "",
+              "meaningMm": "စျေးနှုန်းနိမ့်ကို လက်ခံရန် ဆန္ဒရှိပါသလား။"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "opinion",
+          "reading": "/əˈpɪnjən/",
+          "meaningMm": "အမြင်"
+        },
+        {
+          "word": "quality",
+          "reading": "/ˈkwɒləti/",
+          "meaningMm": "အရည်အသွေး"
+        },
+        {
+          "word": "price",
+          "reading": "/praɪs/",
+          "meaningMm": "စျေးနှုန်း"
+        },
+        {
+          "word": "convinced",
+          "reading": "/kənˈvɪnst/",
+          "meaningMm": "ယုံကြည်သော"
+        },
+        {
+          "word": "negotiate",
+          "reading": "/nɪˈɡəʊʃieɪt/",
+          "meaningMm": "ညှိနှိုင်းသည်"
+        },
+        {
+          "word": "equally",
+          "reading": "/ˈiːkwəli/",
+          "meaningMm": "ညီမျှစွာ"
+        },
+        {
+          "word": "deliver",
+          "reading": "/dɪˈlɪvə/",
+          "meaningMm": "ပို့ဆောင်သည်"
+        },
+        {
+          "word": "reasonable",
+          "reading": "/ˈriːzənəbəl/",
+          "meaningMm": "ကျိုးကြောင်းဆီလျော်သော"
+        },
+        {
+          "word": "agree",
+          "reading": "/əˈɡriː/",
+          "meaningMm": "သဘောတူသည်"
+        },
+        {
+          "word": "accept",
+          "reading": "/əkˈsept/",
+          "meaningMm": "လက်ခံသည်"
+        },
+        {
+          "word": "willing",
+          "reading": "/ˈwɪlɪŋ/",
+          "meaningMm": "ဆန္ဒရှိသော"
+        },
+        {
+          "word": "contract",
+          "reading": "/ˈkɒntrækt/",
+          "meaningMm": "စာချုပ်"
+        },
+        {
+          "word": "carefully",
+          "reading": "/ˈkeəfəli/",
+          "meaningMm": "ဂရုတစိုက်"
+        },
+        {
+          "word": "suggest",
+          "reading": "/səˈdʒest/",
+          "meaningMm": "အကြံပြုသည်"
+        },
+        {
+          "word": "compromise",
+          "reading": "/ˈkɒmprəmaɪz/",
+          "meaningMm": "အပေးအယူ"
+        },
+        {
+          "word": "offer",
+          "reading": "/ˈɒfə/",
+          "meaningMm": "ကမ်းလှမ်းချက်"
+        }
+      ],
+      "checkpoint": [
+        {
+          "prompt": "'What if we...?' is used to ___.",
+          "options": [
+            "end a meeting",
+            "make a suggestion",
+            "complain",
+            "ask the time"
+          ],
+          "answerIndex": 1,
+          "explanationMm": "အကြံပြုရန် သုံးသည်။"
+        },
+        {
+          "prompt": "'That sounds reasonable' shows ___.",
+          "options": [
+            "agreement",
+            "refusal",
+            "confusion",
+            "anger"
+          ],
+          "answerIndex": 0,
+          "explanationMm": "သဘောတူညီမှုကို ပြသည်။"
+        },
+        {
+          "prompt": "What does \"opinion\" mean?",
+          "options": [
+            "အရည်အသွေး",
+            "စျေးနှုန်း",
+            "အမြင်",
+            "ယုံကြည်သော"
+          ],
+          "answerIndex": 2,
+          "explanationMm": "\"opinion\" ၏ အဓိပ္ပာယ်မှာ \"အမြင်\" ဖြစ်သည်။ ဤသင်ခန်းစာ၏ ဝေါဟာရစာရင်းတွင် ပြန်ကြည့်ပါ။"
+        },
+        {
+          "prompt": "Which English word means \"ညီမျှစွာ\"?",
+          "options": [
+            "quality",
+            "opinion",
+            "price",
+            "equally"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "\"ညီမျှစွာ\" ကို အင်္ဂလိပ်လို \"equally\" /ˈiːkwəli/ ဟု ခေါ်သည်။"
+        },
+        {
+          "prompt": "Choose the correct Myanmar meaning: \"Would you be willing to accept a lower price?\"",
+          "options": [
+            "ကျွန်တော့်အမြင်အရ အရည်အသွေးသည် စျေးနှုန်းထက် ပိုအရေးကြီးသည်။",
+            "ကျွန်တော့်အနေဖြင့် ချက်ချင်း စတင်သင့်သည်။",
+            "ဤအစီအစဉ် အောင်မြင်မည်ဟု ယုံကြည်သည်။",
+            "စျေးနှုန်းနိမ့်ကို လက်ခံရန် ဆန္ဒရှိပါသလား။"
+          ],
+          "answerIndex": 3,
+          "explanationMm": "မှန်သောအဓိပ္ပာယ်မှာ \"စျေးနှုန်းနိမ့်ကို လက်ခံရန် ဆန္ဒရှိပါသလား။\" ဖြစ်သည်။ ဥပမာဝါကျကို သင်ခန်းစာထဲတွင် ပြန်ဖတ်ပါ။"
+        }
+      ],
+      "lessonUrl": "https://www.atuthin.com/",
+      "relatedTopics": [
+        "speaking",
+        "opinion",
+        "negotiation"
+      ]
+    }
+  ]
+}
