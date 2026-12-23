@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fully offline by design: no network permission in any build type.
+         Note: Flutter hot reload on a physical device normally uses the
+         network permission; add it locally for debugging if needed, but
+         never ship it. -->
+</manifest>
