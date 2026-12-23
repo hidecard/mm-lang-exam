@@ -1,0 +1,25 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+pubspec.lock
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.metadata
+
+# Android
+android/local.properties
+android/key.properties
+*.keystore
+*.jks
+
+# macOS / Windows
+macos/Pods/
+windows/flutter/ephemeral/
+macos/flutter/ephemeral/
+
+# OS / editor
+.DS_Store
+.vscode/
