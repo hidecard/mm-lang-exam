@@ -15,13 +15,14 @@
 - **Mock exams** with timer, question palette, flag-for-review, submit confirmation, result by section/topic, and full review with Burmese explanations + AtuThin lesson links.
 - **Practice by topic/chapter** with instant feedback.
 - **Vocabulary flashcards** with spaced repetition (Again / Good / Easy).
-- **Listening player UI**: plays bundled audio when a question has `audioFile`; otherwise it honestly says audio is not included yet and offers the script to read — never presented as real listening. A `TtsHook`/`AudioHook` interface is ready for a verified on-device TTS/audio engine (not yet bundled — see TODOs).
+- **Listening audio (on-device TTS)**: listening questions are spoken by the phone's built-in TTS engine (`flutter_tts`, ko-KR/ja-JP/en-US or en-GB/zh-CN) with play/replay, 0.75×/1× speed and script show/hide (locked during a mock until review; replays counted). Vocab flashcards, lesson vocab/examples/dialogue and writing model answers have speaker buttons. **Settings > Voice check** shows per-language voice status with a test-play button and install guidance — voice data may need a one-time download in Android TTS settings, then it works fully offline. If a voice is missing the app says so and labels the script fallback honestly.
+- **4-skill hub** per track (Listening / Speaking / Reading / Writing) with question counts and seen progress; tapping a skill opens practice filtered to that skill (same free-sample size) or the speaking/writing self-check.
 - **Kanji/character practice**: recognition MCQ + reading reveal (from vocab).
-- **English Writing** (model answer + rubric self-check, word count, timer) and **Speaking** (prompt + timer + self-check). These never claim a real band score; any level is the learner's own estimate. Microphone recording is not in the V1 engine yet and the UI says so.
+- **Writing** (all 4 tracks: model answer + rubric self-check, timer, model-answer listening) and **Speaking** (all 4 tracks) (prompt + timer + **record your own voice and play it back** + rubric self-check; microphone permission is requested only on the Record tap and recordings stay on the device). These never claim a real band score or AI scoring; any level is the learner's own estimate.
 - **Wrong-question book** with spaced-repetition review, **weak-topic analysis** from answer history, **study plan** with exam-date countdown and daily target.
 - **Local-only progress**, backup/restore via file + copy/paste JSON text.
 - **Burmese UI by default**, English toggle. **Dark mode follows system** (no manual toggle).
-- **No internet permission** in the Android manifest (any build type) — the offline claim is true. Icons, not emoji, in the UI.
+- **No internet permission** in the Android manifest (any build type) — the offline claim is true. The only sensitive permission is `RECORD_AUDIO` for speaking practice. Icons, not emoji, in the UI.
 
 ## Pricing
 
@@ -59,7 +60,7 @@ Content is data, not code. Packs live in `assets/content/` and are listed in `as
 
 Lesson gating: lessons in a track's **first unit are free**; later units need Pro for that track (or the bundle). Real lesson packs integrate by replacing/adding files under `assets/content/lessons/` and listing them in the manifest — no code change. (Note: `assets/content/lessons/` is listed separately in `pubspec.yaml` because a Flutter asset directory entry does not recurse into subdirectories.)
 
-The repo ships the **integrated V1 own-written content** (2026-12-23): Korea 800 questions + 1,500 vocab + 10 mocks (40Q/50min), Japan 800 + 1,500 (incl. 300 kanji) + 15 mocks (N5/N4/JFT), English 800 listening/reading + 40 writing models + 60 speaking prompts + 2,000 vocab + 15 mocks, China HSK 3.0 L1–3 700 + 1,000 vocab + 262 character-practice entries + 15 mocks — and **241 lessons** (Korea 60, Japan 65, English 68, China 48) with Burmese explanations and checkpoint questions. Every question is original — never copied from textbooks or past papers. Content validators pass with 0 errors; native-speaker review is still owed before launch (see Known TODOs).
+The repo ships **own-written content** (V1 2026-12-23, Pro expansion v0.3.0 2026-12-24): **363 lessons** (Korea 90, Japan 95, English 100, China 78 incl. HSK4 preview), **5,080 questions/prompts** (Korea 1,280, Japan 1,280, English 1,340, China 1,180 — every track has Listening, Speaking, Reading and Writing; speaking/writing are model-answer + rubric self-check, never AI-scored), **8,362 vocab/character entries**, and **75 mock sets**, all with Burmese explanations and checkpoint questions. Every question is original — never copied from textbooks or past papers. Content validators pass with 0 errors; native-speaker review is still owed before launch (see Known TODOs).
 
 ## Build
 
@@ -83,8 +84,7 @@ This app is **not official**. EPS-TOPIK, JLPT, JFT-Basic, IELTS, TOEIC, Duolingo
 ## Known TODOs (honest list)
 
 - **Licence verifier is a placeholder**: key format/checksum only (`MLE1-<SCOPE>-XXXX-XXXX`). Replace with real offline **Ed25519** verification (embedded public key + seller signing tool) before selling Pro. See `lib/src/logic.dart`.
-- **Listening audio/TTS not bundled**: hook interfaces exist (`lib/src/listening.dart`); verify an on-device TTS engine on a real phone or bundle pre-generated audio, then implement.
-- **Speaking recording not implemented**: prompt + timer + self-check only; UI states this.
+- **Real-device voice QA owed**: on-device TTS voices (ko/ja/zh/en), recording and playback must be verified on a real phone (voice download flow, Xiaomi/HyperOS TTS settings path, Windows/macOS voices) before claiming audio quality.
 - Native-speaker/teacher review of all four languages + Burmese glosses is still owed before launch; template-generated question shapes repeat (prompts unique, answers validated). Mocks rotate from the practice pool, so questions can repeat across mocks (never inside one). English writing models are shorter than real tasks and say so.
 - AtuThin lesson links are shown as copyable text (the app has no internet permission and no url-launcher dependency, so it cannot open a browser itself).
 - Release signing keystores, store listings, and real-device QA are owner tasks.

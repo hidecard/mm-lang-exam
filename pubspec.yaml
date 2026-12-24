@@ -1,7 +1,7 @@
 name: mm_lang_exam
 description: "Mm Lang Exam - Korea EPS-TOPIK style, Japan JLPT/JFT-Basic style, English IELTS/TOEIC/DET style and China HSK 1-3 style mock exams for Myanmar learners. Fully offline, Burmese explanations, lifetime. No account, no ads, no API."
 publish_to: "none"
-version: 0.2.0+2
+version: 0.3.0+3
 
 environment:
   sdk: ^3.9.2
@@ -11,6 +11,12 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.8
   path_provider: 2.1.5
+  # On-device TTS for listening/vocab/lesson speech (offline, no API key).
+  flutter_tts: 4.2.5
+  # Speaking-practice voice recording (proven in sibling Mm Speech).
+  record: 6.2.1
+  # Playback of the learner's own speaking recordings.
+  audioplayers: 6.7.1
 
 dev_dependencies:
   flutter_test:
