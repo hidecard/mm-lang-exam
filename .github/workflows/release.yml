@@ -1,0 +1,110 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag
+        required: true
+        default: v0.1.0
+
+permissions:
+  contents: write
+
+jobs:
+  build-android:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.35.7
+      - run: flutter config --jdk-dir="$JAVA_HOME"
+      - run: flutter pub get
+      - run: flutter build apk --release
+      - run: cp build/app/outputs/flutter-apk/app-release.apk mm-lang-exam-${{ inputs.tag }}-android.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-android
+          path: mm-lang-exam-${{ inputs.tag }}-android.apk
+
+  build-windows:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.35.7
+      - run: flutter pub get
+      - run: flutter build windows --release
+      - shell: pwsh
+        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath mm-lang-exam-${{ inputs.tag }}-windows.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-windows
+          path: mm-lang-exam-${{ inputs.tag }}-windows.zip
+
+  build-macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.35.7
+      - run: flutter pub get
+      - run: flutter build macos --release
+      - run: cd build/macos/Build/Products/Release && ditto -c -k --sequesterRsrc --keepParent *.app $GITHUB_WORKSPACE/mm-lang-exam-${{ inputs.tag }}-macos.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-macos
+          path: mm-lang-exam-${{ inputs.tag }}-macos.zip
+
+  publish:
+    needs: [build-android, build-windows, build-macos]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag }}
+          name: Mm Lang Exam ${{ inputs.tag }}
+          files: dist/*
+          body: |
+            ## Mm Lang Exam ${{ inputs.tag }}
+
+            Korea, Japan, English and China exam practice in one app,
+            fully offline with Burmese explanations. No account, no ads,
+            no internet needed. Android, Windows, macOS.
+
+            ### What's inside
+            - Lessons 241: Korea EPS 60 chapters, Japan N5/N4/JFT 65,
+              English 68, China HSK 1-3 48 — step by step with
+              Burmese explanations, dialogue and checkpoints
+            - Questions 3,100 own-written + vocabulary 6,000 +
+              55 real-format mock sets (EPS-TOPIK 40Q/50min,
+              JLPT N5/N4, JFT-Basic, IELTS/TOEIC/DET style, HSK 3.0)
+            - Practice by topic, flashcard spaced repetition,
+              wrong-question book, weak-topic analysis, study plan
+            - Burmese UI + English toggle, dark follows system
+            - Free core; Pro lifetime per track / bundle
+
+            ### Honest notes
+            - Exam-style practice, not official EPS-TOPIK/JLPT/JFT/
+              IELTS/TOEIC/Duolingo/HSK material; mock scores are
+              estimates, not a pass guarantee
+            - Listening questions include scripts; on-device voice
+              depends on your phone's TTS voices
+            - Writing/Speaking: model answers + rubric self-check,
+              no AI band score claimed
+
+            Learn free lessons at https://www.atuthin.com/
