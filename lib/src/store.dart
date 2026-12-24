@@ -22,19 +22,19 @@ class Attempt {
   final DateTime at;
   const Attempt(this.track, this.mockId, this.title, this.fraction, this.at);
   Map<String, dynamic> toJson() => {
-        "track": track,
-        "mockId": mockId,
-        "title": title,
-        "fraction": fraction,
-        "at": at.toIso8601String(),
-      };
+    "track": track,
+    "mockId": mockId,
+    "title": title,
+    "fraction": fraction,
+    "at": at.toIso8601String(),
+  };
   factory Attempt.fromJson(Map<String, dynamic> j) => Attempt(
-        (j["track"] ?? "").toString(),
-        (j["mockId"] ?? "").toString(),
-        (j["title"] ?? "").toString(),
-        (j["fraction"] as num?)?.toDouble() ?? 0,
-        DateTime.tryParse((j["at"] ?? "").toString()) ?? DateTime.now(),
-      );
+    (j["track"] ?? "").toString(),
+    (j["mockId"] ?? "").toString(),
+    (j["title"] ?? "").toString(),
+    (j["fraction"] as num?)?.toDouble() ?? 0,
+    DateTime.tryParse((j["at"] ?? "").toString()) ?? DateTime.now(),
+  );
 }
 
 class WrongEntry {
@@ -43,17 +43,19 @@ class WrongEntry {
   int wrongCount;
   WrongEntry(this.questionId, this.track, this.srs, this.wrongCount);
   Map<String, dynamic> toJson() => {
-        "questionId": questionId,
-        "track": track,
-        "srs": srs.toJson(),
-        "wrongCount": wrongCount,
-      };
+    "questionId": questionId,
+    "track": track,
+    "srs": srs.toJson(),
+    "wrongCount": wrongCount,
+  };
   factory WrongEntry.fromJson(Map<String, dynamic> j) => WrongEntry(
-        j["questionId"].toString(),
-        (j["track"] ?? "").toString(),
-        SrsState.fromJson(Map<String, dynamic>.from((j["srs"] as Map?) ?? const {})),
-        (j["wrongCount"] as num?)?.toInt() ?? 1,
-      );
+    j["questionId"].toString(),
+    (j["track"] ?? "").toString(),
+    SrsState.fromJson(
+      Map<String, dynamic>.from((j["srs"] as Map?) ?? const {}),
+    ),
+    (j["wrongCount"] as num?)?.toInt() ?? 1,
+  );
 }
 
 class AppState extends ChangeNotifier {
@@ -63,6 +65,15 @@ class AppState extends ChangeNotifier {
   List<LessonPack> lessonPacks = [];
 
   bool langMm = true;
+
+  /// Currently selected track for the shell/dashboard (persisted).
+  String selectedTrack = "korea";
+
+  /// Daily goal in questions/cards (persisted, adjustable).
+  int dailyGoal = 20;
+
+  /// Activity count per day key, for the daily-goal ring (persisted).
+  Map<String, int> activityCountByDay = {};
   LicenceScope licence = LicenceScope.none;
   String? licenceKey;
   Map<String, DateTime> examDates = {}; // track -> date
@@ -92,23 +103,25 @@ class AppState extends ChangeNotifier {
   bool unlocked(String track) => scopeUnlocks(licence, track);
 
   // --- content accessors ---------------------------------------------------
-  List<Question> questionsFor(String track) =>
-      [for (final p in packs.where((p) => p.track == track)) ...p.questions];
-  List<Vocab> vocabFor(String track) =>
-      [for (final p in packs.where((p) => p.track == track)) ...p.vocab];
-  List<MockExam> mocksFor(String track) =>
-      [for (final p in packs.where((p) => p.track == track)) ...p.mocks];
+  List<Question> questionsFor(String track) => [
+    for (final p in packs.where((p) => p.track == track)) ...p.questions,
+  ];
+  List<Vocab> vocabFor(String track) => [
+    for (final p in packs.where((p) => p.track == track)) ...p.vocab,
+  ];
+  List<MockExam> mocksFor(String track) => [
+    for (final p in packs.where((p) => p.track == track)) ...p.mocks,
+  ];
 
   /// All lessons for a track across lesson packs, in display order.
   /// Empty when no lesson packs are listed/loaded (graceful empty state).
   List<Lesson> lessonsFor(String track) => sortedLessons([
-        for (final p in lessonPacks)
-          for (final l in p.lessons)
-            if (l.track == track) l,
-      ]);
+    for (final p in lessonPacks)
+      for (final l in p.lessons)
+        if (l.track == track) l,
+  ]);
 
-  bool isLessonComplete(String lessonId) =>
-      completedLessons.contains(lessonId);
+  bool isLessonComplete(String lessonId) => completedLessons.contains(lessonId);
 
   LessonProgress lessonProgressFor(String track) =>
       lessonProgress(lessonsFor(track), completedLessons);
@@ -129,9 +142,9 @@ class AppState extends ChangeNotifier {
   }
 
   List<Question> mockQuestions(MockExam mock) => [
-        for (final id in mock.questionIds)
-          if (questionById(id) != null) questionById(id)!,
-      ];
+    for (final id in mock.questionIds)
+      if (questionById(id) != null) questionById(id)!,
+  ];
 
   double? bestFraction(String mockId) {
     double? best;
@@ -155,6 +168,49 @@ class AppState extends ChangeNotifier {
 
   int get streak => currentStreak(activityDays, DateTime.now());
 
+  void _bumpActivity() {
+    final key = dayKey(DateTime.now());
+    activityDays.add(key);
+    activityCountByDay[key] = (activityCountByDay[key] ?? 0) + 1;
+  }
+
+  /// Questions/cards done today, for the daily-goal ring.
+  int get todayActivity => activityCountByDay[dayKey(DateTime.now())] ?? 0;
+
+  /// Last 7 days (oldest first) as studied-or-not, today last.
+  List<bool> get weekActivity {
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    return [
+      for (var i = 6; i >= 0; i--)
+        activityDays.contains(dayKey(today.subtract(Duration(days: i)))),
+    ];
+  }
+
+  int attemptsFor(String mockId) =>
+      attempts.where((a) => a.mockId == mockId).length;
+
+  DateTime? lastAttemptFor(String mockId) {
+    DateTime? last;
+    for (final a in attempts.where((a) => a.mockId == mockId)) {
+      if (last == null || a.at.isAfter(last)) last = a.at;
+    }
+    return last;
+  }
+
+  void setSelectedTrack(String track) {
+    if (selectedTrack == track) return;
+    selectedTrack = track;
+    save();
+    notifyListeners();
+  }
+
+  void setDailyGoal(int goal) {
+    dailyGoal = goal.clamp(1, 500);
+    save();
+    notifyListeners();
+  }
+
   // --- recording -----------------------------------------------------------
   void recordAnswer(Question q, bool correct) {
     seenQuestions.add(q.id);
@@ -162,12 +218,16 @@ class AppState extends ChangeNotifier {
     if (answerLog.length > 5000) {
       answerLog = answerLog.sublist(answerLog.length - 5000);
     }
-    activityDays.add(dayKey(DateTime.now()));
+    _bumpActivity();
     if (!correct) {
       final e = wrongBook[q.id];
       if (e == null) {
         wrongBook[q.id] = WrongEntry(
-            q.id, q.track, srsReview(SrsState(), Grade.again), 1);
+          q.id,
+          q.track,
+          srsReview(SrsState(), Grade.again),
+          1,
+        );
       } else {
         e.wrongCount++;
         e.srs = srsReview(e.srs, Grade.again);
@@ -188,21 +248,23 @@ class AppState extends ChangeNotifier {
 
   void gradeVocab(Vocab v, Grade g) {
     vocabSrs[v.id] = srsReview(vocabSrs[v.id] ?? SrsState(), g);
-    activityDays.add(dayKey(DateTime.now()));
+    _bumpActivity();
     save();
     notifyListeners();
   }
 
   void recordAttempt(MockExam mock, MockResult r) {
-    attempts.add(Attempt(mock.track, mock.id, mock.title, r.fraction, DateTime.now()));
-    activityDays.add(dayKey(DateTime.now()));
+    attempts.add(
+      Attempt(mock.track, mock.id, mock.title, r.fraction, DateTime.now()),
+    );
+    _bumpActivity();
     save();
     notifyListeners();
   }
 
   void markLessonComplete(Lesson lesson) {
     if (completedLessons.add(lesson.id)) {
-      activityDays.add(dayKey(DateTime.now()));
+      _bumpActivity();
     }
     save();
     notifyListeners();
@@ -214,7 +276,7 @@ class AppState extends ChangeNotifier {
       completedLessons.remove(lesson.id);
     } else {
       completedLessons.add(lesson.id);
-      activityDays.add(dayKey(DateTime.now()));
+      _bumpActivity();
     }
     save();
     notifyListeners();
@@ -225,7 +287,7 @@ class AppState extends ChangeNotifier {
   bool recordCheckpoint(Lesson lesson, CheckpointResult result) {
     final best = checkpointBest[lesson.id] ?? 0;
     if (result.fraction > best) checkpointBest[lesson.id] = result.fraction;
-    activityDays.add(dayKey(DateTime.now()));
+    _bumpActivity();
     if (result.passed) completedLessons.add(lesson.id);
     save();
     notifyListeners();
@@ -261,8 +323,9 @@ class AppState extends ChangeNotifier {
   // --- loading / persistence ----------------------------------------------
   Future<void> load() async {
     try {
-      final manifestRaw =
-          await rootBundle.loadString("assets/content/manifest.json");
+      final manifestRaw = await rootBundle.loadString(
+        "assets/content/manifest.json",
+      );
       final decoded = jsonDecode(manifestRaw);
       final files = <String>[];
       final lessonFiles = <String>[];
@@ -272,8 +335,9 @@ class AppState extends ChangeNotifier {
         }
         // Missing "lessonPacks" key = no lessons yet (not an error).
         if (decoded["lessonPacks"] is List) {
-          lessonFiles
-              .addAll((decoded["lessonPacks"] as List).map((e) => e.toString()));
+          lessonFiles.addAll(
+            (decoded["lessonPacks"] as List).map((e) => e.toString()),
+          );
         }
       } else if (decoded is List) {
         files.addAll(decoded.map((e) => e.toString()));
@@ -284,8 +348,11 @@ class AppState extends ChangeNotifier {
       for (final f in files) {
         try {
           final raw = await rootBundle.loadString("assets/content/$f");
-          loadedPacks.add(ContentPack.fromJson(
-              Map<String, dynamic>.from(jsonDecode(raw) as Map)));
+          loadedPacks.add(
+            ContentPack.fromJson(
+              Map<String, dynamic>.from(jsonDecode(raw) as Map),
+            ),
+          );
         } catch (e) {
           errors.add("$f: $e");
         }
@@ -295,8 +362,11 @@ class AppState extends ChangeNotifier {
       for (final f in lessonFiles) {
         try {
           final raw = await rootBundle.loadString("assets/content/$f");
-          loadedLessonPacks.add(LessonPack.fromJson(
-              Map<String, dynamic>.from(jsonDecode(raw) as Map)));
+          loadedLessonPacks.add(
+            LessonPack.fromJson(
+              Map<String, dynamic>.from(jsonDecode(raw) as Map),
+            ),
+          );
         } catch (e) {
           // Missing lesson file: skip it, lessons show an empty state.
           errors.add("$f: $e");
@@ -311,8 +381,11 @@ class AppState extends ChangeNotifier {
       try {
         final file = await _stateFile();
         if (await file.exists()) {
-          _applyJson(Map<String, dynamic>.from(
-              jsonDecode(await file.readAsString()) as Map));
+          _applyJson(
+            Map<String, dynamic>.from(
+              jsonDecode(await file.readAsString()) as Map,
+            ),
+          );
         }
       } catch (_) {
         // Corrupt state must never block startup; start fresh.
@@ -333,62 +406,76 @@ class AppState extends ChangeNotifier {
   }
 
   Map<String, dynamic> toJson() => {
-        "app": "mm-lang-exam",
-        "version": 1,
-        "langMm": langMm,
-        "licence": licence.name,
-        "licenceKey": licenceKey,
-        "examDates": {
-          for (final e in examDates.entries) e.key: e.value.toIso8601String()
-        },
-        "attempts": attempts.map((a) => a.toJson()).toList(),
-        "wrongBook": wrongBook.values.map((e) => e.toJson()).toList(),
-        "vocabSrs": {
-          for (final e in vocabSrs.entries) e.key: e.value.toJson()
-        },
-        "seenQuestions": seenQuestions.toList(),
-        "completedLessons": completedLessons.toList(),
-        "checkpointBest": checkpointBest,
-        "activityDays": activityDays.toList(),
-        "answerLog": answerLog,
-      };
+    "app": "mm-lang-exam",
+    "version": 1,
+    "langMm": langMm,
+    "selectedTrack": selectedTrack,
+    "dailyGoal": dailyGoal,
+    "activityCountByDay": activityCountByDay,
+    "licence": licence.name,
+    "licenceKey": licenceKey,
+    "examDates": {
+      for (final e in examDates.entries) e.key: e.value.toIso8601String(),
+    },
+    "attempts": attempts.map((a) => a.toJson()).toList(),
+    "wrongBook": wrongBook.values.map((e) => e.toJson()).toList(),
+    "vocabSrs": {for (final e in vocabSrs.entries) e.key: e.value.toJson()},
+    "seenQuestions": seenQuestions.toList(),
+    "completedLessons": completedLessons.toList(),
+    "checkpointBest": checkpointBest,
+    "activityDays": activityDays.toList(),
+    "answerLog": answerLog,
+  };
 
   void _applyJson(Map<String, dynamic> j) {
     langMm = j["langMm"] != false;
+    // Additive keys: older backups import with defaults.
+    final sel = (j["selectedTrack"] ?? "korea").toString();
+    selectedTrack = kTracks.any((t) => t.id == sel) ? sel : "korea";
+    dailyGoal = ((j["dailyGoal"] as num?)?.toInt() ?? 20).clamp(1, 500);
+    activityCountByDay = {
+      for (final e in ((j["activityCountByDay"] as Map?) ?? const {}).entries)
+        e.key.toString(): (e.value as num?)?.toInt() ?? 0,
+    };
     licence = LicenceScope.values.firstWhere(
-        (s) => s.name == j["licence"],
-        orElse: () => LicenceScope.none);
+      (s) => s.name == j["licence"],
+      orElse: () => LicenceScope.none,
+    );
     licenceKey = j["licenceKey"] as String?;
     examDates = {
       for (final e in ((j["examDates"] as Map?) ?? const {}).entries)
         e.key.toString():
-            DateTime.tryParse(e.value.toString()) ?? DateTime.now()
+            DateTime.tryParse(e.value.toString()) ?? DateTime.now(),
     };
     attempts = ((j["attempts"] as List?) ?? const [])
         .map((e) => Attempt.fromJson(Map<String, dynamic>.from(e as Map)))
         .toList();
     wrongBook = {
       for (final e in ((j["wrongBook"] as List?) ?? const []))
-        (e as Map)["questionId"].toString():
-            WrongEntry.fromJson(Map<String, dynamic>.from(e))
+        (e as Map)["questionId"].toString(): WrongEntry.fromJson(
+          Map<String, dynamic>.from(e),
+        ),
     };
     vocabSrs = {
       for (final e in ((j["vocabSrs"] as Map?) ?? const {}).entries)
-        e.key.toString():
-            SrsState.fromJson(Map<String, dynamic>.from(e.value as Map))
+        e.key.toString(): SrsState.fromJson(
+          Map<String, dynamic>.from(e.value as Map),
+        ),
     };
-    seenQuestions =
-        ((j["seenQuestions"] as List?) ?? const []).map((e) => e.toString()).toSet();
+    seenQuestions = ((j["seenQuestions"] as List?) ?? const [])
+        .map((e) => e.toString())
+        .toSet();
     // Additive keys: older backups without them import as no lessons done.
     completedLessons = ((j["completedLessons"] as List?) ?? const [])
         .map((e) => e.toString())
         .toSet();
     checkpointBest = {
       for (final e in ((j["checkpointBest"] as Map?) ?? const {}).entries)
-        e.key.toString(): (e.value as num?)?.toDouble() ?? 0
+        e.key.toString(): (e.value as num?)?.toDouble() ?? 0,
     };
-    activityDays =
-        ((j["activityDays"] as List?) ?? const []).map((e) => e.toString()).toSet();
+    activityDays = ((j["activityDays"] as List?) ?? const [])
+        .map((e) => e.toString())
+        .toSet();
     answerLog = ((j["answerLog"] as List?) ?? const [])
         .map((e) => List<dynamic>.from(e as List))
         .toList();
