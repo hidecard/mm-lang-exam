@@ -6,63 +6,67 @@ import "package:mm_lang_exam/src/models.dart";
 import "package:mm_lang_exam/src/store.dart";
 
 Map<String, dynamic> lessonJson(String id, String unit, int order) => {
-      "id": id,
-      "track": "korea",
-      "unit": unit,
-      "order": order,
-      "title": "Lesson $id",
-      "titleMm": "သင်ခန်းစာ $id",
-      "level": "EPS",
-      "objectivesMm": ["objective"],
-      "sections": [
+  "id": id,
+  "track": "korea",
+  "unit": unit,
+  "order": order,
+  "title": "Lesson $id",
+  "titleMm": "သင်ခန်းစာ $id",
+  "level": "EPS",
+  "objectivesMm": ["objective"],
+  "sections": [
+    {
+      "headingMm": "အဆင့် ၁",
+      "bodyMm": "body",
+      "examples": [
         {
-          "headingMm": "အဆင့် ၁",
-          "bodyMm": "body",
-          "examples": [
-            {"target": "안녕하세요", "reading": "annyeonghaseyo", "meaningMm": "မင်္ဂလာပါ"}
-          ],
-        }
-      ],
-      "vocab": [
-        {"word": "공장", "reading": "gongjang", "meaningMm": "စက်ရုံ"}
-      ],
-      "dialogue": [
-        {
-          "speaker": "A",
-          "target": "안녕하세요.",
+          "target": "안녕하세요",
           "reading": "annyeonghaseyo",
-          "meaningMm": "မင်္ဂလာပါ။"
-        }
-      ],
-      "checkpoint": [
-        {
-          "prompt": "p1",
-          "options": ["a", "b", "c", "d"],
-          "answerIndex": 1,
-          "explanationMm": "e1",
-        },
-        {
-          "prompt": "p2",
-          "options": ["a", "b", "c", "d"],
-          "answerIndex": 0,
-          "explanationMm": "e2",
-        },
-        {
-          "prompt": "p3",
-          "options": ["a", "b", "c", "d"],
-          "answerIndex": 2,
-          "explanationMm": "e3",
-        },
-        {
-          "prompt": "p4",
-          "options": ["a", "b", "c", "d"],
-          "answerIndex": 3,
-          "explanationMm": "e4",
+          "meaningMm": "မင်္ဂလာပါ",
         },
       ],
-      "lessonUrl": "https://www.atuthin.com/",
-      "relatedTopics": ["greetings"],
-    };
+    },
+  ],
+  "vocab": [
+    {"word": "공장", "reading": "gongjang", "meaningMm": "စက်ရုံ"},
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "target": "안녕하세요.",
+      "reading": "annyeonghaseyo",
+      "meaningMm": "မင်္ဂလာပါ။",
+    },
+  ],
+  "checkpoint": [
+    {
+      "prompt": "p1",
+      "options": ["a", "b", "c", "d"],
+      "answerIndex": 1,
+      "explanationMm": "e1",
+    },
+    {
+      "prompt": "p2",
+      "options": ["a", "b", "c", "d"],
+      "answerIndex": 0,
+      "explanationMm": "e2",
+    },
+    {
+      "prompt": "p3",
+      "options": ["a", "b", "c", "d"],
+      "answerIndex": 2,
+      "explanationMm": "e3",
+    },
+    {
+      "prompt": "p4",
+      "options": ["a", "b", "c", "d"],
+      "answerIndex": 3,
+      "explanationMm": "e4",
+    },
+  ],
+  "lessonUrl": "https://www.atuthin.com/",
+  "relatedTopics": ["greetings"],
+};
 
 Lesson lesson(String id, String unit, int order) =>
     Lesson.fromJson(lessonJson(id, unit, order));
@@ -105,14 +109,13 @@ void main() {
       expect(l.lessonUrl, "");
     });
 
-    test("numeric unit accepted and pack track fills missing lesson track",
-        () {
+    test("numeric unit accepted and pack track fills missing lesson track", () {
       final pack = LessonPack.fromJson({
         "packId": "p",
         "track": "japan",
         "title": "t",
         "lessons": [
-          {"id": "ja-l01", "unit": 1, "order": 1}
+          {"id": "ja-l01", "unit": 1, "order": 1},
         ],
       });
       expect(pack.lessons.single.unit, "1");
@@ -189,17 +192,19 @@ void main() {
   });
 
   group("lesson progress and completion (store)", () {
-    AppState stateWithLessons() => AppState.test(testLessonPacks: [
-          LessonPack(
-            packId: "demo-korea-lessons",
-            track: "korea",
-            title: "Demo",
-            lessons: [
-              lesson("ko-l01", "Unit 1", 1),
-              lesson("ko-l02", "Unit 2", 2),
-            ],
-          ),
-        ]);
+    AppState stateWithLessons() => AppState.test(
+      testLessonPacks: [
+        LessonPack(
+          packId: "demo-korea-lessons",
+          track: "korea",
+          title: "Demo",
+          lessons: [
+            lesson("ko-l01", "Unit 1", 1),
+            lesson("ko-l02", "Unit 2", 2),
+          ],
+        ),
+      ],
+    );
 
     test("progress counts done/total and next lesson", () {
       final state = stateWithLessons();
@@ -267,40 +272,47 @@ void main() {
   });
 
   group("lesson widgets", () {
-    testWidgets("list groups by unit with progress and checkmark",
-        (tester) async {
-      final state = AppState.test(testLessonPacks: [
-        LessonPack(
-          packId: "demo-korea-lessons",
-          track: "korea",
-          title: "Demo",
-          lessons: [
-            lesson("ko-l01", "Unit 1", 1),
-            lesson("ko-l02", "Unit 2", 2),
-          ],
-        ),
-      ]);
+    testWidgets("list groups by unit with progress and checkmark", (
+      tester,
+    ) async {
+      final state = AppState.test(
+        testLessonPacks: [
+          LessonPack(
+            packId: "demo-korea-lessons",
+            track: "korea",
+            title: "Demo",
+            lessons: [
+              lesson("ko-l01", "Unit 1", 1),
+              lesson("ko-l02", "Unit 2", 2),
+            ],
+          ),
+        ],
+      );
       state.markLessonComplete(state.lessonsFor("korea").first);
       tester.view.physicalSize = const Size(1200, 2600);
       tester.view.devicePixelRatio = 1.0;
       addTearDown(tester.view.reset);
-      await tester.pumpWidget(MaterialApp(
-        home: LessonListScreen(state: state, track: "korea"),
-      ));
+      await tester.pumpWidget(
+        MaterialApp(
+          home: LessonListScreen(state: state, track: "korea"),
+        ),
+      );
       await tester.pump();
       expect(find.text("Unit 1"), findsOneWidget);
       expect(find.text("Unit 2"), findsOneWidget);
       expect(find.textContaining("1 / 2"), findsWidgets);
       expect(find.byIcon(Icons.check_circle), findsOneWidget);
-      // Unit 2 lesson is Pro-locked without a licence.
-      expect(find.byIcon(Icons.lock_outline), findsOneWidget);
+      // Unit 2 lesson is Pro-locked without a licence (rail node + Pro chip).
+      expect(find.byIcon(Icons.lock_outline), findsWidgets);
     });
 
     testWidgets("empty lessons state does not crash", (tester) async {
       final state = AppState.test();
-      await tester.pumpWidget(MaterialApp(
-        home: LessonListScreen(state: state, track: "korea"),
-      ));
+      await tester.pumpWidget(
+        MaterialApp(
+          home: LessonListScreen(state: state, track: "korea"),
+        ),
+      );
       await tester.pump();
       expect(find.byIcon(Icons.menu_book_outlined), findsOneWidget);
     });
