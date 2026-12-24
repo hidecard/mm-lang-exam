@@ -9,6 +9,7 @@ import "package:flutter/material.dart";
 import "design.dart";
 import "logic.dart";
 import "models.dart";
+import "listening.dart" show ListeningMode;
 import "question_view.dart";
 import "strings.dart";
 import "store.dart";
@@ -27,6 +28,9 @@ class ExamScreen extends StatefulWidget {
 class _ExamScreenState extends State<ExamScreen> {
   late final List<Question> _questions;
   final Map<String, int> _answers = {};
+
+  /// Listening replays per question (unlimited, but counted and shown).
+  final Map<String, int> _playCounts = {};
   final Set<String> _flagged = {};
   int _index = 0;
   late int _secondsLeft;
@@ -64,8 +68,10 @@ class _ExamScreenState extends State<ExamScreen> {
   }
 
   void _retake() {
+    widget.state.tts.stop();
     setState(() {
       _answers.clear();
+      _playCounts.clear();
       _flagged.clear();
       _index = 0;
       _result = null;
@@ -79,6 +85,7 @@ class _ExamScreenState extends State<ExamScreen> {
 
   void _submit() {
     if (_result != null) return;
+    widget.state.tts.stop();
     _timer?.cancel();
     _elapsedAtSubmit =
         widget.mock.durationMin * 60 - _secondsLeft.clamp(0, 1 << 31);
@@ -298,8 +305,8 @@ class _ExamScreenState extends State<ExamScreen> {
                       "Flag questions to revisit them before submitting",
                     ),
                     s.t(
-                      "Listening မေးခွန်းများတွင် အသံဖိုင် မပါသေးလျှင် script ဖတ်၍ ဖြေရမည်",
-                      "Listening questions without audio are answered from the script",
+                      "Listening: အသံကို မေးခွန်းတစ်ခုချင်း ဖွင့်နိုင်သည်၊ ပြန်ဖွင့်နိုင်သည် (အကြိမ်ရေ မှတ်ထားမည်)၊ script ကို အဖြေစစ်ချိန်မှ ကြည့်နိုင်မည်။ ဖုန်းတွင် voice မရှိလျှင် script ဖတ်၍ ဖြေနိုင်ကြောင်း ရှင်းရှင်း ပြမည်။",
+                      "Listening: play each question's audio, replay allowed (plays are counted), script unlocks in review. If the phone has no voice installed, the script fallback is shown honestly.",
                     ),
                   ])
                     Padding(
@@ -361,6 +368,7 @@ class _ExamScreenState extends State<ExamScreen> {
 
   Widget _examRoom(BuildContext context) {
     final s = widget.state.s;
+    final track = widget.mock.track.isEmpty ? "korea" : widget.mock.track;
     final reviewing = _result != null;
     final visible = _visibleIndices;
     if (visible.isEmpty) {
@@ -407,8 +415,18 @@ class _ExamScreenState extends State<ExamScreen> {
               ),
               const SizedBox(height: 16),
               QuestionCard(
+                key: ValueKey("${q.id}-$reviewing"),
                 q: q,
                 s: s,
+                tts: widget.state.tts,
+                ttsLanguageCode: widget.state.ttsLanguageFor(track),
+                listeningMode: reviewing
+                    ? ListeningMode.review
+                    : ListeningMode.mock,
+                playCount: _playCounts[q.id] ?? 0,
+                onPlay: () => setState(
+                  () => _playCounts[q.id] = (_playCounts[q.id] ?? 0) + 1,
+                ),
                 selected: _answers[q.id],
                 showAnswer: reviewing,
                 onSelect: reviewing

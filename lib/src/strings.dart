@@ -23,7 +23,7 @@ class S {
     "Writing (model + rubric self-check)",
   );
   String get speaking =>
-      t("Speaking (prompt + self-check)", "Speaking (prompt + self-check)");
+      t("Speaking (အသံသွင်း + self-check)", "Speaking (record + self-check)");
   String get wrongBook => t("မှားခဲ့သော မေးခွန်းများ", "Wrong-question book");
   String get weak => t("အားနည်းသော အကြောင်းအရာ", "Weak-topic analysis");
   String get plan => t("စာကျက်အစီအစဉ်", "Study plan");
@@ -99,8 +99,8 @@ class S {
   String get noContent => t("Content မရှိသေးပါ", "No content yet");
   String get loading => t("ဖွင့်နေပါသည်…", "Loading…");
   String get audioComing => t(
-    "အသံဖိုင် မပါသေးပါ — script ကို ဖတ်၍ လေ့ကျင့်ပါ (listening အစစ်မဟုတ်သေးပါ)",
-    "Audio not included yet — read the script to practise (not real listening yet)",
+    "အသံသည် ဖုန်း TTS voice ကို သုံးသည် — voice မရှိသေးလျှင် Settings > အသံ စစ်ဆေးရန် တွင် ကြည့်ပါ",
+    "Audio uses your phone's TTS voice — if no voice is installed, see Settings > Voice check",
   );
   String get showScript => t("Script ပြပါ", "Show script");
   String get hideScript => t("Script ဖျောက်ပါ", "Hide script");
@@ -195,8 +195,8 @@ class S {
     "This app is not official — it is a study aid in exam style only.",
   );
   String get audioUnavailable => t(
-    "အသံဖိုင် မပါသေးပါ — script ကို ဖတ်၍ လေ့ကျင့်ပါ (listening အစစ် မဟုတ်သေးပါ)",
-    "Audio not included yet — read the script to practise (not real listening yet)",
+    "ဒီဘာသာအတွက် အသံ (voice) မရှိသေးပါ — Settings > အသံ စစ်ဆေးရန် တွင် voice download လုပ်နည်း ကြည့်ပါ",
+    "No voice installed for this language yet — see Settings > Voice check for how to install one",
   );
   String get tapToReveal =>
       t("အဓိပ္ပာယ် ကြည့်ရန် နှိပ်ပါ", "Tap to reveal meaning");

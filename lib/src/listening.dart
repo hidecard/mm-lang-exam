@@ -1,14 +1,16 @@
-/// Listening player UI + TTS/audio hooks.
+/// Listening player: real on-device TTS playback of the question script.
 ///
-/// Honesty rule: without a real audio file (or a verified on-device TTS
-/// engine) we never present a question as real listening. The UI says
-/// "audio not included / read the script" instead, and shows no Play
-/// button that is guaranteed to fail.
+/// Modes:
+/// - practice: play/replay freely, speed toggle, script show/hide anytime.
+/// - mock: play per question, replays unlimited but counted (the exam
+///   timer is the pressure; a hard replay cap would only break flow),
+///   script locked until review.
+/// - review: script available (shown by default), replay freely.
 ///
-/// TODO(owner): verify an on-device TTS engine (ko/ja/zh/en) on a real
-/// phone, or bundle pre-generated audio files, then implement [TtsHook]
-/// / [AudioHook] with a real plugin. Until then both hooks report
-/// unavailable and the UI falls back to the script.
+/// Honesty: if the device has no voice for the language, the player says
+/// so plainly and points to Settings voice diagnostics; in a mock the
+/// script then unlocks as an explicitly-labelled reading fallback rather
+/// than leaving the question unanswerable or faking listening.
 library;
 
 import "package:flutter/material.dart";
@@ -16,74 +18,106 @@ import "package:flutter/material.dart";
 import "design.dart";
 import "models.dart";
 import "strings.dart";
+import "tts.dart";
 
-/// Text-to-speech hook. Implementations must work fully offline.
-abstract class TtsHook {
-  /// Returns true only if speech actually started.
-  Future<bool> speak(String text, String track);
-  Future<void> stop();
-}
-
-/// Bundled-audio hook (assets/audio/...).
-abstract class AudioHook {
-  Future<bool> play(String assetPath);
-  Future<void> stop();
-}
-
-class UnavailableTts implements TtsHook {
-  const UnavailableTts();
-  @override
-  Future<bool> speak(String text, String track) async => false;
-  @override
-  Future<void> stop() async {}
-}
-
-class UnavailableAudio implements AudioHook {
-  const UnavailableAudio();
-  @override
-  Future<bool> play(String assetPath) async => false;
-  @override
-  Future<void> stop() async {}
-}
-
-/// Default hooks for V1 engine: honestly unavailable until verified.
-const TtsHook kTts = UnavailableTts();
-const AudioHook kAudio = UnavailableAudio();
-
-/// True while no real audio/TTS engine is bundled.
-bool get audioEngineAvailable =>
-    kTts is! UnavailableTts || kAudio is! UnavailableAudio;
+enum ListeningMode { practice, mock, review }
 
 class ListeningPlayer extends StatefulWidget {
   final Question question;
   final S s;
-  const ListeningPlayer({super.key, required this.question, required this.s});
+  final TtsService tts;
+
+  /// BCP-47 code to speak in (from AppState.ttsLanguageFor).
+  final String languageCode;
+  final ListeningMode mode;
+
+  /// External replay count (mock keeps it per question across navigation).
+  final int? playCount;
+  final VoidCallback? onPlay;
+
+  ListeningPlayer({
+    super.key,
+    required this.question,
+    required this.s,
+    TtsService? tts,
+    String? languageCode,
+    this.mode = ListeningMode.practice,
+    this.playCount,
+    this.onPlay,
+  }) : tts = tts ?? defaultTtsService,
+       languageCode = languageCode ?? ttsLanguageCode(question.track);
 
   @override
   State<ListeningPlayer> createState() => _ListeningPlayerState();
 }
 
 class _ListeningPlayerState extends State<ListeningPlayer> {
-  bool _showScript = false;
-  String? _message;
+  late bool _showScript = widget.mode == ListeningMode.review;
+  int _plays = 0;
+  double _rate = 1.0;
+  bool _speakingMine = false;
+  bool _playFailed = false;
+  String? _error;
+  VoiceStatus _voice = VoiceStatus.unknown;
 
-  Future<void> _play() async {
-    final q = widget.question;
-    var started = false;
-    if (q.audioFile != null && q.audioFile!.isNotEmpty) {
-      started = await kAudio.play(q.audioFile!);
-    } else if (q.audioScript != null && q.audioScript!.isNotEmpty) {
-      started = await kTts.speak(q.audioScript!, q.track);
+  int get _playCount => widget.playCount ?? _plays;
+  bool get _scriptLocked =>
+      widget.mode == ListeningMode.mock &&
+      !_playFailed &&
+      _voice != VoiceStatus.missing &&
+      _voice != VoiceStatus.needsDownload;
+
+  @override
+  void initState() {
+    super.initState();
+    widget.tts.voiceStatus(widget.languageCode).then((status) {
+      if (mounted) setState(() => _voice = status);
+    });
+  }
+
+  @override
+  void dispose() {
+    if (_speakingMine) widget.tts.stop();
+    super.dispose();
+  }
+
+  Future<void> _togglePlay() async {
+    final s = widget.s;
+    if (_speakingMine) {
+      await widget.tts.stop();
+      return;
     }
+    final script = widget.question.audioScript ?? "";
+    setState(() {
+      _speakingMine = true;
+      _error = null;
+      _plays++;
+    });
+    widget.onPlay?.call();
+    final result = await widget.tts.speak(
+      text: script,
+      languageCode: widget.languageCode,
+      rate: _rate,
+      dialogue: true,
+    );
     if (!mounted) return;
     setState(() {
-      _message = started
-          ? null
-          : widget.s.t(
-              "အသံဖွင့်စနစ် မပါသေးပါ — script ဖတ်၍ လေ့ကျင့်ပါ",
-              "Audio engine not bundled yet — practise by reading the script",
-            );
-      if (!started) _showScript = true;
+      _speakingMine = false;
+      if (!result.ok && result.error != TtsError.stopped) {
+        _playFailed = true;
+        if (result.error == TtsError.voiceMissing) {
+          _voice = VoiceStatus.missing;
+          _error = s.t(
+            "ဒီဘာသာအတွက် အသံ (voice) မရှိသေးပါ — Settings > အသံ စစ်ဆေးရန် တွင် voice download လုပ်နည်း ကြည့်ပါ",
+            "No voice installed for this language yet — see Settings > Voice check for how to install one",
+          );
+        } else {
+          _error = s.t(
+            "အသံ ဖွင့်မရပါ — ထပ်ကြိုးစားပါ",
+            "Could not play audio — please try again",
+          );
+        }
+      }
     });
   }
 
@@ -93,6 +127,8 @@ class _ListeningPlayerState extends State<ListeningPlayer> {
     final s = widget.s;
     final scheme = Theme.of(context).colorScheme;
     final hasScript = q.audioScript != null && q.audioScript!.isNotEmpty;
+    final voiceMissing =
+        _voice == VoiceStatus.missing || _voice == VoiceStatus.needsDownload;
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.all(16),
@@ -107,45 +143,108 @@ class _ListeningPlayerState extends State<ListeningPlayer> {
           Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Icon(
-                audioEngineAvailable
-                    ? Icons.headphones
-                    : Icons.headphones_outlined,
-                color: context.trackPalette.identity,
-              ),
+              Icon(Icons.headphones, color: context.trackPalette.identity),
               const SizedBox(width: 10),
               Expanded(
                 child: Text(
-                  audioEngineAvailable
-                      ? s.t("Listening အသံဖိုင်", "Listening audio")
-                      : s.audioUnavailable,
-                  style: const TextStyle(fontSize: 14.5, height: 1.6),
+                  s.t(
+                    "Listening အသံ (ဖုန်း TTS)",
+                    "Listening audio (device TTS)",
+                  ),
+                  style: const TextStyle(
+                    fontSize: 14.5,
+                    fontWeight: FontWeight.w600,
+                    height: 1.6,
+                  ),
                 ),
               ),
+              if (_playCount > 0)
+                MetaTag(
+                  icon: Icons.replay,
+                  label: s.t(
+                    "ဖွင့်ပြီး $_playCount ကြိမ်",
+                    "Played $_playCount×",
+                  ),
+                ),
             ],
           ),
-          if (_message != null) ...[
+          if (voiceMissing && _error == null) ...[
             const SizedBox(height: 10),
             MessageBanner(
-              icon: Icons.info_outline,
-              text: _message!,
+              icon: Icons.volume_off_outlined,
               isError: true,
+              text: s.t(
+                "ဒီဘာသာအတွက် offline အသံ (voice) မရှိသေးပါ — Settings > အသံ စစ်ဆေးရန် တွင် စစ်ပြီး voice download လုပ်ပါ",
+                "No offline voice for this language yet — check Settings > Voice check and install the voice",
+              ),
+            ),
+          ],
+          if (_error != null) ...[
+            const SizedBox(height: 10),
+            MessageBanner(
+              icon: Icons.volume_off_outlined,
+              text: _error!,
+              isError: true,
+            ),
+          ],
+          if (widget.mode == ListeningMode.mock && _scriptLocked) ...[
+            const SizedBox(height: 8),
+            Text(
+              s.t(
+                "Mock: script ကို အဖြေစစ်ချိန်မှ ကြည့်နိုင်မည် · ပြန်ဖွင့်နိုင်သည် (အကြိမ်ရေ မှတ်ထားမည်)",
+                "Mock: script unlocks in review · replay allowed (plays are counted)",
+              ),
+              style: TextStyle(
+                fontSize: 13,
+                height: 1.55,
+                color: scheme.onSurfaceVariant,
+              ),
+            ),
+          ],
+          if (widget.mode == ListeningMode.mock && !_scriptLocked) ...[
+            const SizedBox(height: 8),
+            Text(
+              s.t(
+                "အသံမရသောကြောင့် script ဖတ်၍ ဖြေနိုင်သည် (listening အစစ် မဟုတ်ပါ)",
+                "Audio unavailable, so you may read the script (this is not real listening)",
+              ),
+              style: TextStyle(
+                fontSize: 13,
+                height: 1.55,
+                color: scheme.onSurfaceVariant,
+              ),
             ),
           ],
           const SizedBox(height: 12),
           Wrap(
             spacing: 8,
             runSpacing: 8,
+            crossAxisAlignment: WrapCrossAlignment.center,
             children: [
-              // No guaranteed-failure Play button: it only appears when a
-              // real audio/TTS engine is bundled.
-              if (audioEngineAvailable)
-                FilledButton.icon(
-                  onPressed: _play,
-                  icon: const Icon(Icons.play_arrow),
-                  label: Text(s.t("ဖွင့်ရန်", "Play")),
+              FilledButton.icon(
+                onPressed: hasScript ? _togglePlay : null,
+                icon: Icon(_speakingMine ? Icons.stop : Icons.play_arrow),
+                label: Text(
+                  _speakingMine
+                      ? s.t("ရပ်ရန်", "Stop")
+                      : _playCount > 0
+                      ? s.t("ပြန်ဖွင့်ရန်", "Replay")
+                      : s.t("ဖွင့်ရန်", "Play"),
                 ),
-              if (hasScript)
+              ),
+              SegmentedButton<double>(
+                segments: const [
+                  ButtonSegment(value: 0.75, label: Text("0.75×")),
+                  ButtonSegment(value: 1.0, label: Text("1×")),
+                ],
+                selected: {_rate},
+                showSelectedIcon: false,
+                style: SegmentedButton.styleFrom(
+                  visualDensity: VisualDensity.compact,
+                ),
+                onSelectionChanged: (sel) => setState(() => _rate = sel.first),
+              ),
+              if (hasScript && !_scriptLocked)
                 OutlinedButton.icon(
                   onPressed: () => setState(() => _showScript = !_showScript),
                   icon: Icon(
@@ -155,7 +254,7 @@ class _ListeningPlayerState extends State<ListeningPlayer> {
                 ),
             ],
           ),
-          if (hasScript && _showScript) ...[
+          if (hasScript && _showScript && !_scriptLocked) ...[
             const SizedBox(height: 12),
             Container(
               width: double.infinity,

@@ -14,6 +14,8 @@ import "lesson_screens.dart";
 import "logic.dart";
 import "models.dart";
 import "shell.dart" show TrackSwitcher;
+import "skill_hub.dart";
+import "voice_settings.dart";
 import "store.dart";
 import "study_screens.dart";
 
@@ -963,6 +965,11 @@ class MoreScreen extends StatelessWidget {
         maxWidth: 1100,
         children: [
           TrackSwitcher(state: state),
+          SkillHubSection(
+            state: state,
+            track: track,
+            onOpenLicence: () => _openLicence(context, state),
+          ),
           _groupedFeatures(context, state, track),
           SectionHeader(title: s.settings, icon: Icons.settings_outlined),
           Card(
@@ -1172,6 +1179,11 @@ class TrackScreen extends StatelessWidget {
                       ],
                     ),
                   ),
+                ),
+                SkillHubSection(
+                  state: state,
+                  track: track,
+                  onOpenLicence: () => _openLicence(context, state),
                 ),
                 _groupedFeatures(context, state, track),
                 const SizedBox(height: 16),
@@ -2352,6 +2364,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               ],
             ),
           ),
+          VoiceDiagnosticsSection(state: widget.state),
           SectionHeader(
             title: s.t("Backup / Restore", "Backup / Restore"),
             icon: Icons.backup_outlined,
@@ -2533,8 +2546,8 @@ class AboutScreen extends StatelessWidget {
           MessageBanner(
             icon: Icons.headphones_outlined,
             text: s.t(
-              "Listening: အသံဖိုင် မပါသေးသော မေးခွန်းများတွင် script ဖတ်၍ လေ့ကျင့်ရမည်ဟု ရှင်းရှင်း ဖော်ပြထားသည် — listening အစစ်ဟု မပြောပါ။ Writing/Speaking သည် model + rubric self-check သာဖြစ်ပြီး band score အစစ် မပေးပါ။",
-              "Listening: questions without audio clearly say to read the script — they are not claimed as real listening. Writing/Speaking are model + rubric self-check only, with no real band score.",
+              "Listening အသံသည် ဖုန်းထဲက TTS voice ကို သုံးသည် (voice download လိုလျှင် Settings > အသံ စစ်ဆေးရန် တွင် ကြည့်ပါ)။ Voice မရှိလျှင် script fallback ကို ရှင်းရှင်း ဖော်ပြသည်။ Speaking တွင် ကိုယ့်အသံ သွင်း၍ ပြန်နားထောင်နိုင်သည် — AI အမှတ်ပေးစနစ် မဟုတ်ပါ။ Writing/Speaking သည် model + rubric self-check သာဖြစ်ပြီး band score အစစ် မပေးပါ။",
+              "Listening audio uses your phone's TTS voice (see Settings > Voice check if a voice download is needed); without a voice, the script fallback is labelled honestly. Speaking lets you record and play back your own voice — it is not AI scoring. Writing/Speaking are model + rubric self-check only, with no real band score.",
             ),
           ),
           const SizedBox(height: 14),

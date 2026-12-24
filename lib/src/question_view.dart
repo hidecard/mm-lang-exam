@@ -7,6 +7,7 @@ import "design.dart";
 import "listening.dart";
 import "models.dart";
 import "strings.dart";
+import "tts.dart";
 
 class QuestionCard extends StatefulWidget {
   final Question q;
@@ -18,6 +19,13 @@ class QuestionCard extends StatefulWidget {
   /// explanation inside the card.
   final bool showExplanation;
   final ValueChanged<int>? onSelect;
+
+  /// Audio wiring for listening questions (fake TTS in tests).
+  final TtsService? tts;
+  final String? ttsLanguageCode;
+  final ListeningMode listeningMode;
+  final int? playCount;
+  final VoidCallback? onPlay;
   const QuestionCard({
     super.key,
     required this.q,
@@ -26,6 +34,11 @@ class QuestionCard extends StatefulWidget {
     this.showAnswer = false,
     this.showExplanation = true,
     this.onSelect,
+    this.tts,
+    this.ttsLanguageCode,
+    this.listeningMode = ListeningMode.practice,
+    this.playCount,
+    this.onPlay,
   });
 
   @override
@@ -108,7 +121,16 @@ class _QuestionCardState extends State<QuestionCard> {
           const SizedBox(height: 12),
         ],
         if (q.isListening) ...[
-          ListeningPlayer(question: q, s: s),
+          ListeningPlayer(
+            key: ValueKey("listening-${q.id}-${widget.listeningMode.name}"),
+            question: q,
+            s: s,
+            tts: widget.tts,
+            languageCode: widget.ttsLanguageCode,
+            mode: widget.listeningMode,
+            playCount: widget.playCount,
+            onPlay: widget.onPlay,
+          ),
           const SizedBox(height: 12),
         ],
         SelectableText(

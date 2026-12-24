@@ -14,10 +14,11 @@ library;
 import "package:flutter/material.dart";
 import "package:flutter/services.dart" show Clipboard, ClipboardData;
 
+import "logic.dart" show Skill;
 import "strings.dart";
 
-/// Keep in sync with pubspec.yaml `version:` (0.2.0+2).
-const String kAppVersion = "0.2.0";
+/// Keep in sync with pubspec.yaml `version:` (0.3.0+3).
+const String kAppVersion = "0.3.0";
 
 /// Breakpoints (logical px): <600 phone, 600-1024 tablet/small window,
 /// >1024 desktop.
@@ -1178,3 +1179,18 @@ class AppMark extends StatelessWidget {
     );
   }
 }
+
+/// Four-skill icon + label (shared by hub, practice titles).
+IconData skillIcon(Skill skill) => switch (skill) {
+  Skill.listening => Icons.headphones_outlined,
+  Skill.speaking => Icons.record_voice_over_outlined,
+  Skill.reading => Icons.menu_book_outlined,
+  Skill.writing => Icons.edit_note_outlined,
+};
+
+String skillName(Skill skill, S s) => switch (skill) {
+  Skill.listening => s.t("Listening · နားထောင်ရန်", "Listening"),
+  Skill.speaking => s.t("Speaking · ပြောရန်", "Speaking"),
+  Skill.reading => s.t("Reading · ဖတ်ရန်", "Reading"),
+  Skill.writing => s.t("Writing · ရေးရန်", "Writing"),
+};

@@ -14,7 +14,9 @@ import "package:path_provider/path_provider.dart";
 
 import "logic.dart";
 import "models.dart";
+import "recorder.dart";
 import "strings.dart";
+import "tts.dart";
 
 class Attempt {
   final String track, mockId, title;
@@ -66,6 +68,16 @@ class AppState extends ChangeNotifier {
 
   bool langMm = true;
 
+  /// English TTS accent: "en-US" (default) or "en-GB" (persisted).
+  String englishAccent = "en-US";
+
+  /// Audio services (injectable fakes in tests). On-device TTS for
+  /// listening/vocab/lesson speech; recorder + player for speaking
+  /// self-check. All offline; no INTERNET permission anywhere.
+  final TtsService tts;
+  final VoiceRecorder recorder;
+  final AudioFilePlayer audioPlayer;
+
   /// Currently selected track for the shell/dashboard (persisted).
   String selectedTrack = "korea";
 
@@ -89,17 +101,41 @@ class AppState extends ChangeNotifier {
   List<List<dynamic>> answerLog = [];
 
   final bool _testMode;
-  AppState() : _testMode = false;
+  AppState({
+    TtsService? tts,
+    VoiceRecorder? recorder,
+    AudioFilePlayer? audioPlayer,
+  }) : _testMode = false,
+       tts = tts ?? FlutterTtsService(),
+       recorder = recorder ?? RecordVoiceRecorder(),
+       audioPlayer = audioPlayer ?? AudioplayersFilePlayer();
   AppState.test({
     List<ContentPack> testPacks = const [],
     List<LessonPack> testLessonPacks = const [],
-  }) : _testMode = true {
+    TtsService? tts,
+    VoiceRecorder? recorder,
+    AudioFilePlayer? audioPlayer,
+  }) : _testMode = true,
+       tts = tts ?? FlutterTtsService(),
+       recorder = recorder ?? RecordVoiceRecorder(),
+       audioPlayer = audioPlayer ?? AudioplayersFilePlayer() {
     packs = testPacks;
     lessonPacks = testLessonPacks;
     loaded = true;
   }
 
   S get s => S(langMm);
+
+  /// BCP-47 TTS language for a track (English follows the accent setting).
+  String ttsLanguageFor(String track) =>
+      ttsLanguageCode(track, englishAccent: englishAccent);
+
+  void setEnglishAccent(String accent) {
+    englishAccent = accent == "en-GB" ? "en-GB" : "en-US";
+    save();
+    notifyListeners();
+  }
+
   bool unlocked(String track) => scopeUnlocks(licence, track);
 
   // --- content accessors ---------------------------------------------------
@@ -409,6 +445,7 @@ class AppState extends ChangeNotifier {
     "app": "mm-lang-exam",
     "version": 1,
     "langMm": langMm,
+    "englishAccent": englishAccent,
     "selectedTrack": selectedTrack,
     "dailyGoal": dailyGoal,
     "activityCountByDay": activityCountByDay,
@@ -429,6 +466,8 @@ class AppState extends ChangeNotifier {
 
   void _applyJson(Map<String, dynamic> j) {
     langMm = j["langMm"] != false;
+    // Additive key: older backups import with the en-US default.
+    englishAccent = j["englishAccent"] == "en-GB" ? "en-GB" : "en-US";
     // Additive keys: older backups import with defaults.
     final sel = (j["selectedTrack"] ?? "korea").toString();
     selectedTrack = kTracks.any((t) => t.id == sel) ? sel : "korea";

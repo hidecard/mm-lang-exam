@@ -2,16 +2,19 @@
 library;
 
 import "dart:async";
+import "dart:io" show Directory, File;
 import "dart:math";
 
 import "package:flutter/material.dart";
 import "package:flutter/services.dart" show HapticFeedback, LogicalKeyboardKey;
+import "package:path_provider/path_provider.dart";
 
 import "design.dart";
 import "logic.dart";
 import "models.dart";
 import "question_view.dart";
 import "store.dart";
+import "tts.dart";
 
 // --- Practice by topic/chapter, Check -> feedback -> Continue ---------------
 
@@ -23,6 +26,11 @@ class PracticeScreen extends StatefulWidget {
   final bool embedded;
   final String? initialFilter;
   final VoidCallback? onOpenLicence;
+
+  /// When set (from the 4-skill hub), practice is filtered to this skill
+  /// and the free sample is the first kFreePracticePerTrack items of the
+  /// skill — same sample size as general practice, never smaller.
+  final Skill? skill;
   const PracticeScreen({
     super.key,
     required this.state,
@@ -32,6 +40,7 @@ class PracticeScreen extends StatefulWidget {
     this.embedded = false,
     this.initialFilter,
     this.onOpenLicence,
+    this.skill,
   });
 
   @override
@@ -60,6 +69,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
     final base = widget.state
         .questionsFor(widget.track)
         .where((q) => q.isMcq)
+        .where((q) => widget.skill == null || skillOf(q) == widget.skill)
         .toList();
     return [
       for (var i = 0; i < base.length; i++)
@@ -109,6 +119,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
   }
 
   void _continue(int total) {
+    widget.state.tts.stop();
     if (_index < total - 1) {
       setState(() {
         _index++;
@@ -160,6 +171,8 @@ class _PracticeScreenState extends State<PracticeScreen> {
           title: Text(
             widget.wrongReview
                 ? s.wrongBook
+                : widget.skill != null
+                ? "${s.mm ? trackInfo(widget.track).nameMm : trackInfo(widget.track).nameEn} · ${skillName(widget.skill!, s)}"
                 : "${s.mm ? trackInfo(widget.track).nameMm : trackInfo(widget.track).nameEn} · ${s.practice}",
           ),
         ),
@@ -234,8 +247,11 @@ class _PracticeScreenState extends State<PracticeScreen> {
                   ),
                   const SizedBox(height: 16),
                   QuestionCard(
+                    key: ValueKey(q.id),
                     q: q,
                     s: s,
+                    tts: widget.state.tts,
+                    ttsLanguageCode: widget.state.ttsLanguageFor(widget.track),
                     selected: _selected,
                     showAnswer: _checked,
                     showExplanation: false,
@@ -586,6 +602,7 @@ class _VocabScreenState extends State<VocabScreen> {
   }
 
   void _grade(Vocab v, Grade g) {
+    widget.state.tts.stop();
     widget.state.gradeVocab(v, g);
     setState(() {
       _gradeCounts[g] = (_gradeCounts[g] ?? 0) + 1;
@@ -704,14 +721,29 @@ class _VocabScreenState extends State<VocabScreen> {
                               ],
                             ),
                           const SizedBox(height: 14),
-                          SelectableText(
-                            v.word,
-                            textAlign: TextAlign.center,
-                            style: const TextStyle(
-                              fontSize: 38,
-                              fontWeight: FontWeight.w700,
-                              height: 1.35,
-                            ),
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Flexible(
+                                child: SelectableText(
+                                  v.word,
+                                  textAlign: TextAlign.center,
+                                  style: const TextStyle(
+                                    fontSize: 38,
+                                    fontWeight: FontWeight.w700,
+                                    height: 1.35,
+                                  ),
+                                ),
+                              ),
+                              SpeakButton(
+                                text: v.word,
+                                languageCode: widget.state.ttsLanguageFor(
+                                  widget.track,
+                                ),
+                                tts: widget.state.tts,
+                                s: s,
+                              ),
+                            ],
                           ),
                           if (v.reading.isNotEmpty) ...[
                             const SizedBox(height: 6),
@@ -753,13 +785,28 @@ class _VocabScreenState extends State<VocabScreen> {
                             ),
                             if (v.example.isNotEmpty) ...[
                               const SizedBox(height: 14),
-                              SelectableText(
-                                v.example,
-                                textAlign: TextAlign.center,
-                                style: const TextStyle(
-                                  fontSize: 16,
-                                  height: 1.6,
-                                ),
+                              Row(
+                                mainAxisAlignment: MainAxisAlignment.center,
+                                children: [
+                                  Flexible(
+                                    child: SelectableText(
+                                      v.example,
+                                      textAlign: TextAlign.center,
+                                      style: const TextStyle(
+                                        fontSize: 16,
+                                        height: 1.6,
+                                      ),
+                                    ),
+                                  ),
+                                  SpeakButton(
+                                    text: v.example,
+                                    languageCode: widget.state.ttsLanguageFor(
+                                      widget.track,
+                                    ),
+                                    tts: widget.state.tts,
+                                    s: s,
+                                  ),
+                                ],
                               ),
                               if (v.exampleMm.isNotEmpty)
                                 SelectableText(
@@ -1030,14 +1077,29 @@ class _CharacterScreenState extends State<CharacterScreen> {
                   padding: const EdgeInsets.all(26),
                   child: Column(
                     children: [
-                      SelectableText(
-                        v.word,
-                        textAlign: TextAlign.center,
-                        style: const TextStyle(
-                          fontSize: 52,
-                          fontWeight: FontWeight.w700,
-                          height: 1.3,
-                        ),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Flexible(
+                            child: SelectableText(
+                              v.word,
+                              textAlign: TextAlign.center,
+                              style: const TextStyle(
+                                fontSize: 52,
+                                fontWeight: FontWeight.w700,
+                                height: 1.3,
+                              ),
+                            ),
+                          ),
+                          SpeakButton(
+                            text: v.word,
+                            languageCode: widget.state.ttsLanguageFor(
+                              widget.track,
+                            ),
+                            tts: widget.state.tts,
+                            s: s,
+                          ),
+                        ],
                       ),
                       if (_showReading && v.reading.isNotEmpty) ...[
                         const SizedBox(height: 8),
@@ -1203,11 +1265,107 @@ class _WritingSpeakingScreenState extends State<WritingSpeakingScreen> {
   int _seconds = 0;
   Timer? _timer;
 
+  // Speaking recording (own voice, local file, self-check playback).
+  final Map<int, String> _recordings = {}; // prompt index -> file path
+  bool _recording = false;
+  int _recordSeconds = 0;
+  Timer? _recordTimer;
+  String? _recordError;
+
   @override
   void dispose() {
     _timer?.cancel();
+    _recordTimer?.cancel();
+    if (_recording) widget.state.recorder.cancel();
+    widget.state.audioPlayer.stop();
+    widget.state.tts.stop();
     _text.dispose();
     super.dispose();
+  }
+
+  Future<void> _toggleRecording() async {
+    final s = widget.state.s;
+    if (_recording) {
+      _recordTimer?.cancel();
+      final path = await widget.state.recorder.stop();
+      if (!mounted) return;
+      setState(() {
+        _recording = false;
+        if (path != null && path.isNotEmpty) _recordings[_index] = path;
+      });
+      return;
+    }
+    // Microphone permission is requested only here, on the record tap.
+    final granted = await widget.state.recorder.hasPermission();
+    if (!mounted) return;
+    if (!granted) {
+      setState(
+        () => _recordError = s.t(
+          "Microphone permission မပေးထားပါ — phone Settings > Apps > Mm Lang Exam > Permissions တွင် ခွင့်ပြုပါ။ Permission မရှိလည်း timer ဖြင့် ပြော၍ self-check လုပ်နိုင်သည်။",
+          "Microphone permission not granted — allow it in phone Settings > Apps > Mm Lang Exam > Permissions. You can still speak with the timer and self-check.",
+        ),
+      );
+      return;
+    }
+    try {
+      final docs = await getApplicationDocumentsDirectory();
+      final dir = Directory("${docs.path}/speaking");
+      if (!await dir.exists()) await dir.create(recursive: true);
+      final path =
+          "${dir.path}/speaking-${widget.track}-$_index-"
+          "${DateTime.now().millisecondsSinceEpoch}.m4a";
+      await widget.state.audioPlayer.stop();
+      await widget.state.tts.stop();
+      await widget.state.recorder.start(path);
+      if (!mounted) return;
+      setState(() {
+        _recording = true;
+        _recordSeconds = 0;
+        _recordError = null;
+      });
+      _recordTimer = Timer.periodic(const Duration(seconds: 1), (_) {
+        if (mounted) setState(() => _recordSeconds++);
+      });
+    } catch (e) {
+      if (!mounted) return;
+      setState(
+        () => _recordError = s.t(
+          "အသံသွင်း၍ မရပါ — microphone စစ်ပြီး ထပ်ကြိုးစားပါ",
+          "Could not start recording — check the microphone and try again",
+        ),
+      );
+    }
+  }
+
+  Future<void> _togglePlayback() async {
+    final path = _recordings[_index];
+    if (path == null) return;
+    if (widget.state.audioPlayer.playing.value) {
+      await widget.state.audioPlayer.stop();
+      return;
+    }
+    final ok = await widget.state.audioPlayer.play(path);
+    if (!ok && mounted) {
+      setState(
+        () => _recordError = widget.state.s.t(
+          "အသံဖိုင် ဖွင့်မရပါ — ထပ်သွင်းကြည့်ပါ",
+          "Could not play the recording — try recording again",
+        ),
+      );
+    }
+  }
+
+  Future<void> _deleteRecording() async {
+    final path = _recordings.remove(_index);
+    await widget.state.audioPlayer.stop();
+    if (path != null) {
+      try {
+        await File(path).delete();
+      } catch (_) {
+        // Already gone; the UI state is what matters.
+      }
+    }
+    if (mounted) setState(() {});
   }
 
   void _toggleTimer() {
@@ -1223,6 +1381,13 @@ class _WritingSpeakingScreenState extends State<WritingSpeakingScreen> {
 
   void _goTo(int index) {
     _drafts[_index] = _text.text;
+    if (_recording) {
+      _recordTimer?.cancel();
+      widget.state.recorder.cancel();
+      _recording = false;
+    }
+    widget.state.audioPlayer.stop();
+    widget.state.tts.stop();
     setState(() {
       _index = index;
       _revealed = false;
@@ -1242,7 +1407,9 @@ class _WritingSpeakingScreenState extends State<WritingSpeakingScreen> {
     final s = widget.state.s;
     final prompts = widget.state
         .questionsFor(widget.track)
-        .where((q) => widget.speaking ? q.isSpeaking : q.isWriting)
+        .where(
+          (q) => (widget.speaking ? q.isSpeaking : q.isWriting) && !q.isMcq,
+        )
         .toList();
     return TrackScope(
       track: widget.track,
@@ -1317,13 +1484,26 @@ class _WritingSpeakingScreenState extends State<WritingSpeakingScreen> {
                   color: context.trackPalette.container,
                   borderRadius: BorderRadius.circular(14),
                 ),
-                child: SelectableText(
-                  prompt.prompt,
-                  style: const TextStyle(
-                    fontSize: 17,
-                    fontWeight: FontWeight.w600,
-                    height: 1.6,
-                  ),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Expanded(
+                      child: SelectableText(
+                        prompt.prompt,
+                        style: const TextStyle(
+                          fontSize: 17,
+                          fontWeight: FontWeight.w600,
+                          height: 1.6,
+                        ),
+                      ),
+                    ),
+                    SpeakButton(
+                      text: prompt.prompt,
+                      languageCode: widget.state.ttsLanguageFor(widget.track),
+                      tts: widget.state.tts,
+                      s: s,
+                    ),
+                  ],
                 ),
               ),
               const SizedBox(height: 14),
@@ -1370,13 +1550,7 @@ class _WritingSpeakingScreenState extends State<WritingSpeakingScreen> {
               ),
               if (widget.speaking) ...[
                 const SizedBox(height: 12),
-                MessageBanner(
-                  icon: Icons.mic_off_outlined,
-                  text: s.t(
-                    "အသံသွင်းစနစ် (mic) V1 engine တွင် မပါသေးပါ — timer ဖြင့် ပြော၍ ကိုယ်တိုင် စစ်ပါ",
-                    "Microphone recording is not in the V1 engine yet — speak with the timer and self-check",
-                  ),
-                ),
+                _recorderCard(context),
               ],
               if (!widget.speaking) ...[
                 const SizedBox(height: 14),
@@ -1446,6 +1620,22 @@ class _WritingSpeakingScreenState extends State<WritingSpeakingScreen> {
               ),
               if (_revealed) ...[
                 const SizedBox(height: 12),
+                if (_modelSpeechText(prompt) != null) ...[
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: OutlinedButton.icon(
+                      onPressed: () => widget.state.tts.speak(
+                        text: _modelSpeechText(prompt)!,
+                        languageCode: widget.state.ttsLanguageFor(widget.track),
+                      ),
+                      icon: const Icon(Icons.volume_up_outlined),
+                      label: Text(
+                        s.t("Model answer နားထောင်ရန်", "Listen to model"),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                ],
                 Container(
                   width: double.infinity,
                   padding: const EdgeInsets.all(16),
@@ -1502,6 +1692,126 @@ class _WritingSpeakingScreenState extends State<WritingSpeakingScreen> {
           ),
         ),
       ],
+    );
+  }
+
+  /// English model-answer text worth speaking aloud, or null when the
+  /// explanation is Burmese guidance only (speaking prompts).
+  String? _modelSpeechText(Question prompt) {
+    var text = prompt.explanationMm;
+    final marker = text.indexOf("Model answer:");
+    if (marker >= 0) text = text.substring(marker + "Model answer:".length);
+    // Cut at the first Burmese character: guidance after the model is
+    // not part of the model answer.
+    final burmese = text.indexOf(RegExp(r"[\u1000-\u109F]"));
+    if (burmese >= 0) text = text.substring(0, burmese);
+    text = text.trim();
+    return text.length >= 40 ? text : null;
+  }
+
+  Widget _recorderCard(BuildContext context) {
+    final s = widget.state.s;
+    final scheme = Theme.of(context).colorScheme;
+    final hasRecording = _recordings.containsKey(_index);
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(14),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Icon(
+                  _recording ? Icons.fiber_manual_record : Icons.mic_outlined,
+                  color: _recording
+                      ? context.semantic.wrong
+                      : context.trackPalette.identity,
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    _recording
+                        ? s.t(
+                            "အသံသွင်းနေသည် ${fmtClock(_recordSeconds)}",
+                            "Recording ${fmtClock(_recordSeconds)}",
+                          )
+                        : hasRecording
+                        ? s.t(
+                            "ကိုယ့်အသံ သွင်းပြီး — ပြန်နားထောင်၍ စစ်ပါ",
+                            "Your recording is ready — play it back to self-check",
+                          )
+                        : s.t(
+                            "ကိုယ့်အသံ သွင်း၍ ပြန်နားထောင်ရန်",
+                            "Record your voice and play it back",
+                          ),
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w600,
+                      height: 1.55,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 6),
+            Text(
+              s.t(
+                "အသံဖိုင်သည် ဖုန်းထဲမှာသာ ရှိသည်။ AI အမှတ်ပေးစနစ် မဟုတ်ပါ — rubric ဖြင့် ကိုယ်တိုင် စစ်ပါ။",
+                "Recordings stay on this device. This is not AI scoring — self-check with the rubric.",
+              ),
+              style: TextStyle(
+                fontSize: 13,
+                height: 1.55,
+                color: scheme.onSurfaceVariant,
+              ),
+            ),
+            if (_recordError != null) ...[
+              const SizedBox(height: 10),
+              MessageBanner(
+                icon: Icons.mic_off_outlined,
+                text: _recordError!,
+                isError: true,
+              ),
+            ],
+            const SizedBox(height: 12),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                FilledButton.icon(
+                  onPressed: _toggleRecording,
+                  icon: Icon(_recording ? Icons.stop : Icons.mic),
+                  label: Text(
+                    _recording
+                        ? s.t("ရပ်ရန်", "Stop")
+                        : hasRecording
+                        ? s.t("ထပ်သွင်းရန်", "Re-record")
+                        : s.t("အသံသွင်းရန်", "Record"),
+                  ),
+                ),
+                if (hasRecording && !_recording) ...[
+                  ValueListenableBuilder<bool>(
+                    valueListenable: widget.state.audioPlayer.playing,
+                    builder: (context, playing, _) => OutlinedButton.icon(
+                      onPressed: _togglePlayback,
+                      icon: Icon(playing ? Icons.stop : Icons.play_arrow),
+                      label: Text(
+                        playing
+                            ? s.t("ရပ်ရန်", "Stop")
+                            : s.t("ပြန်နားထောင်ရန်", "Play back"),
+                      ),
+                    ),
+                  ),
+                  OutlinedButton.icon(
+                    onPressed: _deleteRecording,
+                    icon: const Icon(Icons.delete_outline),
+                    label: Text(s.t("ဖျက်ရန်", "Delete")),
+                  ),
+                ],
+              ],
+            ),
+          ],
+        ),
+      ),
     );
   }
 

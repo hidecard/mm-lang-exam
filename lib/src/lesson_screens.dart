@@ -14,6 +14,7 @@ import "design.dart";
 import "logic.dart";
 import "models.dart";
 import "store.dart";
+import "tts.dart";
 
 class LessonListScreen extends StatefulWidget {
   final AppState state;
@@ -501,6 +502,15 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
 
   Lesson get lesson => widget.lesson;
 
+  Widget _speak(String text) => SpeakButton(
+    text: text,
+    languageCode: widget.state.ttsLanguageFor(
+      lesson.track.isEmpty ? "korea" : lesson.track,
+    ),
+    tts: widget.state.tts,
+    s: widget.state.s,
+  );
+
   @override
   void initState() {
     super.initState();
@@ -932,13 +942,21 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      SelectableText(
-                        example.target,
-                        style: const TextStyle(
-                          fontSize: 18,
-                          fontWeight: FontWeight.w600,
-                          height: 1.5,
-                        ),
+                      Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Expanded(
+                            child: SelectableText(
+                              example.target,
+                              style: const TextStyle(
+                                fontSize: 18,
+                                fontWeight: FontWeight.w600,
+                                height: 1.5,
+                              ),
+                            ),
+                          ),
+                          _speak(example.target),
+                        ],
                       ),
                       if (example.reading.isNotEmpty)
                         Text(
@@ -1001,6 +1019,7 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
                                   color: scheme.onSurfaceVariant,
                                 ),
                               ),
+                            _speak(lesson.vocab[i].word),
                           ],
                         ),
                         if (lesson.vocab[i].meaningMm.isNotEmpty)
@@ -1050,7 +1069,12 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
                     color: i.isOdd ? scheme.surfaceContainer : null,
                   ),
                   children: [
-                    cell(lesson.vocab[i].word),
+                    Row(
+                      children: [
+                        Expanded(child: cell(lesson.vocab[i].word)),
+                        _speak(lesson.vocab[i].word),
+                      ],
+                    ),
                     cell(lesson.vocab[i].reading),
                     cell(lesson.vocab[i].meaningMm),
                   ],
@@ -1093,11 +1117,10 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Row(
-                mainAxisSize: MainAxisSize.min,
                 children: [
                   Icon(Icons.person_outline, size: 16, color: fg),
                   const SizedBox(width: 5),
-                  Flexible(
+                  Expanded(
                     child: Text(
                       line.speaker,
                       style: TextStyle(
@@ -1108,6 +1131,7 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
                       ),
                     ),
                   ),
+                  _speak(line.target),
                 ],
               ),
               const SizedBox(height: 6),
