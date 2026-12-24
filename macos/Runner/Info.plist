@@ -28,5 +28,7 @@
 	<string>MainMenu</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Record your voice in speaking practice to play it back and self-check. Recordings stay on this device.</string>
 </dict>
 </plist>
