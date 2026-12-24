@@ -7,6 +7,11 @@ on:
         description: Release tag
         required: true
         default: v0.3.0
+      include_macos:
+        description: Include macOS build
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -51,6 +56,7 @@ jobs:
           path: mm-lang-exam-${{ inputs.tag }}-windows.zip
 
   build-macos:
+    if: inputs.include_macos
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
@@ -67,6 +73,7 @@ jobs:
           path: mm-lang-exam-${{ inputs.tag }}-macos.zip
 
   publish:
+    if: always() && needs.build-android.result == 'success' && needs.build-windows.result == 'success' && (needs.build-macos.result == 'success' || needs.build-macos.result == 'skipped')
     needs: [build-android, build-windows, build-macos]
     runs-on: ubuntu-latest
     steps:
@@ -84,7 +91,8 @@ jobs:
 
             Korea, Japan, English and China exam practice in one app,
             fully offline with Burmese explanations. No account, no ads,
-            no internet needed. Android, Windows, macOS.
+            no internet needed. Android and Windows now;
+            macOS asset follows when GitHub macOS runners recover.
 
             ### New in v0.3.0 — Pro content, audio, 4 skills
             - Lessons 241 -> 363, questions/prompts 5,080,
