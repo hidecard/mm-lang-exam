@@ -1,6 +1,7 @@
 import "package:flutter/material.dart";
 
-import "src/screens.dart";
+import "src/design.dart";
+import "src/shell.dart";
 import "src/store.dart";
 
 void main() {
@@ -19,25 +20,21 @@ class MmLangExamApp extends StatelessWidget {
     return ListenableBuilder(
       listenable: state,
       builder: (context, _) {
-        final seed = const Color(0xFF0F766E);
-        ThemeData theme(Brightness b) => ThemeData(
-              colorScheme: ColorScheme.fromSeed(seedColor: seed, brightness: b),
-              useMaterial3: true,
-              fontFamily: "NotoSansMyanmar",
-            );
         return MaterialApp(
           title: "Mm Lang Exam",
           debugShowCheckedModeBanner: false,
-          theme: theme(Brightness.light),
-          darkTheme: theme(Brightness.dark),
+          theme: appTheme(Brightness.light, track: state.selectedTrack),
+          darkTheme: appTheme(Brightness.dark, track: state.selectedTrack),
           themeMode: ThemeMode.system, // dark follows system, no toggle
           home: state.loaded
-              ? HomeScreen(state: state)
+              ? AppShell(state: state)
               : Scaffold(
                   body: Center(
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
+                        const AppMark(size: 72),
+                        const SizedBox(height: 20),
                         const CircularProgressIndicator(),
                         const SizedBox(height: 16),
                         Text(state.s.loading),
