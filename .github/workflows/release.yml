@@ -6,7 +6,7 @@ on:
       tag:
         description: Release tag
         required: true
-        default: v0.1.0
+        default: v0.2.0
 
 permissions:
   contents: write
@@ -85,6 +85,14 @@ jobs:
             Korea, Japan, English and China exam practice in one app,
             fully offline with Burmese explanations. No account, no ads,
             no internet needed. Android, Windows, macOS.
+
+            ### New in v0.2.0 — redesign
+            - Learning-app reference design (Babbel/Busuu/Duolingo/
+              Memrise/Drops patterns): home dashboard with streak and
+              daily goal, per-track colours, unit lesson path,
+              Check-to-feedback practice, CBT-style mock navigator
+            - Phone bottom navigation, desktop side rail with
+              two-column dashboard; light and dark polished
 
             ### What's inside
             - Lessons 241: Korea EPS 60 chapters, Japan N5/N4/JFT 65,
