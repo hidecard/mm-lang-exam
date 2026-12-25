@@ -28,10 +28,10 @@ IconData trackIcon(String id) => switch (id) {
 };
 
 String _levelLabel(String id) => switch (id) {
-  "korea" => "EPS-TOPIK",
-  "japan" => "JLPT N5 → N4 · JFT-Basic",
-  "english" => "IELTS · TOEIC · DET",
-  "china" => "HSK 1–3",
+  "korea" => "EPS Basic → TOPIK 6",
+  "japan" => "JLPT N5 → N1 · JFT-Basic",
+  "english" => "A1 → C2 · IELTS/TOEIC",
+  "china" => "HSK 1 → HSK 7-9",
   _ => "",
 };
 
@@ -168,7 +168,6 @@ class _ContinueCard extends StatelessWidget {
       title = next.displayTitle(s.mm);
       subtitle = [
         if (next.unit.isNotEmpty) next.unit,
-        if (next.level.isNotEmpty) next.level,
         "${s.lessonsDone} ${progress.done} / ${progress.total}",
       ].join(" · ");
       buttonIcon = nextOpen ? Icons.play_arrow : Icons.lock_outline;
@@ -829,6 +828,7 @@ List<(String, IconData, List<_Feature>)> _featureGroups(
                 state: state,
                 track: track,
                 speaking: false,
+                onOpenLicence: () => _openLicence(context, state),
               ),
             ),
           ),
@@ -837,7 +837,12 @@ List<(String, IconData, List<_Feature>)> _featureGroups(
             s.speaking,
             s.t("Prompt + timer + self-check", "Prompt + timer + self-check"),
             () => go(
-              WritingSpeakingScreen(state: state, track: track, speaking: true),
+              WritingSpeakingScreen(
+                state: state,
+                track: track,
+                speaking: true,
+                onOpenLicence: () => _openLicence(context, state),
+              ),
             ),
           ),
         ],
@@ -1279,15 +1284,21 @@ class MockListScreen extends StatelessWidget {
     );
   }
 
+  /// Group mocks by level in canonical ladder order (format fallback for
+  /// old packs without a level). Index stays the track-wide index so the
+  /// 1-free-mock rule is unchanged.
   List<(String, List<(int, MockExam)>)> _mockGroups(List<MockExam> mocks) {
-    final order = <String>[];
-    final byFormat = <String, List<(int, MockExam)>>{};
+    final byLevel = <String, List<(int, MockExam)>>{};
     for (var i = 0; i < mocks.length; i++) {
-      final format = mocks[i].format;
-      if (!byFormat.containsKey(format)) order.add(format);
-      byFormat.putIfAbsent(format, () => []).add((i, mocks[i]));
+      final key = mocks[i].level.isNotEmpty ? mocks[i].level : mocks[i].format;
+      byLevel.putIfAbsent(key, () => []).add((i, mocks[i]));
     }
-    return [for (final f in order) (f, byFormat[f]!)];
+    final keys = byLevel.keys.toList()
+      ..sort((a, b) {
+        final r = levelRank(track, a).compareTo(levelRank(track, b));
+        return r != 0 ? r : a.compareTo(b);
+      });
+    return [for (final k in keys) (k, byLevel[k]!)];
   }
 
   Widget _mockCard(BuildContext context, int index, MockExam mock) {
@@ -1346,6 +1357,7 @@ class MockListScreen extends StatelessWidget {
                           icon: Icons.timer_outlined,
                           label: "${mock.durationMin} ${s.minutes}",
                         ),
+                        if (mock.level.isNotEmpty) MetaTag(label: mock.level),
                         TierChip(pro: !mockIsFree(index), s: s),
                         if (attempts > 0)
                           MetaTag(
@@ -2104,13 +2116,13 @@ class _LicenceScreenState extends State<LicenceScreen> {
                   highlighted: false,
                   lines: [
                     s.t(
-                      "ဘာသာတိုင်း ပထမ unit သင်ခန်းစာအားလုံး",
-                      "All first-unit lessons in every track",
+                      "ဘာသာတိုင်း အခြေခံ level ပထမ $kFreeMainLessonsPerTrack သင်ခန်းစာ + skill တိုင်း ပထမ $kFreeSkillLessonsPerSkill ခု",
+                      "Per track: first $kFreeMainLessonsPerTrack basic-level lessons + first $kFreeSkillLessonsPerSkill per skill",
                     ),
                     s.t("Mock ၁ စုံ / ဘာသာ", "1 mock per track"),
                     s.t(
-                      "Practice $kFreePracticePerTrack · vocab $kFreeVocabPerTrack / ဘာသာ",
-                      "$kFreePracticePerTrack practice · $kFreeVocabPerTrack vocab per track",
+                      "Practice: skill/level တိုင်း $kFreePracticePerSkillLevel · vocab $kFreeVocabPerTrack / ဘာသာ",
+                      "Practice: $kFreePracticePerSkillLevel per skill & level · vocab $kFreeVocabPerTrack per track",
                     ),
                   ],
                 ),

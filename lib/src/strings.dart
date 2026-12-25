@@ -85,8 +85,8 @@ class S {
     "Link copied — this app is offline, paste it in your browser to open",
   );
   String get firstUnitFree => t(
-    "အခမဲ့: ပထမ unit သင်ခန်းစာအားလုံး · Pro: သင်ခန်းစာအားလုံး",
-    "Free: all lessons in the first unit · Pro: every lesson",
+    "အခမဲ့: အခြေခံ level ပထမ 30 သင်ခန်းစာ + skill တိုင်း ပထမ 20 ခု · Pro: သင်ခန်းစာအားလုံး",
+    "Free: first 30 basic-level lessons + first 20 per skill · Pro: every lesson",
   );
   String get wordCol => t("စကားလုံး", "Word");
   String get readingCol => t("အသံထွက်", "Reading");

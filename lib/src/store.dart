@@ -159,18 +159,49 @@ class AppState extends ChangeNotifier {
     for (final p in packs.where((p) => p.track == track)) ...p.mocks,
   ];
 
-  /// All lessons for a track across lesson packs, in display order.
+  // Sorted-lesson cache (1000+ lessons/track): keyed by pack identity so
+  // a reload (new list instance) naturally invalidates it.
+  List<LessonPack>? _lessonCacheSource;
+  final Map<String, List<Lesson>> _lessonCache = {};
+
+  /// All lessons for a track across lesson packs, in display order
+  /// (main level ladder first, then the four skills).
   /// Empty when no lesson packs are listed/loaded (graceful empty state).
-  List<Lesson> lessonsFor(String track) => sortedLessons([
-    for (final p in lessonPacks)
-      for (final l in p.lessons)
-        if (l.track == track) l,
-  ]);
+  List<Lesson> lessonsFor(String track) {
+    if (!identical(_lessonCacheSource, lessonPacks)) {
+      _lessonCacheSource = lessonPacks;
+      _lessonCache.clear();
+    }
+    return _lessonCache.putIfAbsent(
+      track,
+      () => sortedLessons([
+        for (final p in lessonPacks)
+          for (final l in p.lessons)
+            if (l.track == track) l,
+      ]),
+    );
+  }
+
+  /// Main level-ladder lessons only (no skill lessons).
+  List<Lesson> mainLessonsFor(String track) =>
+      sortedMainLessons(lessonsFor(track));
+
+  /// Skill lessons only, optionally for one skill (150 per skill/track).
+  List<Lesson> skillLessonsFor(String track, [Skill? skill]) =>
+      sortedSkillLessons(lessonsFor(track), skill);
 
   bool isLessonComplete(String lessonId) => completedLessons.contains(lessonId);
 
+  /// Main-ladder progress (drives continue-learning / next lesson).
   LessonProgress lessonProgressFor(String track) =>
+      lessonProgress(mainLessonsFor(track), completedLessons);
+
+  /// Progress across main + skill lessons.
+  LessonProgress allLessonProgressFor(String track) =>
       lessonProgress(lessonsFor(track), completedLessons);
+
+  LessonProgress skillLessonProgressFor(String track, Skill skill) =>
+      lessonProgress(skillLessonsFor(track, skill), completedLessons);
 
   Lesson? nextLessonFor(String track) =>
       nextLesson(lessonsFor(track), completedLessons);
@@ -370,7 +401,7 @@ class AppState extends ChangeNotifier {
   // --- loading / persistence ----------------------------------------------
   /// Load content packs + saved progress. [onStage] reports progress for
   /// the startup splash/diagnostics. JSON decode + model parsing of the
-  /// ~10MB bundled content runs in a background isolate (compute) so the
+  /// ~57MB bundled content runs in a background isolate (compute) so the
   /// splash spinner never freezes on the UI thread; falls back to inline
   /// parsing if the isolate path fails.
   Future<void> load({void Function(String stage)? onStage}) async {
@@ -553,7 +584,9 @@ class AppState extends ChangeNotifier {
 
   /// Export backup JSON text and also write the backup file. Returns path.
   Future<String> exportBackup() async {
-    final text = const JsonEncoder.withIndent("  ").convert(toJson(forBackup: true));
+    final text = const JsonEncoder.withIndent(
+      "  ",
+    ).convert(toJson(forBackup: true));
     if (_testMode) return text;
     final file = await backupFile();
     await file.writeAsString(text);

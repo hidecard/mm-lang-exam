@@ -41,8 +41,8 @@ const List<TrackInfo> kTracks = [
     "korea",
     "Korea",
     "ကိုရီးယား",
-    "EPS-TOPIK style",
-    "EPS-TOPIK ပုံစံ",
+    "EPS Basic + TOPIK 1-6 style",
+    "EPS Basic + TOPIK 1-6 ပုံစံ",
     "https://www.atuthin.com/",
     [
       ExamFormat(
@@ -58,8 +58,8 @@ const List<TrackInfo> kTracks = [
     "japan",
     "Japan",
     "ဂျပန်",
-    "JLPT N5/N4 + JFT-Basic style",
-    "JLPT N5/N4 + JFT-Basic ပုံစံ",
+    "JLPT N5-N1 + JFT-Basic style",
+    "JLPT N5-N1 + JFT-Basic ပုံစံ",
     "https://www.atuthin.com/",
     [
       ExamFormat("JLPT N5", 62, 90, "ခန့်မှန်း 62 မေး", "about 62 questions"),
@@ -71,8 +71,8 @@ const List<TrackInfo> kTracks = [
     "english",
     "English",
     "အင်္ဂလိပ်",
-    "IELTS / TOEIC / DET style",
-    "IELTS / TOEIC / DET ပုံစံ",
+    "A1-C2 + IELTS / TOEIC / DET style",
+    "A1-C2 + IELTS / TOEIC / DET ပုံစံ",
     "https://www.atuthin.com/",
     [
       ExamFormat(
@@ -96,8 +96,8 @@ const List<TrackInfo> kTracks = [
     "china",
     "China",
     "တရုတ်",
-    "HSK 3.0 levels 1-3 style",
-    "HSK 3.0 အဆင့် 1-3 ပုံစံ",
+    "HSK 3.0 levels 1-6, 7-9 style",
+    "HSK 3.0 အဆင့် 1-6, 7-9 ပုံစံ",
     "https://www.atuthin.com/",
     [
       ExamFormat(
@@ -128,10 +128,58 @@ const List<TrackInfo> kTracks = [
 TrackInfo trackInfo(String id) =>
     kTracks.firstWhere((t) => t.id == id, orElse: () => kTracks.first);
 
+// --- Canonical level ladders (Basic -> Advanced) ---------------------------
+// Lesson `unit` (and usually `level`) carries exactly these labels.
+// `module` is invisible metadata and is never a UI grouping.
+
+const Map<String, List<String>> kTrackLevels = {
+  "korea": [
+    "EPS Basic",
+    "TOPIK 1",
+    "TOPIK 2",
+    "TOPIK 3",
+    "TOPIK 4",
+    "TOPIK 5",
+    "TOPIK 6",
+  ],
+  "japan": ["N5", "N4", "N3", "N2", "N1"],
+  "english": ["A1", "A2", "B1", "B2", "C1", "C2", "IELTS/TOEIC"],
+  "china": ["HSK 1", "HSK 2", "HSK 3", "HSK 4", "HSK 5", "HSK 6", "HSK 7-9"],
+};
+
+List<String> levelsForTrack(String track) => kTrackLevels[track] ?? const [];
+
+/// First (basic) level label for a track, or "" for an unknown track.
+String basicLevelForTrack(String track) {
+  final levels = levelsForTrack(track);
+  return levels.isEmpty ? "" : levels.first;
+}
+
+/// Position in the canonical ladder; unknown labels sort after known ones.
+int levelRank(String track, String level) {
+  final i = levelsForTrack(track).indexOf(level.trim());
+  return i >= 0 ? i : 1000;
+}
+
 // --- Four skills -----------------------------------------------------------
 
 /// The four language skills shown in the per-track skill hub.
 enum Skill { listening, speaking, reading, writing }
+
+String skillKey(Skill skill) => switch (skill) {
+  Skill.listening => "Listening",
+  Skill.speaking => "Speaking",
+  Skill.reading => "Reading",
+  Skill.writing => "Writing",
+};
+
+Skill? skillFromName(String name) => switch (name.trim().toLowerCase()) {
+  "listening" => Skill.listening,
+  "speaking" => Skill.speaking,
+  "reading" => Skill.reading,
+  "writing" => Skill.writing,
+  _ => null,
+};
 
 /// Classify a question into a skill from its section (content streams use
 /// "Listening"/"Reading"/"Writing"/"speaking"/"writing", plus JLPT-style
@@ -334,28 +382,125 @@ List<TopicStat> weakTopics(Iterable<List<dynamic>> log) {
 }
 
 // --- Free / Pro gating -----------------------------------------------------
+// v0.4.0 free core, per track:
+//  * main lessons: first 30 of the basic level
+//    (EPS Basic 1-30, N5 1-30, A1 1-30, HSK 1 all 30);
+//  * skill lessons: first 20 per skill (skillOrder <= 20), 80 per track;
+//  * 1 free mock (the track's first mock);
+//  * practice questions: first 10 per skill-section per level;
+//  * vocab: first 30 (unchanged).
+// Licence unlock (track / bundle) is unchanged.
 
-const int kFreePracticePerTrack = 20;
+const int kFreeMainLessonsPerTrack = 30;
+const int kFreeSkillLessonsPerSkill = 20;
+const int kFreePracticePerSkillLevel = 10;
 const int kFreeVocabPerTrack = 30;
+
+/// Legacy name kept for callers/tests; the practice rule is now
+/// [kFreePracticePerSkillLevel] per skill-section per level.
+const int kFreePracticePerTrack = kFreePracticePerSkillLevel;
+
 /// Free = first mock of the track; Pro unlocks the rest.
 bool mockIsFree(int indexInTrack) => indexInTrack == 0;
 bool canOpenMock(int indexInTrack, LicenceScope s, String track) =>
     mockIsFree(indexInTrack) || scopeUnlocks(s, track);
-bool canUsePracticeItem(int indexInTrack, LicenceScope s, String track) =>
-    indexInTrack < kFreePracticePerTrack || scopeUnlocks(s, track);
 bool canUseVocabItem(int indexInTrack, LicenceScope s, String track) =>
     indexInTrack < kFreeVocabPerTrack || scopeUnlocks(s, track);
 
-// --- Lessons ---------------------------------------------------------------
+/// Legacy index-based practice check (kept for compatibility). Prefer
+/// [freePracticeQuestions], which implements the per-skill-per-level rule.
+bool canUsePracticeItem(int indexInTrack, LicenceScope s, String track) =>
+    indexInTrack < kFreePracticePerSkillLevel || scopeUnlocks(s, track);
 
-/// Lessons sorted for display: by [Lesson.order], then id (stable).
-List<Lesson> sortedLessons(Iterable<Lesson> lessons) {
-  final list = lessons.toList();
-  list.sort((a, b) {
-    final c = a.order.compareTo(b.order);
-    return c != 0 ? c : a.id.compareTo(b.id);
-  });
-  return list;
+/// Questions usable in practice: everything when unlocked, otherwise the
+/// first [kFreePracticePerSkillLevel] questions of each (skill, level)
+/// group, preserving content order. Applies to MCQ practice and to
+/// writing/speaking self-check prompts alike.
+List<Question> freePracticeQuestions(
+  List<Question> questions,
+  LicenceScope s,
+  String track,
+) {
+  if (scopeUnlocks(s, track)) return List.of(questions);
+  final counts = <String, int>{};
+  final out = <Question>[];
+  for (final q in questions) {
+    final key = "${skillOf(q).name}|${q.level.trim()}";
+    final n = counts[key] ?? 0;
+    if (n < kFreePracticePerSkillLevel) {
+      out.add(q);
+      counts[key] = n + 1;
+    }
+  }
+  return out;
+}
+
+/// Whether [q] is inside the free practice sample of [trackQuestions].
+bool questionIsFreeSample(Question q, List<Question> trackQuestions) =>
+    freePracticeQuestions(
+      trackQuestions,
+      LicenceScope.none,
+      q.track,
+    ).any((e) => e.id == q.id);
+
+// --- Lessons ---------------------------------------------------------------
+// Main lessons: unit = canonical level label, numbered sequence by order.
+// Skill lessons: skill + skillOrder (1..150 per skill), grouped by level
+// (unit) inside the skill. Module is never shown.
+
+bool _lessonBefore(Lesson a, Lesson b) =>
+    a.order != b.order ? a.order < b.order : a.id.compareTo(b.id) < 0;
+
+int _compareMainLessons(Lesson a, Lesson b) {
+  final r = levelRank(a.track, a.unit).compareTo(levelRank(b.track, b.unit));
+  if (r != 0) return r;
+  // Unknown units keep a stable name order before falling back to order.
+  if (levelRank(a.track, a.unit) >= 1000) {
+    final u = a.unit.compareTo(b.unit);
+    if (u != 0) return u;
+  }
+  final c = a.order.compareTo(b.order);
+  return c != 0 ? c : a.id.compareTo(b.id);
+}
+
+int _compareSkillLessons(Lesson a, Lesson b) {
+  final sa = skillFromName(a.skill)?.index ?? 99;
+  final sb = skillFromName(b.skill)?.index ?? 99;
+  if (sa != sb) return sa.compareTo(sb);
+  final ao = a.skillOrder > 0 ? a.skillOrder : a.order;
+  final bo = b.skillOrder > 0 ? b.skillOrder : b.order;
+  final c = ao.compareTo(bo);
+  return c != 0 ? c : a.id.compareTo(b.id);
+}
+
+/// Main (non-skill) lessons in level-ladder order.
+List<Lesson> sortedMainLessons(Iterable<Lesson> lessons) =>
+    lessons.where((l) => !l.isSkillLesson).toList()..sort(_compareMainLessons);
+
+/// Skill lessons, optionally for one [skill], in skillOrder sequence.
+List<Lesson> sortedSkillLessons(Iterable<Lesson> lessons, [Skill? skill]) =>
+    lessons
+        .where(
+          (l) =>
+              l.isSkillLesson &&
+              (skill == null || skillFromName(l.skill) == skill),
+        )
+        .toList()
+      ..sort(_compareSkillLessons);
+
+/// All lessons for display: main ladder first, then the four skills.
+List<Lesson> sortedLessons(Iterable<Lesson> lessons) => [
+  ...sortedMainLessons(lessons),
+  ...sortedSkillLessons(lessons),
+];
+
+/// The numbered sequence [lesson] belongs to (its level ladder for main
+/// lessons, its own skill for skill lessons) — reader "next" follows this.
+List<Lesson> lessonSequence(Lesson lesson, Iterable<Lesson> trackLessons) {
+  if (lesson.isSkillLesson) {
+    return sortedSkillLessons(trackLessons, skillFromName(lesson.skill));
+  }
+  return sortedMainLessons(trackLessons);
 }
 
 class LessonUnitGroup {
@@ -364,28 +509,73 @@ class LessonUnitGroup {
   const LessonUnitGroup(this.unit, this.lessons);
 }
 
-/// Group sorted lessons by unit, keeping first-seen unit order.
+/// Group lessons by level (unit) in canonical ladder order. Lessons inside
+/// a level are a plain numbered sequence — no module headers, ever.
 List<LessonUnitGroup> groupLessonsByUnit(Iterable<Lesson> lessons) {
-  final order = <String>[];
   final byUnit = <String, List<Lesson>>{};
-  for (final lesson in sortedLessons(lessons)) {
-    final bucket = byUnit.putIfAbsent(lesson.unit, () {
-      order.add(lesson.unit);
-      return <Lesson>[];
-    });
-    bucket.add(lesson);
+  for (final lesson in lessons) {
+    byUnit.putIfAbsent(lesson.unit, () => []).add(lesson);
   }
-  return [for (final u in order) LessonUnitGroup(u, byUnit[u]!)];
+  final units = byUnit.keys.toList()
+    ..sort((a, b) {
+      final track = byUnit[a]!.first.track;
+      final r = levelRank(track, a).compareTo(levelRank(track, b));
+      if (r != 0) return r;
+      // Unknown labels: earliest lesson order first, then name.
+      final ao = byUnit[a]!.map((l) => l.order).reduce((x, y) => x < y ? x : y);
+      final bo = byUnit[b]!.map((l) => l.order).reduce((x, y) => x < y ? x : y);
+      final c = ao.compareTo(bo);
+      return c != 0 ? c : a.compareTo(b);
+    });
+  return [
+    for (final u in units)
+      LessonUnitGroup(
+        u,
+        byUnit[u]!..sort(
+          (a, b) => a.isSkillLesson && b.isSkillLesson
+              ? _compareSkillLessons(a, b)
+              : _compareMainLessons(a, b),
+        ),
+      ),
+  ];
 }
 
-/// Free = lessons in the track's first unit; Pro unlocks the rest.
+/// Alias with level wording (unit == level label in v0.4.0 content).
+List<LessonUnitGroup> groupLessonsByLevel(Iterable<Lesson> lessons) =>
+    groupLessonsByUnit(lessons);
+
+/// Basic level actually present in [trackLessons]: the canonical first
+/// level when present, else the earliest main unit (old/demo data).
 String? firstLessonUnit(Iterable<Lesson> trackLessons) {
-  final sorted = sortedLessons(trackLessons);
-  return sorted.isEmpty ? null : sorted.first.unit;
+  final main = sortedMainLessons(trackLessons);
+  if (main.isEmpty) return null;
+  final basic = basicLevelForTrack(main.first.track);
+  if (basic.isNotEmpty && main.any((l) => l.unit == basic)) return basic;
+  return main.first.unit;
 }
 
-bool lessonIsFree(Lesson lesson, Iterable<Lesson> trackLessons) =>
-    lesson.unit == firstLessonUnit(trackLessons);
+/// v0.4.0 free rule (see gating constants above).
+bool lessonIsFree(Lesson lesson, Iterable<Lesson> trackLessons) {
+  if (lesson.isSkillLesson) {
+    if (lesson.skillOrder > 0) {
+      return lesson.skillOrder <= kFreeSkillLessonsPerSkill;
+    }
+    // No skillOrder: fall back to the pack free flag, then to rank.
+    if (lesson.free != null) return lesson.free!;
+    final peers = sortedSkillLessons(trackLessons, skillFromName(lesson.skill));
+    final i = peers.indexWhere((l) => l.id == lesson.id);
+    return i >= 0 && i < kFreeSkillLessonsPerSkill;
+  }
+  final basic = firstLessonUnit(trackLessons);
+  if (basic == null || lesson.unit != basic) return false;
+  // Rank within the basic level's numbered sequence (first 30 free).
+  var rank = 0;
+  for (final l in trackLessons) {
+    if (l.isSkillLesson || l.unit != basic || l.id == lesson.id) continue;
+    if (_lessonBefore(l, lesson)) rank++;
+  }
+  return rank < kFreeMainLessonsPerTrack;
+}
 
 bool canOpenLesson(
   Lesson lesson,
@@ -436,9 +626,10 @@ LessonProgress lessonProgress(
   return LessonProgress(done, list.length);
 }
 
-/// First not-yet-completed lesson in display order, or null when all done.
+/// First not-yet-completed MAIN lesson in ladder order, or null when done.
+/// (Skill lessons have their own per-skill progress in the skill hub.)
 Lesson? nextLesson(Iterable<Lesson> trackLessons, Set<String> completedIds) {
-  for (final lesson in sortedLessons(trackLessons)) {
+  for (final lesson in sortedMainLessons(trackLessons)) {
     if (!completedIds.contains(lesson.id)) return lesson;
   }
   return null;

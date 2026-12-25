@@ -1,11 +1,12 @@
-/// Lessons: per-track lesson list grouped by unit with a progress rail,
-/// step-by-step lesson reader (objectives, sections, examples, vocab,
-/// dialogue, AtuThin link) and an end-of-lesson checkpoint quiz with
-/// instant feedback. Completion is persisted locally via [AppState].
+/// Lessons: Track -> Level ladder (Basic -> Advanced, canonical order per
+/// track) -> numbered lessons under the level; plus per-skill lesson lists
+/// (150 per skill, grouped by level) used by the 4-skill hub. Module is
+/// invisible metadata: no module headers anywhere in the UI. Lists are
+/// lazy (ListView.builder) so 1000+ lessons per track stay smooth.
 ///
-/// Gating (simple, honest): lessons in the track's first unit are free,
-/// the rest need Pro for that track (or the bundle). Tapping a locked
-/// lesson opens the Licence screen — the same behaviour everywhere.
+/// Gating (v0.4.0): main lessons first 30 of the basic level free, skill
+/// lessons first 20 per skill free, Pro (track/bundle) unlocks the rest.
+/// Tapping a locked lesson opens the Licence screen.
 library;
 
 import "package:flutter/material.dart";
@@ -16,12 +17,186 @@ import "models.dart";
 import "store.dart";
 import "tts.dart";
 
-class LessonListScreen extends StatefulWidget {
+/// Open a lesson, or route to Licence when locked. Shared by the level
+/// ladder, skill lesson lists and the reader's next button.
+void openLesson(
+  BuildContext context,
+  AppState state,
+  Lesson lesson, {
+  VoidCallback? onOpenLicence,
+}) {
+  final lessons = state.lessonsFor(lesson.track);
+  if (!canOpenLesson(lesson, lessons, state.licence)) {
+    if (onOpenLicence != null) {
+      onOpenLicence();
+    } else {
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text(state.s.lockedPro)));
+    }
+    return;
+  }
+  Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (_) => LessonReaderScreen(
+        state: state,
+        lesson: lesson,
+        onOpenLicence: onOpenLicence,
+      ),
+    ),
+  );
+}
+
+/// One numbered lesson row (shared by level + skill lists).
+class LessonRow extends StatelessWidget {
+  final AppState state;
+  final Lesson lesson;
+
+  /// 1-based number inside its level/skill sequence.
+  final int number;
+  final bool isNext;
+  final VoidCallback? onOpenLicence;
+  const LessonRow({
+    super.key,
+    required this.state,
+    required this.lesson,
+    required this.number,
+    this.isNext = false,
+    this.onOpenLicence,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final s = state.s;
+    final track = lesson.track;
+    final lessons = state.lessonsFor(track);
+    final done = state.isLessonComplete(lesson.id);
+    final free = lessonIsFree(lesson, lessons);
+    final open = canOpenLesson(lesson, lessons, state.licence);
+    final best = state.checkpointBest[lesson.id];
+    final palette = context.paletteFor(track);
+    final scheme = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Card(
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(14),
+          side: BorderSide(
+            color: isNext && open ? palette.identity : scheme.outlineVariant,
+            width: isNext && open ? 1.8 : 1,
+          ),
+        ),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(14),
+          onTap: () =>
+              openLesson(context, state, lesson, onOpenLicence: onOpenLicence),
+          child: Padding(
+            padding: const EdgeInsets.all(14),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Container(
+                  width: 38,
+                  height: 38,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: done
+                        ? palette.identity
+                        : open
+                        ? palette.container
+                        : scheme.surfaceContainer,
+                    shape: BoxShape.circle,
+                    border: isNext && open && !done
+                        ? Border.all(color: palette.identity, width: 2.2)
+                        : null,
+                  ),
+                  child: done
+                      ? Icon(Icons.check, size: 19, color: palette.onIdentity)
+                      : !open
+                      ? Icon(
+                          Icons.lock_outline,
+                          size: 17,
+                          color: scheme.onSurfaceVariant,
+                        )
+                      : Text(
+                          "$number",
+                          style: TextStyle(
+                            fontWeight: FontWeight.w700,
+                            fontFeatures: const [FontFeature.tabularFigures()],
+                            color: palette.onContainer,
+                          ),
+                        ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        lesson.displayTitle(s.mm),
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w600,
+                          height: 1.5,
+                          color: done
+                              ? scheme.onSurface.withValues(alpha: 0.72)
+                              : scheme.onSurface,
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      Wrap(
+                        spacing: 6,
+                        runSpacing: 6,
+                        children: [
+                          if (isNext && open)
+                            MetaTag(
+                              icon: Icons.play_arrow,
+                              label: s.nextLesson,
+                              color: palette.identity,
+                            ),
+                          if (lesson.unit.isNotEmpty)
+                            MetaTag(label: lesson.unit),
+                          if (lesson.isSkillLesson)
+                            MetaTag(
+                              icon: Icons.format_list_numbered,
+                              label: "${lesson.skill} ${lesson.skillOrder}",
+                            ),
+                          if (lesson.checkpoint.isNotEmpty)
+                            MetaTag(
+                              icon: Icons.quiz_outlined,
+                              label: "checkpoint ${lesson.checkpoint.length}",
+                            ),
+                          if (best != null)
+                            MetaTag(
+                              icon: Icons.emoji_events_outlined,
+                              label: "${s.best} ${(best * 100).round()}%",
+                            ),
+                          TierChip(pro: !free, s: s),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 6),
+                if (done)
+                  Icon(Icons.check_circle, size: 20, color: palette.identity)
+                else
+                  const Icon(Icons.chevron_right, size: 20),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Track -> Level ladder for main lessons.
+class LessonListScreen extends StatelessWidget {
   final AppState state;
   final String track;
   final bool embedded;
-
-  /// Called when a locked (Pro) lesson is tapped.
   final VoidCallback? onOpenLicence;
   const LessonListScreen({
     super.key,
@@ -32,46 +207,13 @@ class LessonListScreen extends StatefulWidget {
   });
 
   @override
-  State<LessonListScreen> createState() => _LessonListScreenState();
-}
-
-class _LessonListScreenState extends State<LessonListScreen> {
-  final Set<String> _collapsed = {};
-
-  AppState get state => widget.state;
-  String get track => widget.track;
-
-  void _openLesson(Lesson lesson, List<Lesson> lessons) {
-    if (!canOpenLesson(lesson, lessons, state.licence)) {
-      if (widget.onOpenLicence != null) {
-        widget.onOpenLicence!();
-      } else {
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(SnackBar(content: Text(state.s.lockedPro)));
-      }
-      return;
-    }
-    Navigator.push(
-      context,
-      MaterialPageRoute(
-        builder: (_) => LessonReaderScreen(
-          state: state,
-          lesson: lesson,
-          onOpenLicence: widget.onOpenLicence,
-        ),
-      ),
-    );
-  }
-
-  @override
   Widget build(BuildContext context) {
     final s = state.s;
     final body = ListenableBuilder(
       listenable: state,
       builder: (context, _) {
-        final lessons = state.lessonsFor(track);
-        if (lessons.isEmpty) {
+        final main = state.mainLessonsFor(track);
+        if (main.isEmpty) {
           return EmptyState(
             icon: Icons.menu_book_outlined,
             title: s.noLessons,
@@ -79,46 +221,34 @@ class _LessonListScreenState extends State<LessonListScreen> {
               "အခြား ဘာသာကို ရွေးကြည့်ပါ",
               "Try another language track",
             ),
-            actionLabel: widget.embedded ? null : s.back,
+            actionLabel: embedded ? null : s.back,
             actionIcon: Icons.arrow_back,
-            onAction: widget.embedded ? null : () => Navigator.pop(context),
+            onAction: embedded ? null : () => Navigator.pop(context),
           );
         }
+        final groups = groupLessonsByLevel(main);
         final progress = state.lessonProgressFor(track);
         final next = state.nextLessonFor(track);
-        final groups = groupLessonsByUnit(lessons);
-        return PageScroll(
-          maxWidth: 1100,
-          children: [
-            _headerCard(context, progress, next, lessons),
-            LayoutBuilder(
-              builder: (context, c) {
-                final units = [
-                  for (final group in groups)
-                    _unitSection(context, group, lessons, next),
-                ];
-                if (c.maxWidth >= 900 && units.length > 1) {
-                  final w = (c.maxWidth - 16) / 2;
-                  return Wrap(
-                    spacing: 16,
-                    runSpacing: 4,
-                    children: [
-                      for (final u in units) SizedBox(width: w, child: u),
-                    ],
-                  );
-                }
-                return Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: units,
-                );
-              },
-            ),
-            const SizedBox(height: 8),
-          ],
+        // item 0 = header, then one card per level (ladder).
+        return ListView.builder(
+          padding: const EdgeInsets.symmetric(vertical: 16),
+          itemCount: groups.length + 1,
+          itemBuilder: (context, i) {
+            return ContentColumn(
+              maxWidth: 1100,
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              child: i == 0
+                  ? _headerCard(context, progress, next)
+                  : Padding(
+                      padding: const EdgeInsets.only(top: 12),
+                      child: _levelCard(context, groups[i - 1], i - 1),
+                    ),
+            );
+          },
         );
       },
     );
-    if (widget.embedded) return TrackScope(track: track, child: body);
+    if (embedded) return TrackScope(track: track, child: body);
     return TrackScope(
       track: track,
       child: Scaffold(
@@ -136,12 +266,13 @@ class _LessonListScreenState extends State<LessonListScreen> {
     BuildContext context,
     LessonProgress progress,
     Lesson? next,
-    List<Lesson> lessons,
   ) {
     final s = state.s;
     final palette = context.paletteFor(track);
+    final lessons = state.lessonsFor(track);
     final nextOpen =
         next == null || canOpenLesson(next, lessons, state.licence);
+    final skillTotal = state.skillLessonsFor(track).length;
     return Container(
       decoration: BoxDecoration(
         color: palette.container,
@@ -183,6 +314,17 @@ class _LessonListScreenState extends State<LessonListScreen> {
                         color: palette.onContainer,
                       ),
                     ),
+                    if (skillTotal > 0)
+                      Text(
+                        s.t(
+                          "Skill သင်ခန်းစာ $skillTotal ခု (4 skill × 150) — Skill hub မှာ ကြည့်ပါ",
+                          "$skillTotal skill lessons (4 skills × 150) — see the skill hub",
+                        ),
+                        style: TextStyle(
+                          height: 1.55,
+                          color: palette.onContainer,
+                        ),
+                      ),
                   ],
                 ),
               ),
@@ -191,7 +333,12 @@ class _LessonListScreenState extends State<LessonListScreen> {
           if (next != null) ...[
             const SizedBox(height: 14),
             FilledButton.icon(
-              onPressed: () => _openLesson(next, lessons),
+              onPressed: () => openLesson(
+                context,
+                state,
+                next,
+                onOpenLicence: onOpenLicence,
+              ),
               icon: Icon(nextOpen ? Icons.play_arrow : Icons.lock_outline),
               label: Text(nextOpen ? s.continueLearning : s.pro),
               style: FilledButton.styleFrom(
@@ -205,7 +352,7 @@ class _LessonListScreenState extends State<LessonListScreen> {
             MessageBanner(
               icon: Icons.lock_open_outlined,
               text: s.firstUnitFree,
-              onTap: widget.onOpenLicence,
+              onTap: onOpenLicence,
             ),
           ],
         ],
@@ -213,264 +360,292 @@ class _LessonListScreenState extends State<LessonListScreen> {
     );
   }
 
-  Widget _unitSection(
-    BuildContext context,
-    LessonUnitGroup group,
-    List<Lesson> lessons,
-    Lesson? next,
-  ) {
+  Widget _levelCard(BuildContext context, LessonUnitGroup group, int index) {
+    final s = state.s;
+    final palette = context.paletteFor(track);
+    final scheme = Theme.of(context).colorScheme;
     final done = group.lessons
         .where((l) => state.isLessonComplete(l.id))
         .length;
     final total = group.lessons.length;
-    final collapsed = _collapsed.contains(group.unit);
-    final palette = context.paletteFor(track);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        const SizedBox(height: 18),
-        InkWell(
-          borderRadius: BorderRadius.circular(12),
-          onTap: () => setState(() {
-            if (collapsed) {
-              _collapsed.remove(group.unit);
-            } else {
-              _collapsed.add(group.unit);
-            }
-          }),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 4),
-            child: Row(
-              children: [
-                Expanded(
-                  child: Text(
-                    group.unit.isEmpty ? "Unit" : group.unit,
-                    style: Theme.of(context).textTheme.titleMedium,
-                  ),
-                ),
-                Text(
-                  "$done / $total",
-                  style: const TextStyle(
-                    fontWeight: FontWeight.w700,
-                    fontFeatures: [FontFeature.tabularFigures()],
-                  ),
-                ),
-                const SizedBox(width: 6),
-                Icon(collapsed ? Icons.expand_more : Icons.expand_less),
-              ],
+    final lessons = state.lessonsFor(track);
+    final freeCount = group.lessons
+        .where((l) => lessonIsFree(l, lessons))
+        .length;
+    return Card(
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: BorderSide(color: scheme.outlineVariant),
+      ),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(16),
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (_) => LevelLessonsScreen(
+              state: state,
+              track: track,
+              level: group.unit,
+              onOpenLicence: onOpenLicence,
             ),
           ),
         ),
-        ClipRRect(
-          borderRadius: BorderRadius.circular(999),
-          child: LinearProgressIndicator(
-            value: total == 0 ? 0 : done / total,
-            minHeight: 6,
-            color: palette.identity,
-            backgroundColor: palette.identity.withValues(alpha: 0.16),
-          ),
-        ),
-        if (!collapsed) ...[
-          const SizedBox(height: 12),
-          for (var i = 0; i < group.lessons.length; i++)
-            _lessonRow(
-              context,
-              group.lessons[i],
-              lessons,
-              next,
-              isFirst: i == 0,
-              isLast: i == group.lessons.length - 1,
-            ),
-        ],
-      ],
-    );
-  }
-
-  Widget _lessonRow(
-    BuildContext context,
-    Lesson lesson,
-    List<Lesson> lessons,
-    Lesson? next, {
-    required bool isFirst,
-    required bool isLast,
-  }) {
-    final s = state.s;
-    final done = state.isLessonComplete(lesson.id);
-    final free = lessonIsFree(lesson, lessons);
-    final open = canOpenLesson(lesson, lessons, state.licence);
-    final isNext = next?.id == lesson.id;
-    final best = state.checkpointBest[lesson.id];
-    final palette = context.paletteFor(track);
-    final scheme = Theme.of(context).colorScheme;
-
-    // Slim progress rail node: done filled+check, current ring,
-    // locked lock, upcoming hollow.
-    final Widget node;
-    if (done) {
-      node = Container(
-        width: 34,
-        height: 34,
-        decoration: BoxDecoration(
-          color: palette.identity,
-          shape: BoxShape.circle,
-        ),
-        child: Icon(Icons.check, size: 19, color: palette.onIdentity),
-      );
-    } else if (!open) {
-      node = Container(
-        width: 34,
-        height: 34,
-        decoration: BoxDecoration(
-          color: scheme.surfaceContainer,
-          shape: BoxShape.circle,
-        ),
-        child: Icon(
-          Icons.lock_outline,
-          size: 17,
-          color: scheme.onSurfaceVariant,
-        ),
-      );
-    } else if (isNext) {
-      node = Container(
-        width: 34,
-        height: 34,
-        decoration: BoxDecoration(
-          color: palette.container,
-          shape: BoxShape.circle,
-          border: Border.all(color: palette.identity, width: 2.4),
-        ),
-        child: Icon(Icons.play_arrow, size: 18, color: palette.identity),
-      );
-    } else {
-      node = Container(
-        width: 34,
-        height: 34,
-        decoration: BoxDecoration(
-          shape: BoxShape.circle,
-          border: Border.all(color: scheme.outline, width: 1.6),
-        ),
-        child: Icon(
-          Icons.menu_book_outlined,
-          size: 16,
-          color: scheme.onSurfaceVariant,
-        ),
-      );
-    }
-
-    return IntrinsicHeight(
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          SizedBox(
-            width: 34,
-            child: Column(
-              children: [
-                Container(
-                  width: 2.5,
-                  height: 10,
-                  color: isFirst
-                      ? Colors.transparent
-                      : palette.identity.withValues(alpha: 0.35),
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Container(
+                width: 44,
+                height: 44,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: palette.container,
+                  borderRadius: BorderRadius.circular(12),
                 ),
-                node,
-                Expanded(
-                  child: Container(
-                    width: 2.5,
-                    color: isLast
-                        ? Colors.transparent
-                        : palette.identity.withValues(alpha: 0.35),
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Padding(
-              padding: const EdgeInsets.only(bottom: 10),
-              child: Card(
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(14),
-                  side: BorderSide(
-                    color: isNext && open
-                        ? palette.identity
-                        : scheme.outlineVariant,
-                    width: isNext && open ? 1.8 : 1,
-                  ),
-                ),
-                child: InkWell(
-                  borderRadius: BorderRadius.circular(14),
-                  onTap: () => _openLesson(lesson, lessons),
-                  child: Padding(
-                    padding: const EdgeInsets.all(14),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Row(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Expanded(
-                              child: Text(
-                                lesson.displayTitle(s.mm),
-                                style: TextStyle(
-                                  fontSize: 16,
-                                  fontWeight: FontWeight.w600,
-                                  height: 1.5,
-                                  color: done
-                                      ? scheme.onSurface.withValues(alpha: 0.72)
-                                      : scheme.onSurface,
-                                ),
-                              ),
-                            ),
-                            if (done)
-                              Icon(
-                                Icons.check_circle,
-                                size: 20,
-                                color: palette.identity,
-                              )
-                            else
-                              const Icon(Icons.chevron_right, size: 20),
-                          ],
-                        ),
-                        const SizedBox(height: 8),
-                        Wrap(
-                          spacing: 6,
-                          runSpacing: 6,
-                          children: [
-                            if (isNext && open)
-                              MetaTag(
-                                icon: Icons.play_arrow,
-                                label: s.nextLesson,
-                                color: palette.identity,
-                              ),
-                            if (lesson.level.isNotEmpty)
-                              MetaTag(label: lesson.level),
-                            MetaTag(
-                              icon: Icons.format_list_numbered,
-                              label:
-                                  "${lesson.sections.length} ${s.t("အပိုင်း", "sections")}",
-                            ),
-                            if (lesson.checkpoint.isNotEmpty)
-                              MetaTag(
-                                icon: Icons.quiz_outlined,
-                                label: "checkpoint ${lesson.checkpoint.length}",
-                              ),
-                            if (best != null)
-                              MetaTag(
-                                icon: Icons.emoji_events_outlined,
-                                label: "${s.best} ${(best * 100).round()}%",
-                              ),
-                            TierChip(pro: !free, s: s),
-                          ],
-                        ),
-                      ],
-                    ),
+                child: Text(
+                  "${index + 1}",
+                  style: TextStyle(
+                    fontSize: 17,
+                    fontWeight: FontWeight.w800,
+                    color: palette.onContainer,
+                    fontFeatures: const [FontFeature.tabularFigures()],
                   ),
                 ),
               ),
-            ),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Expanded(
+                          child: Text(
+                            group.unit.isEmpty ? s.lessons : group.unit,
+                            style: Theme.of(context).textTheme.titleMedium,
+                          ),
+                        ),
+                        if (done == total && total > 0)
+                          Icon(
+                            Icons.check_circle,
+                            size: 20,
+                            color: palette.identity,
+                          ),
+                        Text(
+                          "$done / $total",
+                          style: const TextStyle(
+                            fontWeight: FontWeight.w700,
+                            fontFeatures: [FontFeature.tabularFigures()],
+                          ),
+                        ),
+                        const SizedBox(width: 4),
+                        const Icon(Icons.chevron_right, size: 20),
+                      ],
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      s.t(
+                        "သင်ခန်းစာ $total ခု${freeCount > 0 ? " · အခမဲ့ $freeCount ခု" : ""}",
+                        "$total lessons${freeCount > 0 ? " · $freeCount free" : ""}",
+                      ),
+                      style: TextStyle(
+                        height: 1.5,
+                        color: scheme.onSurfaceVariant,
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(999),
+                      child: LinearProgressIndicator(
+                        value: total == 0 ? 0 : done / total,
+                        minHeight: 6,
+                        color: palette.identity,
+                        backgroundColor: palette.identity.withValues(
+                          alpha: 0.16,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
-        ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Numbered lessons under one level (lazy list, no module headers).
+class LevelLessonsScreen extends StatelessWidget {
+  final AppState state;
+  final String track;
+  final String level;
+  final VoidCallback? onOpenLicence;
+  const LevelLessonsScreen({
+    super.key,
+    required this.state,
+    required this.track,
+    required this.level,
+    this.onOpenLicence,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final s = state.s;
+    return TrackScope(
+      track: track,
+      child: Scaffold(
+        appBar: AppBar(
+          title: Text(
+            "${s.mm ? trackInfo(track).nameMm : trackInfo(track).nameEn} · $level",
+          ),
+        ),
+        body: ListenableBuilder(
+          listenable: state,
+          builder: (context, _) {
+            final lessons = state
+                .mainLessonsFor(track)
+                .where((l) => l.unit == level)
+                .toList();
+            final next = state.nextLessonFor(track);
+            final done = lessons
+                .where((l) => state.isLessonComplete(l.id))
+                .length;
+            return ListView.builder(
+              padding: const EdgeInsets.symmetric(vertical: 16),
+              itemCount: lessons.length + 1,
+              itemBuilder: (context, i) {
+                return ContentColumn(
+                  maxWidth: 960,
+                  padding: const EdgeInsets.symmetric(horizontal: 16),
+                  child: i == 0
+                      ? Padding(
+                          padding: const EdgeInsets.only(bottom: 12),
+                          child: Text(
+                            s.t(
+                              "$level · သင်ခန်းစာ ${lessons.length} ခု · ပြီးပြီး $done/${lessons.length}",
+                              "$level · ${lessons.length} lessons · done $done/${lessons.length}",
+                            ),
+                            style: TextStyle(
+                              height: 1.55,
+                              color: Theme.of(
+                                context,
+                              ).colorScheme.onSurfaceVariant,
+                            ),
+                          ),
+                        )
+                      : LessonRow(
+                          state: state,
+                          lesson: lessons[i - 1],
+                          number: i,
+                          isNext: next?.id == lessons[i - 1].id,
+                          onOpenLicence: onOpenLicence,
+                        ),
+                );
+              },
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+/// Skill lessons for one skill: 150 lessons grouped by level (level
+/// headers only, no modules), lazy list. [header] lets the skill hub pin
+/// practice/self-check actions above the list.
+class SkillLessonsScreen extends StatelessWidget {
+  final AppState state;
+  final String track;
+  final Skill skill;
+  final VoidCallback? onOpenLicence;
+  final Widget? header;
+  const SkillLessonsScreen({
+    super.key,
+    required this.state,
+    required this.track,
+    required this.skill,
+    this.onOpenLicence,
+    this.header,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final s = state.s;
+    return TrackScope(
+      track: track,
+      child: Scaffold(
+        appBar: AppBar(
+          title: Text(
+            "${s.mm ? trackInfo(track).nameMm : trackInfo(track).nameEn} · ${skillName(skill, s)}",
+          ),
+        ),
+        body: ListenableBuilder(
+          listenable: state,
+          builder: (context, _) {
+            final lessons = state.skillLessonsFor(track, skill);
+            final groups = groupLessonsByLevel(lessons);
+            // Flatten: [header?] + per level (header row + lesson rows).
+            final items = <Widget Function()>[
+              if (header != null) () => header!,
+              () => Padding(
+                padding: const EdgeInsets.only(bottom: 12),
+                child: Text(
+                  s.t(
+                    "Skill သင်ခန်းစာ ${lessons.length} ခု · အခမဲ့ ပထမ $kFreeSkillLessonsPerSkill ခု · ပြီးပြီး ${state.skillLessonProgressFor(track, skill).done}/${lessons.length}",
+                    "${lessons.length} skill lessons · first $kFreeSkillLessonsPerSkill free · done ${state.skillLessonProgressFor(track, skill).done}/${lessons.length}",
+                  ),
+                  style: TextStyle(
+                    height: 1.55,
+                    color: Theme.of(context).colorScheme.onSurfaceVariant,
+                  ),
+                ),
+              ),
+              for (final group in groups) ...[
+                () => SectionHeader(
+                  title: group.unit,
+                  icon: skillIcon(skill),
+                  trailing: Text(
+                    "${group.lessons.where((l) => state.isLessonComplete(l.id)).length} / ${group.lessons.length}",
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w700,
+                      fontFeatures: [FontFeature.tabularFigures()],
+                    ),
+                  ),
+                ),
+                for (final lesson in group.lessons)
+                  () => LessonRow(
+                    state: state,
+                    lesson: lesson,
+                    number: lesson.skillOrder > 0
+                        ? lesson.skillOrder
+                        : group.lessons.indexOf(lesson) + 1,
+                    onOpenLicence: onOpenLicence,
+                  ),
+              ],
+            ];
+            if (lessons.isEmpty && header == null) {
+              return EmptyState(
+                icon: skillIcon(skill),
+                title: s.noLessons,
+                actionLabel: s.back,
+                actionIcon: Icons.arrow_back,
+                onAction: () => Navigator.pop(context),
+              );
+            }
+            return ListView.builder(
+              padding: const EdgeInsets.symmetric(vertical: 16),
+              itemCount: items.length,
+              itemBuilder: (context, i) => ContentColumn(
+                maxWidth: 960,
+                padding: const EdgeInsets.symmetric(horizontal: 16),
+                child: items[i](),
+              ),
+            );
+          },
+        ),
       ),
     );
   }
@@ -561,7 +736,10 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
   }
 
   Lesson? get _nextLesson {
-    final lessons = widget.state.lessonsFor(lesson.track);
+    final lessons = lessonSequence(
+      lesson,
+      widget.state.lessonsFor(lesson.track),
+    );
     final i = lessons.indexWhere((l) => l.id == lesson.id);
     if (i < 0 || i >= lessons.length - 1) return null;
     return lessons[i + 1];
@@ -622,11 +800,12 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                   ),
-                  if (lesson.unit.isNotEmpty || lesson.level.isNotEmpty)
+                  if (lesson.unit.isNotEmpty || lesson.isSkillLesson)
                     Text(
                       [
+                        if (lesson.isSkillLesson)
+                          "${lesson.skill} ${lesson.skillOrder}",
                         lesson.unit,
-                        lesson.level,
                       ].where((e) => e.isNotEmpty).join(" · "),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
@@ -761,7 +940,8 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
         runSpacing: 6,
         children: [
           if (lesson.unit.isNotEmpty) MetaTag(label: lesson.unit),
-          if (lesson.level.isNotEmpty) MetaTag(label: lesson.level),
+          if (lesson.isSkillLesson)
+            MetaTag(label: "${lesson.skill} ${lesson.skillOrder}"),
           if (done)
             MetaTag(
               icon: Icons.check_circle,

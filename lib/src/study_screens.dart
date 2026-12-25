@@ -27,9 +27,9 @@ class PracticeScreen extends StatefulWidget {
   final String? initialFilter;
   final VoidCallback? onOpenLicence;
 
-  /// When set (from the 4-skill hub), practice is filtered to this skill
-  /// and the free sample is the first kFreePracticePerTrack items of the
-  /// skill — same sample size as general practice, never smaller.
+  /// When set (from the 4-skill hub), practice is filtered to this skill.
+  /// Free sample (both modes): first kFreePracticePerSkillLevel questions
+  /// per skill-section per level; Pro unlocks all.
   final Skill? skill;
   const PracticeScreen({
     super.key,
@@ -71,10 +71,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
         .where((q) => q.isMcq)
         .where((q) => widget.skill == null || skillOf(q) == widget.skill)
         .toList();
-    return [
-      for (var i = 0; i < base.length; i++)
-        if (canUsePracticeItem(i, widget.state.licence, widget.track)) base[i],
-    ];
+    return freePracticeQuestions(base, widget.state.licence, widget.track);
   }
 
   List<Question> get _questions {
@@ -231,8 +228,8 @@ class _PracticeScreenState extends State<PracticeScreen> {
                     MessageBanner(
                       icon: Icons.lock_open_outlined,
                       text: s.t(
-                        "အခမဲ့: ပထမ $kFreePracticePerTrack မေးခွန်း · Pro: အားလုံး",
-                        "Free: first $kFreePracticePerTrack questions · Pro: all",
+                        "အခမဲ့: skill/level တိုင်း ပထမ $kFreePracticePerSkillLevel မေးခွန်း · Pro: အားလုံး",
+                        "Free: first $kFreePracticePerSkillLevel questions per skill & level · Pro: all",
                       ),
                       onTap: widget.onOpenLicence,
                     ),
@@ -1244,11 +1241,13 @@ class WritingSpeakingScreen extends StatefulWidget {
   final AppState state;
   final String track;
   final bool speaking;
+  final VoidCallback? onOpenLicence;
   const WritingSpeakingScreen({
     super.key,
     required this.state,
     required this.track,
     required this.speaking,
+    this.onOpenLicence,
   });
 
   @override
@@ -1405,12 +1404,18 @@ class _WritingSpeakingScreenState extends State<WritingSpeakingScreen> {
   @override
   Widget build(BuildContext context) {
     final s = widget.state.s;
-    final prompts = widget.state
+    final allPrompts = widget.state
         .questionsFor(widget.track)
         .where(
           (q) => (widget.speaking ? q.isSpeaking : q.isWriting) && !q.isMcq,
         )
         .toList();
+    // Same free rule as MCQ practice: first 10 per skill-section per level.
+    final prompts = freePracticeQuestions(
+      allPrompts,
+      widget.state.licence,
+      widget.track,
+    );
     return TrackScope(
       track: widget.track,
       child: Scaffold(
@@ -1474,6 +1479,17 @@ class _WritingSpeakingScreenState extends State<WritingSpeakingScreen> {
                   "Self-check only — this does not give a real band score. Any level you note is your own estimate.",
                 ),
               ),
+              if (!widget.state.unlocked(widget.track)) ...[
+                const SizedBox(height: 10),
+                MessageBanner(
+                  icon: Icons.lock_open_outlined,
+                  text: s.t(
+                    "အခမဲ့: level တိုင်း ပထမ $kFreePracticePerSkillLevel ခု · Pro: အားလုံး",
+                    "Free: first $kFreePracticePerSkillLevel per level · Pro: all",
+                  ),
+                  onTap: widget.onOpenLicence,
+                ),
+              ],
               const SizedBox(height: 14),
               ProgressHeader(current: _index + 1, total: prompts.length),
               const SizedBox(height: 14),

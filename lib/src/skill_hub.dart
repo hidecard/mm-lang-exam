@@ -1,17 +1,14 @@
-/// Four-skill hub: Listening / Speaking / Reading / Writing for one track,
-/// with real counts and seen progress from the loaded content. Tapping a
-/// skill opens the existing practice filtered to that skill (MCQ items)
-/// or the writing/speaking self-check screen (prompt items).
-///
-/// Gating follows the existing rules and never shrinks the free core:
-/// MCQ skill practice gives the same free sample size
-/// (kFreePracticePerTrack) within that skill, writing/speaking prompts
-/// stay ungated exactly as before, and Pro unlocks everything.
+/// Four-skill hub: Listening / Speaking / Reading / Writing for one track.
+/// Each skill has 150 skill lessons (grouped by level, first 20 free) plus
+/// practice questions (first 10 per skill-section per level free).
+/// Tapping a skill opens its lesson list with practice / self-check
+/// actions pinned on top; Pro (track/bundle) unlocks everything.
 library;
 
 import "package:flutter/material.dart";
 
 import "design.dart";
+import "lesson_screens.dart";
 import "logic.dart";
 import "store.dart";
 import "strings.dart";
@@ -33,7 +30,8 @@ String _skillHint(Skill skill, S s) => switch (skill) {
   ),
 };
 
-/// Open the practice surface for one skill of one track.
+/// Open one skill: its 150 lessons grouped by level, with question
+/// practice / self-check actions in the header.
 void openSkill(
   BuildContext context,
   AppState state,
@@ -41,31 +39,79 @@ void openSkill(
   Skill skill, {
   VoidCallback? onOpenLicence,
 }) {
+  final s = state.s;
   final stat = skillStats(
     state.questionsFor(track),
     state.seenQuestions,
   ).firstWhere((e) => e.skill == skill);
-  final Widget page;
-  if ((skill == Skill.speaking || skill == Skill.writing) &&
-      stat.prompts > 0 &&
-      stat.mcq == 0) {
-    // Self-check prompts (e.g. English speaking/writing): existing screen.
-    page = WritingSpeakingScreen(
-      state: state,
-      track: track,
-      speaking: skill == Skill.speaking,
-    );
-  } else {
-    // MCQ skill items (incl. HSK-style writing questions): filtered
-    // practice with the usual free-sample gating.
-    page = PracticeScreen(
-      state: state,
-      track: track,
-      skill: skill,
-      onOpenLicence: onOpenLicence,
-    );
+  void practice() {
+    final Widget page;
+    if ((skill == Skill.speaking || skill == Skill.writing) &&
+        stat.prompts > 0 &&
+        stat.mcq == 0) {
+      page = WritingSpeakingScreen(
+        state: state,
+        track: track,
+        speaking: skill == Skill.speaking,
+        onOpenLicence: onOpenLicence,
+      );
+    } else {
+      page = PracticeScreen(
+        state: state,
+        track: track,
+        skill: skill,
+        onOpenLicence: onOpenLicence,
+      );
+    }
+    Navigator.push(context, MaterialPageRoute(builder: (_) => page));
   }
-  Navigator.push(context, MaterialPageRoute(builder: (_) => page));
+
+  Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (_) => SkillLessonsScreen(
+        state: state,
+        track: track,
+        skill: skill,
+        onOpenLicence: onOpenLicence,
+        header: Padding(
+          padding: const EdgeInsets.only(bottom: 12),
+          child: Wrap(
+            spacing: 10,
+            runSpacing: 10,
+            children: [
+              FilledButton.icon(
+                onPressed: practice,
+                icon: Icon(
+                  skill == Skill.speaking
+                      ? Icons.record_voice_over_outlined
+                      : skill == Skill.writing
+                      ? Icons.edit_note_outlined
+                      : Icons.fitness_center_outlined,
+                ),
+                label: Text(
+                  (skill == Skill.speaking || skill == Skill.writing) &&
+                          stat.mcq == 0
+                      ? s.t("Self-check လေ့ကျင့်ရန်", "Self-check practice")
+                      : s.t("မေးခွန်း လေ့ကျင့်ရန်", "Practice questions"),
+                ),
+              ),
+              if (stat.total > 0)
+                Chip(
+                  avatar: const Icon(Icons.quiz_outlined, size: 18),
+                  label: Text(
+                    s.t(
+                      "${stat.total} ${s.questions} · လုပ်ပြီး ${stat.seen}",
+                      "${stat.total} ${s.questions} · seen ${stat.seen}",
+                    ),
+                  ),
+                ),
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 class SkillHubSection extends StatelessWidget {
@@ -143,8 +189,11 @@ class _SkillCard extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     // Free sample exists for every skill; Pro chip only when part of the
     // skill is actually locked for this learner.
+    final lessonProgress = state.skillLessonProgressFor(track, stat.skill);
     final partlyLocked =
-        !state.unlocked(track) && stat.mcq > kFreePracticePerTrack;
+        !state.unlocked(track) &&
+        (lessonProgress.total > kFreeSkillLessonsPerSkill ||
+            stat.total > kFreePracticePerSkillLevel);
     return Card(
       child: InkWell(
         borderRadius: BorderRadius.circular(14),
@@ -191,7 +240,7 @@ class _SkillCard extends StatelessWidget {
                 overflow: TextOverflow.ellipsis,
               ),
               const SizedBox(height: 10),
-              if (stat.total == 0)
+              if (stat.total == 0 && lessonProgress.total == 0)
                 Text(
                   s.t("မေးခွန်း မရှိသေးပါ", "No questions yet"),
                   style: TextStyle(
@@ -203,8 +252,8 @@ class _SkillCard extends StatelessWidget {
               else ...[
                 Text(
                   s.t(
-                    "${stat.total} ${s.questions} · လုပ်ပြီး ${stat.seen}",
-                    "${stat.total} ${s.questions} · seen ${stat.seen}",
+                    "သင်ခန်းစာ ${lessonProgress.done}/${lessonProgress.total} · ${stat.total} ${s.questions} · လုပ်ပြီး ${stat.seen}",
+                    "Lessons ${lessonProgress.done}/${lessonProgress.total} · ${stat.total} ${s.questions} · seen ${stat.seen}",
                   ),
                   style: const TextStyle(
                     fontSize: 13,
@@ -217,7 +266,9 @@ class _SkillCard extends StatelessWidget {
                 ClipRRect(
                   borderRadius: BorderRadius.circular(999),
                   child: LinearProgressIndicator(
-                    value: stat.fraction,
+                    value: lessonProgress.total > 0
+                        ? lessonProgress.fraction
+                        : stat.fraction,
                     minHeight: 6,
                     color: palette.identity,
                     backgroundColor: palette.identity.withValues(alpha: 0.16),
