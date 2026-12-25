@@ -180,8 +180,8 @@ class S {
       t("Key မမှန်ပါ — ပြန်စစ်ပါ", "Invalid key — please check it");
   String get proUnlocked => t("Pro ဖွင့်ပြီးပါပြီ", "Pro unlocked");
   String get oneDeviceOneKey => t(
-    "Licence key တစ်ခုသည် device တစ်ခုအတွက်သာ ဖြစ်သည် (1 device, 1 key)။ App ကို ပြန်ထည့်လျှင် key ကို ပြန်ထည့်ရမည်၊ backup restore လုပ်လျှင် progress ပြန်ရမည်။",
-    "One licence key is for one device (1 device, 1 key). If you reinstall the app, enter the key again; restoring a backup brings your progress back.",
+    "Licence key တစ်ခုသည် device တစ်ခုအတွက်သာ ဖြစ်သည် (1 device, 1 key)။ App ကို ဖျက်ပြီး ပြန်ထည့်လျှင် Device code အသစ် ဖြစ်သွားပြီး key အသစ် ပြန်တောင်းရမည်။ Backup restore က progress ပဲ ပြန်ရမည်၊ licence မပါပါ။",
+    "One licence key is for one device (1 device, 1 key). Reinstalling creates a new Device code, so ask the seller to re-issue your key. Backup restore brings progress back, not the licence.",
   );
   String get restoreConfirmTitle =>
       t("Restore လုပ်မလား?", "Restore this backup?");

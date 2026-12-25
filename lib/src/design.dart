@@ -17,8 +17,8 @@ import "package:flutter/services.dart" show Clipboard, ClipboardData;
 import "logic.dart" show Skill;
 import "strings.dart";
 
-/// Keep in sync with pubspec.yaml `version:` (0.3.0+3).
-const String kAppVersion = "0.3.0";
+/// Keep in sync with pubspec.yaml `version:` (0.3.1+4).
+const String kAppVersion = "0.3.1";
 
 /// Breakpoints (logical px): <600 phone, 600-1024 tablet/small window,
 /// >1024 desktop.

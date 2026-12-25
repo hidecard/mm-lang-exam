@@ -2213,6 +2213,116 @@ class _LicenceScreenState extends State<LicenceScreen> {
           ),
           const SizedBox(height: 14),
           MessageBanner(icon: Icons.devices_outlined, text: s.oneDeviceOneKey),
+          SectionHeader(
+            title: s.t("Device code", "Device code"),
+            icon: Icons.smartphone_outlined,
+          ),
+          Card(
+            child: ListTile(
+              title: SelectableText(
+                widget.state.deviceCode,
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w700,
+                  letterSpacing: 1.2,
+                ),
+              ),
+              subtitle: Text(
+                s.t(
+                  "Pro ဝယ်ရန် ဒီ code ကို ရောင်းသူထံ ပို့ပါ",
+                  "Send this code to the seller to buy Pro",
+                ),
+              ),
+              trailing: IconButton(
+                icon: const Icon(Icons.copy_outlined),
+                tooltip: s.t("Copy", "Copy"),
+                onPressed: () async {
+                  await Clipboard.setData(
+                    ClipboardData(text: widget.state.deviceCode),
+                  );
+                  if (context.mounted) {
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      SnackBar(
+                        content: Text(
+                          s.t("Device code copy ပြီး", "Device code copied"),
+                        ),
+                      ),
+                    );
+                  }
+                },
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    s.t(
+                      "Telegram $kLicenceBuyTelegram မှာ ဝယ်ပါ",
+                      "Buy on Telegram $kLicenceBuyTelegram",
+                    ),
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    s.t(
+                      "Track တစ်ခု ${fmtMmk(kPricePerTrackMmk)} · Bundle ${fmtMmk(kPriceBundleMmk)} (lifetime)။ အောက်က button နှိပ်ရင် Device code ပါတဲ့ စာ copy ဖြစ်မယ် — Telegram မှာ paste ပို့ပါ။",
+                      "${fmtMmk(kPricePerTrackMmk)} per track · ${fmtMmk(kPriceBundleMmk)} bundle (lifetime). Tap below to copy a message with your Device code, then paste it in Telegram.",
+                    ),
+                    style: const TextStyle(height: 1.55),
+                  ),
+                  const SizedBox(height: 12),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      for (final scope in [
+                        LicenceScope.korea,
+                        LicenceScope.japan,
+                        LicenceScope.english,
+                        LicenceScope.china,
+                        LicenceScope.bundle,
+                      ])
+                        OutlinedButton.icon(
+                          icon: const Icon(Icons.send_outlined, size: 18),
+                          label: Text(
+                            scope == LicenceScope.bundle
+                                ? "Bundle"
+                                : trackInfo(scope.name).nameEn,
+                          ),
+                          onPressed: () async {
+                            await Clipboard.setData(
+                              ClipboardData(
+                                text: licenceBuyMessage(
+                                  scope,
+                                  widget.state.deviceCode,
+                                ),
+                              ),
+                            );
+                            if (context.mounted) {
+                              ScaffoldMessenger.of(context).showSnackBar(
+                                SnackBar(
+                                  content: Text(
+                                    s.t(
+                                      "Copy ပြီး — Telegram $kLicenceBuyTelegram မှာ paste ပို့ပါ",
+                                      "Copied — paste it to $kLicenceBuyTelegram on Telegram",
+                                    ),
+                                  ),
+                                ),
+                              );
+                            }
+                          },
+                        ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
           SectionHeader(title: s.activate, icon: Icons.key_outlined),
           TextField(
             controller: _controller,
@@ -2220,7 +2330,7 @@ class _LicenceScreenState extends State<LicenceScreen> {
             textCapitalization: TextCapitalization.characters,
             decoration: InputDecoration(
               labelText: s.t("Licence key ထည့်ပါ", "Enter licence key"),
-              hintText: "MLE1-BUNDLE-XXXX-XXXX",
+              hintText: "MMLANG-ALL-XXXX-XXXX-XXXX",
               suffixIcon: IconButton(
                 icon: const Icon(Icons.content_paste_outlined),
                 tooltip: s.paste,
@@ -2236,10 +2346,17 @@ class _LicenceScreenState extends State<LicenceScreen> {
           const SizedBox(height: 12),
           FilledButton.icon(
             onPressed: () {
-              final ok = widget.state.applyLicenceKey(_controller.text);
+              final check = widget.state.applyLicenceKey(_controller.text);
               setState(() {
-                _messageOk = ok;
-                _message = ok ? s.proUnlocked : s.keyInvalid;
+                _messageOk = check.ok;
+                _message = switch (check.verdict) {
+                  LicenceVerdict.valid => s.proUnlocked,
+                  LicenceVerdict.wrongDevice => s.t(
+                    "ဒီ key က တခြား device အတွက် ဖြစ်သည် — Device code ပို့ပြီး key အသစ် တောင်းပါ",
+                    "This key is for another device — send your Device code and ask for a new key",
+                  ),
+                  LicenceVerdict.invalid => s.keyInvalid,
+                };
               });
             },
             icon: const Icon(Icons.key_outlined),

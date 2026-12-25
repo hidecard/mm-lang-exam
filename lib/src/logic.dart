@@ -1,8 +1,11 @@
 /// Pure logic: tracks/formats, mock scoring, SRS, weak topics, gating,
-/// licence placeholder, study plan. No Flutter imports — unit-testable.
+/// Ed25519 licence (licence.dart), study plan. No Flutter imports — unit-testable.
 library;
 
+import "licence.dart";
 import "models.dart";
+
+export "licence.dart";
 
 class ExamFormat {
   final String name;
@@ -334,14 +337,6 @@ List<TopicStat> weakTopics(Iterable<List<dynamic>> log) {
 
 const int kFreePracticePerTrack = 20;
 const int kFreeVocabPerTrack = 30;
-const int kPricePerTrackMmk = 19000;
-const int kPriceBundleMmk = 49000;
-
-enum LicenceScope { none, korea, japan, english, china, bundle }
-
-bool scopeUnlocks(LicenceScope s, String track) =>
-    s == LicenceScope.bundle || s.name == track;
-
 /// Free = first mock of the track; Pro unlocks the rest.
 bool mockIsFree(int indexInTrack) => indexInTrack == 0;
 bool canOpenMock(int indexInTrack, LicenceScope s, String track) =>
@@ -447,43 +442,6 @@ Lesson? nextLesson(Iterable<Lesson> trackLessons, Set<String> completedIds) {
     if (!completedIds.contains(lesson.id)) return lesson;
   }
   return null;
-}
-
-// --- Licence key (PLACEHOLDER) ---------------------------------------------
-// TODO(owner): replace with real offline Ed25519 verification (public key
-// embedded, keys signed by seller tooling) before selling Pro. The checksum
-// below only checks key *format* — it is NOT secure and must not be relied
-// on to protect paid content. Format: MLE1-<SCOPE>-XXXX-XXXX where SCOPE is
-// KOREA|JAPAN|ENGLISH|CHINA|BUNDLE and the last group is a checksum.
-
-int _checksum(String body) {
-  var h = 0;
-  for (final c in body.codeUnits) {
-    h = (h * 31 + c) & 0xFFFF;
-  }
-  return h;
-}
-
-String _hex4(int v) => v.toRadixString(16).toUpperCase().padLeft(4, "0");
-
-/// Builds a placeholder key (for seller/testing until Ed25519 lands).
-String makePlaceholderKey(LicenceScope scope) {
-  final name = scope.name.toUpperCase();
-  final body = "MLE1-$name-TEST";
-  return "$body-${_hex4(_checksum(body))}";
-}
-
-LicenceScope? verifyLicenceKey(String raw) {
-  final key = raw.trim().toUpperCase();
-  final parts = key.split("-");
-  if (parts.length != 4 || parts[0] != "MLE1") return null;
-  final scope = LicenceScope.values.where(
-    (s) => s.name.toUpperCase() == parts[1],
-  );
-  if (scope.isEmpty || scope.first == LicenceScope.none) return null;
-  final body = parts.sublist(0, 3).join("-");
-  if (parts[3] != _hex4(_checksum(body))) return null;
-  return scope.first;
 }
 
 // --- Study plan ------------------------------------------------------------

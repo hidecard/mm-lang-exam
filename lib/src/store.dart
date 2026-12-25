@@ -23,7 +23,7 @@ class Attempt {
   final double fraction;
   final DateTime at;
   const Attempt(this.track, this.mockId, this.title, this.fraction, this.at);
-  Map<String, dynamic> toJson() => {
+  Map<String, dynamic> toJson({bool forBackup = false}) => {
     "track": track,
     "mockId": mockId,
     "title": title,
@@ -44,7 +44,7 @@ class WrongEntry {
   SrsState srs;
   int wrongCount;
   WrongEntry(this.questionId, this.track, this.srs, this.wrongCount);
-  Map<String, dynamic> toJson() => {
+  Map<String, dynamic> toJson({bool forBackup = false}) => {
     "questionId": questionId,
     "track": track,
     "srs": srs.toJson(),
@@ -88,6 +88,10 @@ class AppState extends ChangeNotifier {
   Map<String, int> activityCountByDay = {};
   LicenceScope licence = LicenceScope.none;
   String? licenceKey;
+
+  /// 1-device-1-key binding: persisted random device code. Reinstall
+  /// generates a new code, so the seller must re-issue the key.
+  String deviceCode = generateDeviceCode();
   Map<String, DateTime> examDates = {}; // track -> date
 
   List<Attempt> attempts = [];
@@ -101,14 +105,20 @@ class AppState extends ChangeNotifier {
   List<List<dynamic>> answerLog = [];
 
   final bool _testMode;
+  // Service construction is guarded: a plugin whose constructor touches a
+  // platform channel (flutter_tts does) must never take startup down with
+  // it — worst case that one feature reports errors when used. Callers
+  // must still ensure the binding exists first (see main.dart/startup.dart:
+  // constructing AppState before runApp/ensureInitialized was the v0.3.0
+  // black-screen root cause).
   AppState({
     TtsService? tts,
     VoiceRecorder? recorder,
     AudioFilePlayer? audioPlayer,
   }) : _testMode = false,
-       tts = tts ?? FlutterTtsService(),
-       recorder = recorder ?? RecordVoiceRecorder(),
-       audioPlayer = audioPlayer ?? AudioplayersFilePlayer();
+       tts = tts ?? _safeTts(),
+       recorder = recorder ?? _safeRecorder(),
+       audioPlayer = audioPlayer ?? _safePlayer();
   AppState.test({
     List<ContentPack> testPacks = const [],
     List<LessonPack> testLessonPacks = const [],
@@ -116,9 +126,9 @@ class AppState extends ChangeNotifier {
     VoiceRecorder? recorder,
     AudioFilePlayer? audioPlayer,
   }) : _testMode = true,
-       tts = tts ?? FlutterTtsService(),
-       recorder = recorder ?? RecordVoiceRecorder(),
-       audioPlayer = audioPlayer ?? AudioplayersFilePlayer() {
+       tts = tts ?? _safeTts(),
+       recorder = recorder ?? _safeRecorder(),
+       audioPlayer = audioPlayer ?? _safePlayer() {
     packs = testPacks;
     lessonPacks = testLessonPacks;
     loaded = true;
@@ -346,19 +356,26 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
-  bool applyLicenceKey(String key) {
-    final scope = verifyLicenceKey(key);
-    if (scope == null) return false;
-    licence = scope;
+  /// Verify + apply an Ed25519 licence key bound to this device.
+  LicenceCheck applyLicenceKey(String key) {
+    final check = checkLicenceKey(key, deviceCode: deviceCode);
+    if (!check.ok) return check;
+    licence = check.scope;
     licenceKey = key.trim().toUpperCase();
     save();
     notifyListeners();
-    return true;
+    return check;
   }
 
   // --- loading / persistence ----------------------------------------------
-  Future<void> load() async {
+  /// Load content packs + saved progress. [onStage] reports progress for
+  /// the startup splash/diagnostics. JSON decode + model parsing of the
+  /// ~10MB bundled content runs in a background isolate (compute) so the
+  /// splash spinner never freezes on the UI thread; falls back to inline
+  /// parsing if the isolate path fails.
+  Future<void> load({void Function(String stage)? onStage}) async {
     try {
+      onStage?.call("manifest ဖတ်နေပါသည်…");
       final manifestRaw = await rootBundle.loadString(
         "assets/content/manifest.json",
       );
@@ -383,12 +400,9 @@ class AppState extends ChangeNotifier {
       final loadedPacks = <ContentPack>[];
       for (final f in files) {
         try {
+          onStage?.call("$f ဖတ်နေပါသည်…");
           final raw = await rootBundle.loadString("assets/content/$f");
-          loadedPacks.add(
-            ContentPack.fromJson(
-              Map<String, dynamic>.from(jsonDecode(raw) as Map),
-            ),
-          );
+          loadedPacks.add(await _parsePack(raw));
         } catch (e) {
           errors.add("$f: $e");
         }
@@ -397,12 +411,9 @@ class AppState extends ChangeNotifier {
       final loadedLessonPacks = <LessonPack>[];
       for (final f in lessonFiles) {
         try {
+          onStage?.call("$f ဖတ်နေပါသည်…");
           final raw = await rootBundle.loadString("assets/content/$f");
-          loadedLessonPacks.add(
-            LessonPack.fromJson(
-              Map<String, dynamic>.from(jsonDecode(raw) as Map),
-            ),
-          );
+          loadedLessonPacks.add(await _parseLessonPack(raw));
         } catch (e) {
           // Missing lesson file: skip it, lessons show an empty state.
           errors.add("$f: $e");
@@ -414,6 +425,7 @@ class AppState extends ChangeNotifier {
       loadError = e.toString();
     }
     if (!_testMode) {
+      onStage?.call("တိုးတက်မှု ဖတ်နေပါသည်… (progress)");
       try {
         final file = await _stateFile();
         if (await file.exists()) {
@@ -428,6 +440,7 @@ class AppState extends ChangeNotifier {
       }
     }
     loaded = true;
+    save(); // persist device code on first run
     notifyListeners();
   }
 
@@ -441,7 +454,7 @@ class AppState extends ChangeNotifier {
     return File("${dir.path}/mm_lang_exam_backup.json");
   }
 
-  Map<String, dynamic> toJson() => {
+  Map<String, dynamic> toJson({bool forBackup = false}) => {
     "app": "mm-lang-exam",
     "version": 1,
     "langMm": langMm,
@@ -450,7 +463,10 @@ class AppState extends ChangeNotifier {
     "dailyGoal": dailyGoal,
     "activityCountByDay": activityCountByDay,
     "licence": licence.name,
-    "licenceKey": licenceKey,
+    // Device binding never travels in a backup: restoring on another
+    // device keeps that device's code and the key stops verifying.
+    if (!forBackup) "deviceCode": deviceCode,
+    if (!forBackup) "licenceKey": licenceKey,
     "examDates": {
       for (final e in examDates.entries) e.key: e.value.toIso8601String(),
     },
@@ -464,7 +480,7 @@ class AppState extends ChangeNotifier {
     "answerLog": answerLog,
   };
 
-  void _applyJson(Map<String, dynamic> j) {
+  void _applyJson(Map<String, dynamic> j, {bool fromBackup = false}) {
     langMm = j["langMm"] != false;
     // Additive key: older backups import with the en-US default.
     englishAccent = j["englishAccent"] == "en-GB" ? "en-GB" : "en-US";
@@ -476,11 +492,16 @@ class AppState extends ChangeNotifier {
       for (final e in ((j["activityCountByDay"] as Map?) ?? const {}).entries)
         e.key.toString(): (e.value as num?)?.toInt() ?? 0,
     };
-    licence = LicenceScope.values.firstWhere(
-      (s) => s.name == j["licence"],
-      orElse: () => LicenceScope.none,
-    );
+    if (!fromBackup) {
+      final savedCode = (j["deviceCode"] ?? "").toString();
+      if (isValidDeviceCode(savedCode)) deviceCode = savedCode;
+    }
+    // Re-verify the stored key against this device on every load:
+    // old placeholder keys and other-device keys unlock nothing.
     licenceKey = j["licenceKey"] as String?;
+    licence = licenceKey == null
+        ? LicenceScope.none
+        : verifyLicenceKey(licenceKey!, deviceCode: deviceCode);
     examDates = {
       for (final e in ((j["examDates"] as Map?) ?? const {}).entries)
         e.key.toString():
@@ -532,7 +553,7 @@ class AppState extends ChangeNotifier {
 
   /// Export backup JSON text and also write the backup file. Returns path.
   Future<String> exportBackup() async {
-    final text = const JsonEncoder.withIndent("  ").convert(toJson());
+    final text = const JsonEncoder.withIndent("  ").convert(toJson(forBackup: true));
     if (_testMode) return text;
     final file = await backupFile();
     await file.writeAsString(text);
@@ -540,18 +561,122 @@ class AppState extends ChangeNotifier {
   }
 
   String exportBackupText() =>
-      const JsonEncoder.withIndent("  ").convert(toJson());
+      const JsonEncoder.withIndent("  ").convert(toJson(forBackup: true));
 
   bool importBackupText(String text) {
     try {
       final j = Map<String, dynamic>.from(jsonDecode(text) as Map);
       if (j["app"] != "mm-lang-exam") return false;
-      _applyJson(j);
+      _applyJson(j, fromBackup: true);
       save();
       notifyListeners();
       return true;
     } catch (_) {
       return false;
     }
+  }
+}
+
+// --- startup guards --------------------------------------------------------
+// Plugin service construction must never crash startup (see AppState).
+
+TtsService _safeTts() {
+  try {
+    return FlutterTtsService();
+  } catch (_) {
+    return _UnavailableTts();
+  }
+}
+
+VoiceRecorder _safeRecorder() {
+  try {
+    return RecordVoiceRecorder();
+  } catch (_) {
+    return _UnavailableRecorder();
+  }
+}
+
+AudioFilePlayer _safePlayer() {
+  try {
+    return AudioplayersFilePlayer();
+  } catch (_) {
+    return _UnavailablePlayer();
+  }
+}
+
+/// Honest fallback: speech reports an engine error instead of pretending.
+class _UnavailableTts implements TtsService {
+  @override
+  ValueListenable<bool> get speaking => const _FalseListenable();
+  @override
+  Future<TtsResult> speak({
+    required String text,
+    required String languageCode,
+    double rate = 1.0,
+    bool dialogue = false,
+  }) async => const TtsResult.fail(TtsError.engineError, "tts unavailable");
+  @override
+  Future<void> stop() async {}
+  @override
+  Future<VoiceStatus> voiceStatus(
+    String languageCode, {
+    bool refresh = false,
+  }) async => VoiceStatus.unknown;
+}
+
+class _UnavailableRecorder implements VoiceRecorder {
+  @override
+  Future<bool> hasPermission({bool request = true}) async => false;
+  @override
+  Future<void> start(String path) async =>
+      throw StateError("recorder unavailable");
+  @override
+  Future<String?> stop() async => null;
+  @override
+  Future<void> cancel() async {}
+  @override
+  bool get isRecording => false;
+}
+
+class _UnavailablePlayer implements AudioFilePlayer {
+  @override
+  ValueListenable<bool> get playing => const _FalseListenable();
+  @override
+  Future<bool> play(String path) async => false;
+  @override
+  Future<void> stop() async {}
+}
+
+class _FalseListenable implements ValueListenable<bool> {
+  const _FalseListenable();
+  @override
+  bool get value => false;
+  @override
+  void addListener(VoidCallback listener) {}
+  @override
+  void removeListener(VoidCallback listener) {}
+}
+
+// --- content parsing (background isolate) ----------------------------------
+
+ContentPack _decodePack(String raw) =>
+    ContentPack.fromJson(Map<String, dynamic>.from(jsonDecode(raw) as Map));
+
+LessonPack _decodeLessonPack(String raw) =>
+    LessonPack.fromJson(Map<String, dynamic>.from(jsonDecode(raw) as Map));
+
+Future<ContentPack> _parsePack(String raw) async {
+  try {
+    return await compute(_decodePack, raw);
+  } catch (_) {
+    return _decodePack(raw); // isolate unavailable: parse inline
+  }
+}
+
+Future<LessonPack> _parseLessonPack(String raw) async {
+  try {
+    return await compute(_decodeLessonPack, raw);
+  } catch (_) {
+    return _decodeLessonPack(raw);
   }
 }
