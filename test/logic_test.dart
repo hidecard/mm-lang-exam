@@ -60,6 +60,7 @@ void main() {
             "track": "korea",
             "title": "Mock 1",
             "format": "EPS-TOPIK",
+            "level": "EPS Basic",
             "durationMin": 50,
             "sections": [
               {
@@ -74,6 +75,7 @@ void main() {
       expect(pack.questions.single.answerIndex, 2);
       expect(pack.vocab.single.word, "공장");
       expect(pack.mocks.single.durationMin, 50);
+      expect(pack.mocks.single.level, "EPS Basic");
       expect(pack.mocks.single.questionIds, ["k1"]);
     });
 
@@ -164,10 +166,46 @@ void main() {
       expect(canOpenMock(5, LicenceScope.bundle, "china"), isTrue);
     });
     test("practice/vocab free limits", () {
-      expect(canUsePracticeItem(0, LicenceScope.none, "japan"), isTrue);
+      // Free practice = first 10 per skill-section per level.
+      final qs = [
+        for (var i = 0; i < 15; i++)
+          Question(
+            id: "r$i",
+            track: "japan",
+            section: "Reading",
+            level: "N5",
+            prompt: "p",
+            options: const ["a", "b"],
+            answerIndex: 0,
+          ),
+        for (var i = 0; i < 15; i++)
+          Question(
+            id: "l$i",
+            track: "japan",
+            section: "Listening",
+            level: "N5",
+            prompt: "p",
+            options: const ["a", "b"],
+            answerIndex: 0,
+          ),
+        for (var i = 0; i < 3; i++)
+          Question(
+            id: "n4-$i",
+            track: "japan",
+            section: "Reading",
+            level: "N4",
+            prompt: "p",
+            options: const ["a", "b"],
+            answerIndex: 0,
+          ),
+      ];
+      final free = freePracticeQuestions(qs, LicenceScope.none, "japan");
+      expect(free.length, 10 + 10 + 3);
+      expect(questionIsFreeSample(qs[9], qs), isTrue);
+      expect(questionIsFreeSample(qs[10], qs), isFalse);
       expect(
-        canUsePracticeItem(kFreePracticePerTrack, LicenceScope.none, "japan"),
-        isFalse,
+        freePracticeQuestions(qs, LicenceScope.japan, "japan").length,
+        qs.length,
       );
       expect(
         canUseVocabItem(kFreeVocabPerTrack - 1, LicenceScope.none, "china"),

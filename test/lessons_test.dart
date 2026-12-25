@@ -105,6 +105,11 @@ void main() {
       expect(l.sections, isEmpty);
       expect(l.vocab, isEmpty);
       expect(l.dialogue, isEmpty); // dialogue is optional
+      expect(l.module, "");
+      expect(l.skill, "");
+      expect(l.skillOrder, 0);
+      expect(l.free, isNull);
+      expect(l.isSkillLesson, isFalse);
       expect(l.checkpoint, isEmpty);
       expect(l.lessonUrl, "");
     });
@@ -147,7 +152,7 @@ void main() {
       expect(firstLessonUnit(const []), isNull);
     });
 
-    test("first unit free, rest Pro", () {
+    test("basic-level first lessons free, rest Pro", () {
       final unit1 = lesson("ko-l01", "Unit 1", 1);
       final unit2 = lesson("ko-l03", "Unit 2", 3);
       expect(lessonIsFree(unit1, lessons), isTrue);
@@ -272,7 +277,7 @@ void main() {
   });
 
   group("lesson widgets", () {
-    testWidgets("list groups by unit with progress and checkmark", (
+    testWidgets("level ladder shows units with progress and checkmark", (
       tester,
     ) async {
       final state = AppState.test(
@@ -302,7 +307,9 @@ void main() {
       expect(find.text("Unit 2"), findsOneWidget);
       expect(find.textContaining("1 / 2"), findsWidgets);
       expect(find.byIcon(Icons.check_circle), findsOneWidget);
-      // Unit 2 lesson is Pro-locked without a licence (rail node + Pro chip).
+      // Open Unit 2: its lesson is Pro-locked without a licence.
+      await tester.tap(find.text("Unit 2"));
+      await tester.pumpAndSettle();
       expect(find.byIcon(Icons.lock_outline), findsWidgets);
     });
 

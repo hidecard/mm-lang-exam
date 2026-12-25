@@ -392,7 +392,7 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
-    testWidgets("tapping Listening opens skill-filtered practice", (
+    testWidgets("tapping Listening opens lessons, then practice", (
       tester,
     ) async {
       final fake = FakeTts();
@@ -410,6 +410,9 @@ void main() {
       );
       await tester.tap(find.text("Listening"));
       await tester.pumpAndSettle();
+      // Skill lesson list first (demo has none), practice action pinned.
+      await tester.tap(find.text("Practice questions"));
+      await tester.pumpAndSettle();
       // Practice shows the listening question with a Play button.
       expect(find.text("What time?"), findsOneWidget);
       await tester.tap(find.text("Play"));
@@ -417,7 +420,9 @@ void main() {
       expect(fake.calls.single.languageCode, "en-US");
     });
 
-    testWidgets("tapping Speaking opens recorder self-check", (tester) async {
+    testWidgets("tapping Speaking opens lessons, then recorder self-check", (
+      tester,
+    ) async {
       final fake = FakeTts();
       final recorder = FakeRecorder();
       final player = FakePlayer();

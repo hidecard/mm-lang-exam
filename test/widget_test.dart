@@ -6,9 +6,11 @@ import "package:mm_lang_exam/src/store.dart";
 
 void main() {
   testWidgets("home shows 4-track picker", (tester) async {
-    final state = AppState.test(testPacks: const [
-      ContentPack(packId: "demo-korea", track: "korea", title: "Demo"),
-    ]);
+    final state = AppState.test(
+      testPacks: const [
+        ContentPack(packId: "demo-korea", track: "korea", title: "Demo"),
+      ],
+    );
     tester.view.physicalSize = const Size(1200, 2600);
     tester.view.devicePixelRatio = 1.0;
     addTearDown(tester.view.reset);

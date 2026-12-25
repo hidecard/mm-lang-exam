@@ -147,7 +147,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets("lesson list phone + desktop shows units and next badge", (
+  testWidgets("level ladder phone + desktop shows levels and next lesson", (
     tester,
   ) async {
     for (final size in [const Size(360, 800), const Size(1280, 800)]) {
@@ -168,7 +168,7 @@ void main() {
       await tester.pump();
       expect(find.text("Unit 1"), findsOneWidget);
       expect(find.textContaining("0 / 2"), findsWidgets);
-      expect(find.text("Next lesson"), findsWidgets);
+      expect(find.textContaining("Next lesson"), findsWidgets);
       expect(tester.takeException(), isNull);
     }
   });
