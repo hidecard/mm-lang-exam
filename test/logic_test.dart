@@ -2,18 +2,21 @@ import "package:flutter_test/flutter_test.dart";
 import "package:mm_lang_exam/src/logic.dart";
 import "package:mm_lang_exam/src/models.dart";
 
-Question q(String id, int answer,
-        {String section = "reading", String topic = "t"}) =>
-    Question(
-      id: id,
-      track: "korea",
-      section: section,
-      topic: topic,
-      prompt: "p$id",
-      options: const ["a", "b", "c", "d"],
-      answerIndex: answer,
-      explanationMm: "e",
-    );
+Question q(
+  String id,
+  int answer, {
+  String section = "reading",
+  String topic = "t",
+}) => Question(
+  id: id,
+  track: "korea",
+  section: section,
+  topic: topic,
+  prompt: "p$id",
+  options: const ["a", "b", "c", "d"],
+  answerIndex: answer,
+  explanationMm: "e",
+);
 
 void main() {
   group("content parsing", () {
@@ -36,7 +39,7 @@ void main() {
             "answerIndex": 2,
             "explanationMm": "mm",
             "lessonUrl": "https://www.atuthin.com/",
-          }
+          },
         ],
         "vocab": [
           {
@@ -49,7 +52,7 @@ void main() {
             "exampleMm": "em",
             "level": "EPS",
             "chapter": "ch02",
-          }
+          },
         ],
         "mocks": [
           {
@@ -59,9 +62,12 @@ void main() {
             "format": "EPS-TOPIK",
             "durationMin": 50,
             "sections": [
-              {"name": "Reading", "questionIds": ["k1"]}
+              {
+                "name": "Reading",
+                "questionIds": ["k1"],
+              },
             ],
-          }
+          },
         ],
       });
       expect(pack.questions.single.isListening, isTrue);
@@ -112,8 +118,10 @@ void main() {
     final now = DateTime(2026, 12, 23);
     test("again resets to tomorrow", () {
       final s = srsReview(
-          SrsState(intervalDays: 30, reps: 5, due: now), Grade.again,
-          now: now);
+        SrsState(intervalDays: 30, reps: 5, due: now),
+        Grade.again,
+        now: now,
+      );
       expect(s.intervalDays, 1);
       expect(s.reps, 0);
       expect(s.due, DateTime(2026, 12, 24));
@@ -157,16 +165,22 @@ void main() {
     });
     test("practice/vocab free limits", () {
       expect(canUsePracticeItem(0, LicenceScope.none, "japan"), isTrue);
-      expect(canUsePracticeItem(kFreePracticePerTrack, LicenceScope.none, "japan"),
-          isFalse);
-      expect(canUseVocabItem(kFreeVocabPerTrack - 1, LicenceScope.none, "china"),
-          isTrue);
+      expect(
+        canUsePracticeItem(kFreePracticePerTrack, LicenceScope.none, "japan"),
+        isFalse,
+      );
+      expect(
+        canUseVocabItem(kFreeVocabPerTrack - 1, LicenceScope.none, "china"),
+        isTrue,
+      );
     });
-    test("placeholder key round-trips, bad key rejected", () {
-      expect(verifyLicenceKey(makePlaceholderKey(LicenceScope.bundle)),
-          LicenceScope.bundle);
-      expect(verifyLicenceKey("MLE1-BUNDLE-XXXX-0000"), isNull);
-      expect(verifyLicenceKey("hello"), isNull);
+    test("old placeholder keys are invalid under Ed25519 verifier", () {
+      final device = generateDeviceCode();
+      expect(
+        verifyLicenceKey("MLE1-BUNDLE-TEST-1234", deviceCode: device),
+        LicenceScope.none,
+      );
+      expect(verifyLicenceKey("hello", deviceCode: device), LicenceScope.none);
     });
   });
 
