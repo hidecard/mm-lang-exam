@@ -2,13 +2,49 @@ import "package:flutter/material.dart";
 
 import "src/design.dart";
 import "src/shell.dart";
+import "src/startup.dart";
 import "src/store.dart";
 
+/// Startup order is load-bearing (v0.3.0 black-screen fix, see
+/// src/startup.dart): binding FIRST, runApp immediately with a visible
+/// splash, and only then — after the first frame — construct AppState
+/// (which builds the flutter_tts service; its constructor touches a
+/// platform channel and throws if the binding does not exist yet) and
+/// load content, guarded with try/catch + timeout behind the splash.
+/// Any failure lands on an error screen with retry + diagnostics.
 void main() {
-  // runApp first, load async behind loading UI (never block first frame).
-  final state = AppState();
-  runApp(MmLangExamApp(state: state));
-  state.load();
+  WidgetsFlutterBinding.ensureInitialized();
+
+  AppState? state;
+  final controller = StartupController(
+    loader: (log) async {
+      log.stage("ဝန်ဆောင်မှုများ ပြင်ဆင်နေပါသည်… (services)");
+      state = AppState();
+      log.stage("သင်ခန်းစာများ ဖတ်နေပါသည်… (content)");
+      await state!.load(onStage: log.stage);
+      if (state!.packs.isEmpty) {
+        // Nothing usable loaded: error screen + retry beats an empty
+        // shell. Partial loads still open (home shows the loadError).
+        throw StateError(
+          "No content packs loaded. ${state!.loadError ?? ""}".trim(),
+        );
+      }
+      log.stage(
+        "ဖတ်ပြီးပါပြီ: packs=${state!.packs.length} "
+        "lessons=${state!.lessonPacks.length}",
+      );
+    },
+  );
+  installStartupErrorHandlers(controller);
+
+  runApp(
+    StartupRoot(
+      controller: controller,
+      readyBuilder: () => MmLangExamApp(state: state!),
+    ),
+  );
+  // Heavy work starts only after the splash has painted its first frame.
+  WidgetsBinding.instance.addPostFrameCallback((_) => controller.start());
 }
 
 class MmLangExamApp extends StatelessWidget {
