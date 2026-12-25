@@ -83,7 +83,7 @@ This app is **not official**. EPS-TOPIK, JLPT, JFT-Basic, IELTS, TOEIC, Duolingo
 
 ## Known TODOs (honest list)
 
-- **Licence verifier is a placeholder**: key format/checksum only (`MLE1-<SCOPE>-XXXX-XXXX`). Replace with real offline **Ed25519** verification (embedded public key + seller signing tool) before selling Pro. See `lib/src/logic.dart`.
+- **Licence**: real offline **Ed25519** verification, 1 device 1 key (`MMLANG-<TAG>-...`, `lib/src/licence.dart`); keys issued with the seller Admin app in `tools/admin_app/`. Old placeholder `MLE1-...` keys are invalid.
 - **Real-device voice QA owed**: on-device TTS voices (ko/ja/zh/en), recording and playback must be verified on a real phone (voice download flow, Xiaomi/HyperOS TTS settings path, Windows/macOS voices) before claiming audio quality.
 - Native-speaker/teacher review of all four languages + Burmese glosses is still owed before launch; template-generated question shapes repeat (prompts unique, answers validated). Mocks rotate from the practice pool, so questions can repeat across mocks (never inside one). English writing models are shorter than real tasks and say so.
 - AtuThin lesson links are shown as copyable text (the app has no internet permission and no url-launcher dependency, so it cannot open a browser itself).

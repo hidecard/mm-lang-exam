@@ -23,3 +23,7 @@ macos/flutter/ephemeral/
 # OS / editor
 .DS_Store
 .vscode/
+
+# Licence private seed — NEVER commit
+*licence-seed*
+private/
