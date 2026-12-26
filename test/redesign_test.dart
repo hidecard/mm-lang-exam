@@ -195,6 +195,12 @@ void main() {
     expect(tester.widget<FilledButton>(checkButton()).onPressed, isNotNull);
     await tester.tap(find.text("Check"));
     await tester.pump();
+    // PageScroll is lazy now: scroll the feedback into view.
+    await tester.scrollUntilVisible(
+      find.textContaining("ရှင်းချက် q1"),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.text("Correct"), findsWidgets);
     expect(find.textContaining("ရှင်းချက် q1"), findsOneWidget);
     await tester.tap(find.text("Continue"));
@@ -208,6 +214,11 @@ void main() {
     await tester.tap(find.text("Finish"));
     await tester.pump();
     expect(find.text("Session complete"), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.textContaining("Review mistakes (1)"),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.textContaining("Review mistakes (1)"), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
@@ -267,6 +278,11 @@ void main() {
     await tester.tap(find.text("Submit").last);
     await tester.pumpAndSettle();
     expect(find.text("2 / 2"), findsWidgets);
+    await tester.scrollUntilVisible(
+      find.text("Review answers"),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.text("Review answers"), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
