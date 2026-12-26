@@ -1,7 +1,7 @@
 name: mm_lang_exam_admin
-description: "Mm Lang Exam licence admin — issue 1-device-1-key Ed25519 keys offline (Korea/Japan/English/China 19,000 MMK, bundle 49,000 MMK)."
+description: "Mm Lang Exam licence admin — issue 1-device-1-key Ed25519 keys offline (Korea/Japan/English/China 25,000 MMK, bundle 69,000 MMK)."
 publish_to: "none"
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.9.2

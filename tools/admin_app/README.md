@@ -4,8 +4,8 @@ Smith's offline key-issuing app for Mm Lang Exam Pro. **1 device = 1 key**
 (Ed25519 signed, device-bound — same proven scheme as Mm Exam / Mm Code /
 Mm Shop).
 
-- Tracks: Korea / Japan / English / China — **19,000 MMK** each
-- ALL bundle — **49,000 MMK**
+- Tracks: Korea / Japan / English / China — **25,000 MMK** each
+- ALL bundle — **69,000 MMK**
 - Buyers send their in-app **Device code** to Smith on Telegram
   **@hidecard1**; Smith issues a key here and sends it back. The key only
   verifies on that device. Reinstalling the user app changes the Device
