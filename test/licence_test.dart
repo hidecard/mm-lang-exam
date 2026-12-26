@@ -211,13 +211,13 @@ void main() {
     });
 
     test('prices and buy contact', () {
-      expect(priceMmkForScope(LicenceScope.korea), 19000);
-      expect(priceMmkForScope(LicenceScope.china), 19000);
-      expect(priceMmkForScope(LicenceScope.bundle), 49000);
+      expect(priceMmkForScope(LicenceScope.korea), 25000);
+      expect(priceMmkForScope(LicenceScope.china), 25000);
+      expect(priceMmkForScope(LicenceScope.bundle), 69000);
       expect(priceMmkForScope(LicenceScope.none), 0);
       expect(kLicenceBuyTelegram, '@hidecard1');
       final msg = licenceBuyMessage(LicenceScope.bundle, deviceA);
-      expect(msg, contains('49000'));
+      expect(msg, contains('69000'));
       expect(msg, contains(deviceA));
     });
   });
