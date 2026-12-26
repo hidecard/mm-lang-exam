@@ -2,7 +2,7 @@
 
 **Korea EPS Basic + TOPIK 1–6 style + Japan JLPT N5–N1 & JFT-Basic style + English A1–C2 + IELTS/TOEIC/DET style + China HSK 3.0 (levels 1–6, 7–9) style** mock exams **and step-by-step lessons** for Myanmar learners — in one fully offline Flutter app (Android + Windows + macOS), with Burmese explanations on every question.
 
-> မြန်မာအကျဉ်း: ဘာသာ ၄ ခု (ကိုရီးယား EPS Basic + TOPIK 1–6 ပုံစံ၊ ဂျပန် JLPT N5–N1 + JFT-Basic ပုံစံ၊ အင်္ဂလိပ် A1–C2 + IELTS/TOEIC ပုံစံ၊ တရုတ် HSK 1–6, 7–9 ပုံစံ) အတွက် mock စာမေးပွဲ + အဆင့်ဆင့် သင်ခန်းစာ app ဖြစ်သည်။ လုံးဝ Offline၊ account မလို၊ ကြော်ငြာ မပါ၊ မေးခွန်းတိုင်း မြန်မာရှင်းချက် ပါသည်။ Free core ထာဝရ အခမဲ့၊ Pro ဘာသာတစ်ခု 19,000 MMK / ၄ ဘာသာ bundle 49,000 MMK (lifetime တစ်ခါဝယ်)။
+> မြန်မာအကျဉ်း: ဘာသာ ၄ ခု (ကိုရီးယား EPS Basic + TOPIK 1–6 ပုံစံ၊ ဂျပန် JLPT N5–N1 + JFT-Basic ပုံစံ၊ အင်္ဂလိပ် A1–C2 + IELTS/TOEIC ပုံစံ၊ တရုတ် HSK 1–6, 7–9 ပုံစံ) အတွက် mock စာမေးပွဲ + အဆင့်ဆင့် သင်ခန်းစာ app ဖြစ်သည်။ လုံးဝ Offline၊ account မလို၊ ကြော်ငြာ မပါ၊ မေးခွန်းတိုင်း မြန်မာရှင်းချက် ပါသည်။ Free core ထာဝရ အခမဲ့၊ Pro ဘာသာတစ်ခု 25,000 MMK / ၄ ဘာသာ bundle 69,000 MMK (lifetime တစ်ခါဝယ်)။
 
 ## Features
 
@@ -29,8 +29,8 @@
 | Tier | Price | Includes |
 |---|---|---|
 | Free core | Free forever | Per track: first 30 basic-level main lessons + first 20 skill lessons per skill (80) + 1 mock + practice first 10 per skill & level + vocab 30 |
-| Pro (one track) | **19,000 MMK** lifetime | Everything in that track, including all lessons |
-| Pro bundle | **49,000 MMK** lifetime | All 4 tracks |
+| Pro (one track) | **25,000 MMK** lifetime | Everything in that track, including all lessons |
+| Pro bundle | **69,000 MMK** lifetime | All 4 tracks |
 
 Licence activation is offline (key entry on the Pro/Licence screen).
 
@@ -60,7 +60,7 @@ Content is data, not code. Packs live in `assets/content/` and are listed in `as
 
 Lesson gating (v0.4.0): **first 30 main lessons of the basic level** (EPS Basic / N5 / A1 / HSK 1) and **first 20 skill lessons per skill** are free; the rest need Pro for that track (or the bundle). `unit` is the level label; `module` is invisible metadata, never shown. Practice free sample: first 10 questions per skill-section per level. Real lesson packs integrate by replacing/adding files under `assets/content/lessons/` and listing them in the manifest — no code change. (Note: `assets/content/lessons/` is listed separately in `pubspec.yaml` because a Flutter asset directory entry does not recurse into subdirectories.)
 
-The repo ships **own-written content** (v0.4.0): **4,053 lessons** (1,653 main/extras — Korea 450, Japan 405, English 408 incl. 48 IELTS/TOEIC extras, China 390 — plus 2,400 skill lessons, 150 per skill per track), **10,480 questions/prompts** (Korea 2,720, Japan 2,240, English 2,900, China 2,620 — every track has Listening, Speaking, Reading and Writing; speaking/writing are model-answer + rubric self-check, never AI-scored), **19,662 vocab/character entries**, and **119 mock sets**, all with Burmese explanations and 5-question checkpoints per lesson. Every question is original — never copied from textbooks or past papers. Native-speaker review is still owed before launch (see Known TODOs). Full outline: `../OUTLINE_FULL.md` in the workspace (generated from the four track outlines).
+The repo ships **own-written content** (v0.4.0): **4,023 lessons** (1,623 main/extras — Korea 450, Japan 375, English 408 incl. 48 IELTS/TOEIC extras, China 390 — plus 2,400 skill lessons, 150 per skill per track), **10,120 questions/prompts** (Korea 2,720, Japan 2,240, English 2,540, China 2,620 — every track has Listening, Speaking, Reading and Writing; speaking/writing are model-answer + rubric self-check, never AI-scored), **18,862 vocab/character entries**, and **117 mock sets**, all with Burmese explanations and 5-question checkpoints per lesson. Every question is original — never copied from textbooks or past papers. Native-speaker review is still owed before launch (see Known TODOs). Full outline: `../OUTLINE_FULL.md` in the workspace (generated from the four track outlines).
 
 ## Build
 
