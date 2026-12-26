@@ -42,7 +42,7 @@ void main() {
   });
 
   test(
-    "bundled totals: 4023 lessons, 10120 questions, 18862 vocab, 117 mocks",
+    "bundled totals: 4053 lessons, 10480 questions, 19662 vocab, 119 mocks",
     () {
       var lessons = 0, questions = 0, vocab = 0, mocks = 0;
       for (final track in tracks) {
@@ -82,10 +82,10 @@ void main() {
         );
       }
       // 1623 main/extras + 2400 skill lessons.
-      expect(lessons, 4023);
-      expect(questions, 10120);
-      expect(vocab, 18862);
-      expect(mocks, 117);
+      expect(lessons, 4053);
+      expect(questions, 10480);
+      expect(vocab, 19662);
+      expect(mocks, 119);
     },
   );
 
