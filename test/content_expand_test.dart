@@ -24,16 +24,16 @@ void main() {
   const questionCounts = {
     "korea": 2720,
     "japan": 2240,
-    "english": 2540,
+    "english": 2900,
     "china": 2620,
   };
   const vocabCounts = {
     "korea": 5000,
     "japan": 4300,
-    "english": 5000,
+    "english": 5500,
     "china": 4862,
   };
-  const mockCounts = {"korea": 27, "japan": 28, "english": 30, "china": 32};
+  const mockCounts = {"korea": 27, "japan": 28, "english": 32, "china": 32};
 
   test("manifest loads clean: every listed pack present", () {
     expect(state.loadError, isNull);
@@ -42,7 +42,7 @@ void main() {
   });
 
   test(
-    "bundled totals: 4053 lessons, 10480 questions, 20162 vocab, 119 mocks",
+    "bundled totals: 4053 lessons, 10480 questions, 19662 vocab, 119 mocks",
     () {
       var lessons = 0, questions = 0, vocab = 0, mocks = 0;
       for (final track in tracks) {
@@ -81,7 +81,7 @@ void main() {
           reason: "$track mocks",
         );
       }
-      // 1623 main/extras + 2400 skill lessons.
+      // 1653 main/extras + 2400 skill lessons.
       expect(lessons, 4053);
       expect(questions, 10480);
       expect(vocab, 19662);
