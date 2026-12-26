@@ -1,6 +1,6 @@
 /// Mm Lang Exam Licence Admin — Smith's offline key-issuing app.
-/// 1 device = 1 key. Tracks Korea/Japan/English/China 19,000 MMK each,
-/// ALL bundle 49,000 MMK. Seed stays in app-private storage only and is
+/// 1 device = 1 key. Tracks Korea/Japan/English/China 25,000 MMK each,
+/// ALL bundle 69,000 MMK. Seed stays in app-private storage only and is
 /// never in the repo; buyers contact Smith on Telegram @hidecard1.
 library;
 
