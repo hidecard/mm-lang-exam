@@ -86,8 +86,8 @@ void main() {
       );
     }
     // Prices the admin UI pre-fills.
-    expect(priceMmkForScope(LicenceScope.korea), 19000);
-    expect(priceMmkForScope(LicenceScope.bundle), 49000);
+    expect(priceMmkForScope(LicenceScope.korea), 25000);
+    expect(priceMmkForScope(LicenceScope.bundle), 69000);
   });
 
   test('seed hex parsing (paste/file content)', () {
@@ -122,7 +122,7 @@ void main() {
         serial: 'ABC12345',
         scope: 'ALL',
         deviceCode: 'K7XF-H5CO-KCUW-UIQP',
-        priceMmk: 49000,
+        priceMmk: 69000,
         buyer: 'A "B", Jr',
         note: 'KBZPay',
         key: 'MMLANG-ALL-ABC12345-XXXX-YYYY',
@@ -132,7 +132,7 @@ void main() {
         serial: 'KOR00001',
         scope: 'KOR',
         deviceCode: 'ABCD-EFGH-IJKL-MNOP',
-        priceMmk: 19000,
+        priceMmk: 25000,
         buyer: 'Mg Mg',
         note: '',
         key: 'MMLANG-KOR-KOR00001-XXXX-YYYY',
@@ -147,9 +147,9 @@ void main() {
     final parsed = parseSalesCsv(csv);
     expect(parsed, hasLength(2));
     expect(parsed[0].buyer, 'A "B", Jr');
-    expect(parsed[0].priceMmk, 49000);
+    expect(parsed[0].priceMmk, 69000);
     expect(parsed[1].scope, 'KOR');
-    expect(parsed[1].priceMmk, 19000);
+    expect(parsed[1].priceMmk, 25000);
     expect(parseSalesCsv(''), isEmpty);
   });
 
@@ -159,13 +159,13 @@ void main() {
       serial: 'ABC12345',
       scope: 'JPN',
       deviceCode: 'K7XF-H5CO-KCUW-UIQP',
-      priceMmk: 19000,
+      priceMmk: 25000,
       buyer: 'Buyer',
       note: 'note',
       key: 'MMLANG-JPN-...',
     );
     final restored = Sale.fromJson(sale.toJson());
-    expect(restored.priceMmk, 19000);
+    expect(restored.priceMmk, 25000);
     expect(restored.scope, 'JPN');
     expect(
       csvFilename(DateTime(2026, 12, 25)),
