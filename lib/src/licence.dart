@@ -14,7 +14,7 @@
 /// Telegram (@hidecard1), who issues a key bound to it; the key verifies
 /// only on that device.
 ///
-/// Prices: 19,000 MMK per track (korea/japan/english/china), 49,000 MMK
+/// Prices: 25,000 MMK per track (korea/japan/english/china), 69,000 MMK
 /// for the ALL bundle. Old placeholder keys (`MLE1-...` checksum format,
 /// none sold) no longer verify. An invalid / tampered / wrong-device key
 /// keeps the user on free core, data untouched.
@@ -39,8 +39,8 @@ enum LicenceScope { none, korea, japan, english, china, bundle }
 /// Track ids in display order.
 const kLicenceTracks = ['korea', 'japan', 'english', 'china'];
 
-const kPricePerTrackMmk = 19000;
-const kPriceBundleMmk = 49000;
+const kPricePerTrackMmk = 25000;
+const kPriceBundleMmk = 69000;
 
 /// Where buyers send their Device code to buy a key.
 const kLicenceBuyTelegram = '@hidecard1';

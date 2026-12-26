@@ -17,8 +17,8 @@ import "package:flutter/services.dart" show Clipboard, ClipboardData;
 import "logic.dart" show Skill;
 import "strings.dart";
 
-/// Keep in sync with pubspec.yaml `version:` (0.4.1+6).
-const String kAppVersion = "0.4.1";
+/// Keep in sync with pubspec.yaml `version:` (0.4.2+7).
+const String kAppVersion = "0.4.2";
 
 /// Breakpoints (logical px): <600 phone, 600-1024 tablet/small window,
 /// >1024 desktop.
@@ -1156,7 +1156,7 @@ class ProgressHeader extends StatelessWidget {
   }
 }
 
-/// Format MMK amounts from logic constants: 19000 -> "19,000 MMK".
+/// Format MMK amounts from logic constants: 25000 -> "25,000 MMK".
 String fmtMmk(int amount) {
   final raw = amount.toString();
   final buf = StringBuffer();
