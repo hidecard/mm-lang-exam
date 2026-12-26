@@ -20,7 +20,7 @@ void main() {
 
   const tracks = ["korea", "japan", "english", "china"];
   // main = level lessons (+ English IELTS/TOEIC extras), skill = 4 x 150.
-  const mainCounts = {"korea": 450, "japan": 375, "english": 408, "china": 390};
+  const mainCounts = {"korea": 450, "japan": 405, "english": 408, "china": 390};
   const questionCounts = {
     "korea": 2720,
     "japan": 2240,
@@ -100,7 +100,7 @@ void main() {
         "TOPIK 5",
         "TOPIK 6",
       ],
-      "japan": ["N5", "N4", "N3", "N2", "N1"],
+      "japan": ["N5", "N4", "N3", "N2", "N1", "JFT-Basic"],
       "english": ["A1", "A2", "B1", "B2", "C1", "C2", "IELTS/TOEIC"],
       "china": [
         "HSK 1",
@@ -250,7 +250,7 @@ void main() {
 
   test("free practice: first 10 per skill-section per level", () {
     // Exact free counts over all questions and over MCQ-only practice.
-    const freeAll = {"korea": 280, "japan": 220, "english": 220, "china": 260};
+    const freeAll = {"korea": 280, "japan": 220, "english": 280, "china": 260};
     const freeMcq = {"korea": 140, "japan": 120, "english": 100, "china": 200};
     for (final track in tracks) {
       final questions = state.questionsFor(track);
