@@ -25,8 +25,7 @@ void openLesson(
   Lesson lesson, {
   VoidCallback? onOpenLicence,
 }) {
-  final lessons = state.lessonsFor(lesson.track);
-  if (!canOpenLesson(lesson, lessons, state.licence)) {
+  if (!state.canOpen(lesson)) {
     if (onOpenLicence != null) {
       onOpenLicence();
     } else {
@@ -70,10 +69,10 @@ class LessonRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final s = state.s;
     final track = lesson.track;
-    final lessons = state.lessonsFor(track);
     final done = state.isLessonComplete(lesson.id);
-    final free = lessonIsFree(lesson, lessons);
-    final open = canOpenLesson(lesson, lessons, state.licence);
+    // Cached free-id set: no per-row track scan/sort while scrolling.
+    final free = state.isFreeLesson(lesson);
+    final open = free || state.unlocked(track);
     final best = state.checkpointBest[lesson.id];
     final palette = context.paletteFor(track);
     final scheme = Theme.of(context).colorScheme;
@@ -232,6 +231,8 @@ class LessonListScreen extends StatelessWidget {
         // item 0 = header, then one card per level (ladder).
         return ListView.builder(
           padding: const EdgeInsets.symmetric(vertical: 16),
+          cacheExtent: 900,
+          addAutomaticKeepAlives: false,
           itemCount: groups.length + 1,
           itemBuilder: (context, i) {
             return ContentColumn(
@@ -269,9 +270,7 @@ class LessonListScreen extends StatelessWidget {
   ) {
     final s = state.s;
     final palette = context.paletteFor(track);
-    final lessons = state.lessonsFor(track);
-    final nextOpen =
-        next == null || canOpenLesson(next, lessons, state.licence);
+    final nextOpen = next == null || state.canOpen(next);
     final skillTotal = state.skillLessonsFor(track).length;
     return Container(
       decoration: BoxDecoration(
@@ -368,10 +367,8 @@ class LessonListScreen extends StatelessWidget {
         .where((l) => state.isLessonComplete(l.id))
         .length;
     final total = group.lessons.length;
-    final lessons = state.lessonsFor(track);
-    final freeCount = group.lessons
-        .where((l) => lessonIsFree(l, lessons))
-        .length;
+    final freeIds = state.freeLessonIds(track);
+    final freeCount = group.lessons.where((l) => freeIds.contains(l.id)).length;
     return Card(
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(16),
@@ -515,6 +512,8 @@ class LevelLessonsScreen extends StatelessWidget {
                 .length;
             return ListView.builder(
               padding: const EdgeInsets.symmetric(vertical: 16),
+              cacheExtent: 900,
+              addAutomaticKeepAlives: false,
               itemCount: lessons.length + 1,
               itemBuilder: (context, i) {
                 return ContentColumn(
@@ -587,15 +586,17 @@ class SkillLessonsScreen extends StatelessWidget {
           builder: (context, _) {
             final lessons = state.skillLessonsFor(track, skill);
             final groups = groupLessonsByLevel(lessons);
-            // Flatten: [header?] + per level (header row + lesson rows).
-            final items = <Widget Function()>[
-              if (header != null) () => header!,
-              () => Padding(
+            final progress = state.skillLessonProgressFor(track, skill);
+            // Flatten once into data rows: [header?] + per level
+            // (level header + lesson rows). No per-build closures/indexOf.
+            final items = <Object?>[
+              if (header != null) header,
+              Padding(
                 padding: const EdgeInsets.only(bottom: 12),
                 child: Text(
                   s.t(
-                    "Skill သင်ခန်းစာ ${lessons.length} ခု · အခမဲ့ ပထမ $kFreeSkillLessonsPerSkill ခု · ပြီးပြီး ${state.skillLessonProgressFor(track, skill).done}/${lessons.length}",
-                    "${lessons.length} skill lessons · first $kFreeSkillLessonsPerSkill free · done ${state.skillLessonProgressFor(track, skill).done}/${lessons.length}",
+                    "Skill သင်ခန်းစာ ${lessons.length} ခု · အခမဲ့ ပထမ $kFreeSkillLessonsPerSkill ခု · ပြီးပြီး ${progress.done}/${lessons.length}",
+                    "${lessons.length} skill lessons · first $kFreeSkillLessonsPerSkill free · done ${progress.done}/${lessons.length}",
                   ),
                   style: TextStyle(
                     height: 1.55,
@@ -604,7 +605,7 @@ class SkillLessonsScreen extends StatelessWidget {
                 ),
               ),
               for (final group in groups) ...[
-                () => SectionHeader(
+                SectionHeader(
                   title: group.unit,
                   icon: skillIcon(skill),
                   trailing: Text(
@@ -615,13 +616,13 @@ class SkillLessonsScreen extends StatelessWidget {
                     ),
                   ),
                 ),
-                for (final lesson in group.lessons)
-                  () => LessonRow(
+                for (var j = 0; j < group.lessons.length; j++)
+                  LessonRow(
                     state: state,
-                    lesson: lesson,
-                    number: lesson.skillOrder > 0
-                        ? lesson.skillOrder
-                        : group.lessons.indexOf(lesson) + 1,
+                    lesson: group.lessons[j],
+                    number: group.lessons[j].skillOrder > 0
+                        ? group.lessons[j].skillOrder
+                        : j + 1,
                     onOpenLicence: onOpenLicence,
                   ),
               ],
@@ -637,11 +638,13 @@ class SkillLessonsScreen extends StatelessWidget {
             }
             return ListView.builder(
               padding: const EdgeInsets.symmetric(vertical: 16),
+              cacheExtent: 900,
+              addAutomaticKeepAlives: false,
               itemCount: items.length,
               itemBuilder: (context, i) => ContentColumn(
                 maxWidth: 960,
                 padding: const EdgeInsets.symmetric(horizontal: 16),
-                child: items[i](),
+                child: items[i] as Widget,
               ),
             );
           },
@@ -672,7 +675,9 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
   final Map<int, int> _answers = {};
   bool _checkpointRecorded = false;
   final _scroll = ScrollController();
-  double _readFraction = 0;
+  // ValueNotifier so scrolling rebuilds only the 3dp progress bar,
+  // not the whole lesson page (was setState per scroll tick = jank).
+  final _readFraction = ValueNotifier<double>(0);
   final _sectionKeys = <String, GlobalKey>{};
 
   Lesson get lesson => widget.lesson;
@@ -693,15 +698,14 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
       if (!_scroll.hasClients) return;
       final max = _scroll.position.maxScrollExtent;
       final f = max <= 0 ? 1.0 : (_scroll.offset / max).clamp(0.0, 1.0);
-      if ((f - _readFraction).abs() > 0.005 && mounted) {
-        setState(() => _readFraction = f);
-      }
+      if ((f - _readFraction.value).abs() > 0.005) _readFraction.value = f;
     });
   }
 
   @override
   void dispose() {
     _scroll.dispose();
+    _readFraction.dispose();
     super.dispose();
   }
 
@@ -735,21 +739,25 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
     });
   }
 
+  Lesson? _nextCache;
+  bool _nextResolved = false;
   Lesson? get _nextLesson {
-    final lessons = lessonSequence(
-      lesson,
-      widget.state.lessonsFor(lesson.track),
-    );
-    final i = lessons.indexWhere((l) => l.id == lesson.id);
-    if (i < 0 || i >= lessons.length - 1) return null;
-    return lessons[i + 1];
+    if (!_nextResolved) {
+      _nextResolved = true;
+      final lessons = lessonSequence(
+        lesson,
+        widget.state.lessonsFor(lesson.track),
+      );
+      final i = lessons.indexWhere((l) => l.id == lesson.id);
+      _nextCache = (i < 0 || i >= lessons.length - 1) ? null : lessons[i + 1];
+    }
+    return _nextCache;
   }
 
   void _openNext() {
     final next = _nextLesson;
     if (next == null) return;
-    final lessons = widget.state.lessonsFor(lesson.track);
-    if (!canOpenLesson(next, lessons, widget.state.licence)) {
+    if (!widget.state.canOpen(next)) {
       if (widget.onOpenLicence != null) {
         widget.onOpenLicence!();
       } else {
@@ -782,13 +790,7 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
         builder: (context, _) {
           final done = widget.state.isLessonComplete(lesson.id);
           final next = _nextLesson;
-          final nextOpen =
-              next == null ||
-              canOpenLesson(
-                next,
-                widget.state.lessonsFor(track),
-                widget.state.licence,
-              );
+          final nextOpen = next == null || widget.state.canOpen(next);
           return Scaffold(
             appBar: AppBar(
               title: Column(
@@ -819,9 +821,10 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
               ),
               bottom: PreferredSize(
                 preferredSize: const Size.fromHeight(3),
-                child: LinearProgressIndicator(
-                  value: _readFraction,
-                  minHeight: 3,
+                child: ValueListenableBuilder<double>(
+                  valueListenable: _readFraction,
+                  builder: (context, f, _) =>
+                      LinearProgressIndicator(value: f, minHeight: 3),
                 ),
               ),
             ),
@@ -1100,7 +1103,7 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
             ),
             if (section.bodyMm.isNotEmpty) ...[
               const SizedBox(height: 12),
-              SelectableText(
+              Text(
                 section.bodyMm,
                 style: const TextStyle(fontSize: 15.5, height: 1.7),
               ),
@@ -1147,7 +1150,7 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
                           ),
                         ),
                       if (example.meaningMm.isNotEmpty)
-                        SelectableText(
+                        Text(
                           example.meaningMm,
                           style: const TextStyle(height: 1.6),
                         ),
@@ -1266,12 +1269,12 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
     );
   }
 
+  String? _firstSpeaker;
   Widget _dialogueBubble(BuildContext context, DialogueLine line) {
-    final speakers = <String>[];
-    for (final l in lesson.dialogue) {
-      if (!speakers.contains(l.speaker)) speakers.add(l.speaker);
-    }
-    final isFirst = speakers.isEmpty || speakers.first == line.speaker;
+    _firstSpeaker ??= lesson.dialogue.isEmpty
+        ? ""
+        : lesson.dialogue.first.speaker;
+    final isFirst = _firstSpeaker!.isEmpty || _firstSpeaker == line.speaker;
     final palette = context.trackPalette;
     final scheme = Theme.of(context).colorScheme;
     final bubbleColor = isFirst ? palette.container : scheme.surfaceContainer;

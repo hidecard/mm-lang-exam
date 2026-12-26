@@ -17,8 +17,8 @@ import "package:flutter/services.dart" show Clipboard, ClipboardData;
 import "logic.dart" show Skill;
 import "strings.dart";
 
-/// Keep in sync with pubspec.yaml `version:` (0.4.0+5).
-const String kAppVersion = "0.4.0";
+/// Keep in sync with pubspec.yaml `version:` (0.4.1+6).
+const String kAppVersion = "0.4.1";
 
 /// Breakpoints (logical px): <600 phone, 600-1024 tablet/small window,
 /// >1024 desktop.
@@ -187,9 +187,18 @@ extension TrackThemeX on BuildContext {
       TrackPalette.of("korea", Theme.of(this).brightness);
 }
 
+final _themeCache = <String, ThemeData>{};
+
 /// Build the app theme. [track] re-themes the accent identity; neutral
-/// surfaces stay identical across tracks.
-ThemeData appTheme(Brightness brightness, {String track = "korea"}) {
+/// surfaces stay identical across tracks. Cached: ColorScheme.fromSeed is
+/// expensive and TrackScope rebuilds on every screen build.
+ThemeData appTheme(Brightness brightness, {String track = "korea"}) =>
+    _themeCache.putIfAbsent(
+      "$track-${brightness.name}",
+      () => _buildAppTheme(brightness, track: track),
+    );
+
+ThemeData _buildAppTheme(Brightness brightness, {String track = "korea"}) {
   final dark = brightness == Brightness.dark;
   final palette = TrackPalette.of(track, brightness);
   final base = ColorScheme.fromSeed(
@@ -423,19 +432,20 @@ class PageScroll extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ListView(
+    // Lazy per-child building: a lesson page has many heavy sections
+    // (cards, dialogue, checkpoint); building them all in one Column
+    // janked scrolling on phone. Each child is its own sliver item.
+    return ListView.builder(
       controller: controller,
       padding: const EdgeInsets.symmetric(vertical: 16),
-      children: [
-        ContentColumn(
-          maxWidth: maxWidth,
-          padding: const EdgeInsets.symmetric(horizontal: 16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: children,
-          ),
-        ),
-      ],
+      cacheExtent: 900,
+      addAutomaticKeepAlives: false,
+      itemCount: children.length,
+      itemBuilder: (context, i) => ContentColumn(
+        maxWidth: maxWidth,
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+        child: children[i],
+      ),
     );
   }
 }

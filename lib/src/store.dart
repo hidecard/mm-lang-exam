@@ -149,20 +149,54 @@ class AppState extends ChangeNotifier {
   bool unlocked(String track) => scopeUnlocks(licence, track);
 
   // --- content accessors ---------------------------------------------------
-  List<Question> questionsFor(String track) => [
-    for (final p in packs.where((p) => p.track == track)) ...p.questions,
-  ];
-  List<Vocab> vocabFor(String track) => [
-    for (final p in packs.where((p) => p.track == track)) ...p.vocab,
-  ];
-  List<MockExam> mocksFor(String track) => [
-    for (final p in packs.where((p) => p.track == track)) ...p.mocks,
-  ];
+  // Pack-derived lists cached by pack identity (reload invalidates):
+  // these were rebuilt (spread of thousands) on every widget build.
+  List<ContentPack>? _packCacheSource;
+  final Map<String, List<Question>> _questionCache = {};
+  final Map<String, List<Vocab>> _vocabCache = {};
+  final Map<String, List<MockExam>> _mockCache = {};
+  void _checkPackCache() {
+    if (!identical(_packCacheSource, packs)) {
+      _packCacheSource = packs;
+      _questionCache.clear();
+      _vocabCache.clear();
+      _mockCache.clear();
+    }
+  }
+
+  List<Question> questionsFor(String track) {
+    _checkPackCache();
+    return _questionCache.putIfAbsent(
+      track,
+      () => [
+        for (final p in packs.where((p) => p.track == track)) ...p.questions,
+      ],
+    );
+  }
+
+  List<Vocab> vocabFor(String track) {
+    _checkPackCache();
+    return _vocabCache.putIfAbsent(
+      track,
+      () => [for (final p in packs.where((p) => p.track == track)) ...p.vocab],
+    );
+  }
+
+  List<MockExam> mocksFor(String track) {
+    _checkPackCache();
+    return _mockCache.putIfAbsent(
+      track,
+      () => [for (final p in packs.where((p) => p.track == track)) ...p.mocks],
+    );
+  }
 
   // Sorted-lesson cache (1000+ lessons/track): keyed by pack identity so
   // a reload (new list instance) naturally invalidates it.
   List<LessonPack>? _lessonCacheSource;
   final Map<String, List<Lesson>> _lessonCache = {};
+  final Map<String, List<Lesson>> _mainLessonCache = {};
+  final Map<String, List<Lesson>> _skillLessonCache = {};
+  final Map<String, Set<String>> _freeLessonCache = {};
 
   /// All lessons for a track across lesson packs, in display order
   /// (main level ladder first, then the four skills).
@@ -171,6 +205,9 @@ class AppState extends ChangeNotifier {
     if (!identical(_lessonCacheSource, lessonPacks)) {
       _lessonCacheSource = lessonPacks;
       _lessonCache.clear();
+      _mainLessonCache.clear();
+      _skillLessonCache.clear();
+      _freeLessonCache.clear();
     }
     return _lessonCache.putIfAbsent(
       track,
@@ -182,13 +219,36 @@ class AppState extends ChangeNotifier {
     );
   }
 
-  /// Main level-ladder lessons only (no skill lessons).
-  List<Lesson> mainLessonsFor(String track) =>
-      sortedMainLessons(lessonsFor(track));
+  /// Main level-ladder lessons only (no skill lessons). Cached: this
+  /// re-filtered + re-sorted ~450 lessons on every call (per row build).
+  List<Lesson> mainLessonsFor(String track) => _mainLessonCache.putIfAbsent(
+    track,
+    () => sortedMainLessons(lessonsFor(track)),
+  );
 
   /// Skill lessons only, optionally for one skill (150 per skill/track).
   List<Lesson> skillLessonsFor(String track, [Skill? skill]) =>
-      sortedSkillLessons(lessonsFor(track), skill);
+      _skillLessonCache.putIfAbsent(
+        "$track-${skill?.name ?? "all"}",
+        () => sortedSkillLessons(lessonsFor(track), skill),
+      );
+
+  /// Free lesson ids for a track, computed once. lessonIsFree() scans +
+  /// sorts the whole track, and LessonRow called it for every row built
+  /// while scrolling — the main scroll-jank cause at 1000+ lessons/track.
+  Set<String> freeLessonIds(String track) => _freeLessonCache.putIfAbsent(
+    track,
+    () => {
+      for (final l in lessonsFor(track))
+        if (lessonIsFree(l, lessonsFor(track))) l.id,
+    },
+  );
+
+  bool isFreeLesson(Lesson lesson) =>
+      freeLessonIds(lesson.track).contains(lesson.id);
+
+  bool canOpen(Lesson lesson) =>
+      isFreeLesson(lesson) || scopeUnlocks(licence, lesson.track);
 
   bool isLessonComplete(String lessonId) => completedLessons.contains(lessonId);
 
@@ -206,8 +266,7 @@ class AppState extends ChangeNotifier {
   Lesson? nextLessonFor(String track) =>
       nextLesson(lessonsFor(track), completedLessons);
 
-  bool canOpenLessonInTrack(Lesson lesson) =>
-      canOpenLesson(lesson, lessonsFor(lesson.track), licence);
+  bool canOpenLessonInTrack(Lesson lesson) => canOpen(lesson);
 
   Question? questionById(String id) {
     for (final p in packs) {
