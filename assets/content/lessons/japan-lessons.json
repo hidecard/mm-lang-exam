@@ -1,7 +1,7 @@
 {
  "packId": "japan-lessons-v1",
  "track": "japan",
- "title": "Japan Lessons — JLPT N5-N1 (375 lessons)",
+ "title": "Japan Lessons — JLPT N5-N1 + JFT-Basic (405 lessons)",
  "lessons": [
   {
    "id": "jp-kana-hiragana-1",
@@ -81144,6 +81144,6456 @@
     "n1",
     "exam prep and mock",
     "試験当日のチェックリスト"
+   ]
+  },
+  {
+   "id": "jp-jft-l01",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M1: Kana & Greetings",
+   "order": 376,
+   "title": "Hiragana: Vowels and Basic Rows",
+   "titleMm": "ဟီရာဂါနာ သရနှင့် အခြေခံအတန်းများ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Hiragana: Vowels and Basic Rows» (ဟီရာဂါနာ သရနှင့် အခြေခံအတန်းများ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ဂျပန်အသံတိုင်းသည် သရ a i u e o တစ်ခုခုဖြင့် ဆုံးသည်။ あいうえお ကို အရင် အလွတ်ရအောင် လုပ်ပြီး かさたな အတန်းများကို တစ်တန်းချင်း ဖတ်ပါ။ し=shi၊ ち=chi၊ つ=tsu တို့မှာ အထူးသတိပြုရသော အသံများ ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "あさ",
+       "reading": "asa",
+       "meaningMm": "မနက်ခင်း"
+      },
+      {
+       "target": "かさ",
+       "reading": "kasa",
+       "meaningMm": "ထီး"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အက္ခရာကို မြင်လျှင် အသံကို ချက်ချင်း ပြောနိုင်အောင် နေ့တိုင်း ငါးမိနစ် အသံထွက် ဖတ်ပါ။ ရေးရာတွင် အစဉ်အတိုင်း (stroke order) ရေးလျှင် ပုံစံ မပျက်ပါ။ ん သည် တစ်ခုတည်းသော ဗျည်းသံ ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "さかな",
+       "reading": "sakana",
+       "meaningMm": "ငါး"
+      },
+      {
+       "target": "つき",
+       "reading": "tsuki",
+       "meaningMm": "လ"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "အောက်ပါ စကားလုံးများကို ဟီရာဂါနာဖြင့် ဖတ်ပြီး အဓိပ္ပာယ်နှင့် တွဲမှတ်ပါ။ ထို့နောက် စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပါ။",
+     "examples": [
+      {
+       "target": "ちか",
+       "reading": "chika",
+       "meaningMm": "မြေအောက်"
+      },
+      {
+       "target": "なまえ",
+       "reading": "namae",
+       "meaningMm": "အမည်"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "私",
+     "reading": "わたし",
+     "meaningMm": "ကျွန်တော်/ကျွန်မ"
+    },
+    {
+     "word": "名前",
+     "reading": "なまえ",
+     "meaningMm": "အမည်"
+    },
+    {
+     "word": "国",
+     "reading": "くに",
+     "meaningMm": "နိုင်ငံ"
+    },
+    {
+     "word": "家族",
+     "reading": "かぞく",
+     "meaningMm": "မိသားစု"
+    },
+    {
+     "word": "友達",
+     "reading": "ともだち",
+     "meaningMm": "သူငယ်ချင်း"
+    },
+    {
+     "word": "先生",
+     "reading": "せんせい",
+     "meaningMm": "ဆရာ/ဆရာမ"
+    },
+    {
+     "word": "学生",
+     "reading": "がくせい",
+     "meaningMm": "ကျောင်းသား"
+    },
+    {
+     "word": "今日",
+     "reading": "きょう",
+     "meaningMm": "ယနေ့"
+    },
+    {
+     "word": "明日",
+     "reading": "あした",
+     "meaningMm": "မနက်ဖြန်"
+    },
+    {
+     "word": "朝",
+     "reading": "あさ",
+     "meaningMm": "မနက်ခင်း"
+    },
+    {
+     "word": "家",
+     "reading": "いえ",
+     "meaningMm": "အိမ်"
+    },
+    {
+     "word": "本",
+     "reading": "ほん",
+     "meaningMm": "စာအုပ်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "おはようございます。",
+     "reading": "ohayou gozaimasu.",
+     "meaningMm": "မင်္ဂလာပါ (မနက်ခင်း)။"
+    },
+    {
+     "speaker": "B",
+     "target": "おはようございます。あさごはんを たべましたか。",
+     "reading": "ohayou gozaimasu. asagohan o tabemashita ka.",
+     "meaningMm": "မင်္ဂလာပါ။ မနက်စာ စားပြီးပြီလား။"
+    },
+    {
+     "speaker": "A",
+     "target": "はい、たべました。さかなと ごはんです。",
+     "reading": "hai, tabemashita. sakana to gohan desu.",
+     "meaningMm": "ဟုတ်ကဲ့ စားပြီးပါပြီ။ ငါးနှင့် ထမင်း ဖြစ်သည်။"
+    },
+    {
+     "speaker": "B",
+     "target": "いいですね。きょうも がんばりましょう。",
+     "reading": "ii desu ne. kyou mo ganbarimashou.",
+     "meaningMm": "ကောင်းပါတယ်။ ယနေ့လည်း ကြိုးစားကြစို့။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "し ၏ အသံထွက်မှာ အဘယ်နည်း။",
+     "options": [
+      "si",
+      "shi",
+      "chi",
+      "tsu"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "し သည် shi ဟု ဖတ်ရသည်။"
+    },
+    {
+     "prompt": "「さかな」(sakana) ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "ထီး",
+      "လ",
+      "ငါး",
+      "မနက်ခင်း"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "さかな သည် ငါး ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「私」の意味として正しいものはどれですか。(«私» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ကျွန်တော်/ကျွန်မ",
+      "မိသားစု",
+      "ကျောင်းသား",
+      "မနက်ခင်း"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「私」(わたし) သည် «ကျွန်တော်/ကျွန်မ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「名前」の読み方として正しいものはどれですか。(«名前» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "ともだち",
+      "なまえ",
+      "きょう",
+      "いえ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「名前」ကို «なまえ» ဟု ဖတ်ပြီး «အမည်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「国」の意味として正しいものはどれですか。(«国» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ဆရာ/ဆရာမ",
+      "မနက်ဖြန်",
+      "နိုင်ငံ",
+      "စာအုပ်"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「国」(くに) သည် «နိုင်ငံ» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "kana & greetings"
+   ]
+  },
+  {
+   "id": "jp-jft-l02",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M1: Kana & Greetings",
+   "order": 377,
+   "title": "Katakana: Foreign Words at Work and in Town",
+   "titleMm": "ကာတာကာနာ — အလုပ်နှင့် မြို့ထဲက နိုင်ငံခြားစကားလုံးများ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Katakana: Foreign Words at Work and in Town» (ကာတာကာနာ — အလုပ်နှင့် မြို့ထဲက နိုင်ငံခြားစကားလုံးများ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ကာတာကာနာကို နိုင်ငံခြားမှ လာသော စကားလုံးများအတွက် သုံးသည်။ コンビニ (convenience store)၊ バス (bus)၊ ホテル (hotel) စသည်တို့ကို ဆိုင်းဘုတ်များတွင် တွေ့ရမည်။ အသံရှည်ကို ー ဖြင့် ပြသည်။",
+     "examples": [
+      {
+       "target": "バス",
+       "reading": "basu",
+       "meaningMm": "ဘတ်စ်ကား"
+      },
+      {
+       "target": "ホテル",
+       "reading": "hoteru",
+       "meaningMm": "ဟိုတယ်"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အလုပ်ခွင်တွင် カタカナ စကားလုံးများ (ヘルメット၊ エアコン) များစွာ ရှိသည်။ အင်္ဂလိပ်အသံနှင့် အနည်းငယ် ကွာနိုင်သောကြောင့် ဂျပန်အသံထွက်အတိုင်း မှတ်ပါ။ ကိုယ့်အမည်ကိုလည်း ကာတာကာနာဖြင့် ရေးတတ်အောင် လေ့ကျင့်ပါ။",
+     "examples": [
+      {
+       "target": "コンビニ",
+       "reading": "konbini",
+       "meaningMm": "အဆင်ပြေဆိုင်"
+      },
+      {
+       "target": "エアコン",
+       "reading": "eakon",
+       "meaningMm": "အဲကွန်း"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "အောက်ပါ ကာတာကာနာ စကားလုံးများကို ဖတ်ပြီး မူရင်းအင်္ဂလိပ်စကားလုံးနှင့် တွဲကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "ヘルメット",
+       "reading": "herumetto",
+       "meaningMm": "လုံခြုံရေးဦးထုပ်"
+      },
+      {
+       "target": "コーヒー",
+       "reading": "koohii",
+       "meaningMm": "ကော်ဖီ"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "バス",
+     "reading": "バス",
+     "meaningMm": "ဘတ်စ်ကား"
+    },
+    {
+     "word": "コンビニ",
+     "reading": "コンビニ",
+     "meaningMm": "အဆင်ပြေဆိုင်"
+    },
+    {
+     "word": "エアコン",
+     "reading": "エアコン",
+     "meaningMm": "အဲကွန်း"
+    },
+    {
+     "word": "ヘルメット",
+     "reading": "ヘルメット",
+     "meaningMm": "လုံခြုံရေးဦးထုပ်"
+    },
+    {
+     "word": "コーヒー",
+     "reading": "コーヒー",
+     "meaningMm": "ကော်ဖီ"
+    },
+    {
+     "word": "ミャンマー",
+     "reading": "ミャンマー",
+     "meaningMm": "မြန်မာ"
+    },
+    {
+     "word": "日本",
+     "reading": "にほん",
+     "meaningMm": "ဂျပန်"
+    },
+    {
+     "word": "携帯",
+     "reading": "けいたい",
+     "meaningMm": "လက်ကိုင်ဖုန်း"
+    },
+    {
+     "word": "トイレ",
+     "reading": "トイレ",
+     "meaningMm": "အိမ်သာ"
+    },
+    {
+     "word": "レシート",
+     "reading": "レシート",
+     "meaningMm": "ပြေစာ"
+    },
+    {
+     "word": "メニュー",
+     "reading": "メニュー",
+     "meaningMm": "စားသောက်စာရင်း"
+    },
+    {
+     "word": "パスポート",
+     "reading": "パスポート",
+     "meaningMm": "ပတ်စ်ပို့"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "すみません、コンビニは どこですか。",
+     "reading": "sumimasen, konbini wa doko desu ka.",
+     "meaningMm": "ခွင့်လွှတ်ပါ၊ အဆင်ပြေဆိုင်က ဘယ်မှာလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "あそこです。バスていの となりです。",
+     "reading": "asoko desu. basutei no tonari desu.",
+     "meaningMm": "ဟိုမှာပါ။ ဘတ်စ်ကားမှတ်တိုင်ဘေးတွင် ဖြစ်သည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "ありがとうございます。",
+     "reading": "arigatou gozaimasu.",
+     "meaningMm": "ကျေးဇူးတင်ပါတယ်။"
+    },
+    {
+     "speaker": "B",
+     "target": "どういたしまして。",
+     "reading": "dou itashimashite.",
+     "meaningMm": "ရပါတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「コンビニ」သည် မည်သည့်ဆိုင်မျိုး ဖြစ်သနည်း။",
+     "options": [
+      "ဘဏ်",
+      "အဆင်ပြေဆိုင်",
+      "ဆေးရုံ",
+      "စာကြည့်တိုက်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "コンビニ သည် convenience store ဖြစ်သည်။"
+    },
+    {
+     "prompt": "ကာတာကာနာကို အဓိကအားဖြင့် မည်သည့်စကားလုံးများအတွက် သုံးသနည်း။",
+     "options": [
+      "ရှေးဂျပန်စကားလုံး",
+      "နိုင်ငံခြားမှ လာသော စကားလုံး",
+      "ကိန်းဂဏန်း",
+      "နေ့ရက်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "နိုင်ငံခြားစကားလုံးများအတွက် ကာတာကာနာ သုံးသည်။"
+    },
+    {
+     "prompt": "「バス」の意味として正しいものはどれですか。(«バス» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "လုံခြုံရေးဦးထုပ်",
+      "ဘတ်စ်ကား",
+      "ဂျပန်",
+      "ပြေစာ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「バス」(バス) သည် «ဘတ်စ်ကား» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「コンビニ」の読み方として正しいものはどれですか。(«コンビニ» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "コーヒー",
+      "けいたい",
+      "コンビニ",
+      "メニュー"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「コンビニ」ကို «コンビニ» ဟု ဖတ်ပြီး «အဆင်ပြေဆိုင်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「エアコン」の意味として正しいものはどれですか。(«エアコン» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "မြန်မာ",
+      "အိမ်သာ",
+      "ပတ်စ်ပို့",
+      "အဲကွန်း"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「エアコン」(エアコン) သည် «အဲကွန်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "kana & greetings"
+   ]
+  },
+  {
+   "id": "jp-jft-l03",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M1: Kana & Greetings",
+   "order": 378,
+   "title": "Greetings and Self-Introduction",
+   "titleMm": "နှုတ်ဆက်ခြင်းနှင့် ကိုယ့်ကိုယ်ကို မိတ်ဆက်ခြင်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Greetings and Self-Introduction» (နှုတ်ဆက်ခြင်းနှင့် ကိုယ့်ကိုယ်ကို မိတ်ဆက်ခြင်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "はじめまして ဖြင့် စတင်ပြီး အမည်၊ နိုင်ငံ၊ အလုပ်ကို ပြောပါ။ 「ミャンマーから来ました」(မြန်မာက လာပါတယ်) နှင့် 「よろしくお願いします」ဖြင့် အဆုံးသတ်ခြင်းက ယဉ်ကျေးသော ပုံစံ ဖြစ်သည်။",
+     "examples": [
+      {
+       "target": "はじめまして。",
+       "reading": "hajimemashite.",
+       "meaningMm": "တွေ့ရတာ ဝမ်းသာပါတယ်။"
+      },
+      {
+       "target": "ミャンマーから来ました。",
+       "reading": "Myanmaa kara kimashita.",
+       "meaningMm": "မြန်မာက လာပါတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အလုပ်ခွင်တွင် မနက် おはようございます၊ အလုပ်ပြီးလျှင် お疲れさまでした ဟု နှုတ်ဆက်ရသည်။ လူကြီးနှင့် စကားပြောလျှင် です/ます ပုံစံကို သုံးပါ။",
+     "examples": [
+      {
+       "target": "工場で働いています。",
+       "reading": "koujou de hataraite imasu.",
+       "meaningMm": "စက်ရုံတွင် အလုပ်လုပ်နေသည်။"
+      },
+      {
+       "target": "よろしくお願いします。",
+       "reading": "yoroshiku onegai shimasu.",
+       "meaningMm": "ကျေးဇူးပြု၍ စောင့်ရှောက်ပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကိုယ့်အမည်၊ နိုင်ငံ၊ အလုပ်ကို ထည့်၍ မိတ်ဆက်စကား သုံးကြောင်း အသံထွက် ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "お名前は何ですか。",
+       "reading": "onamae wa nan desu ka.",
+       "meaningMm": "အမည်က ဘာလဲ။"
+      },
+      {
+       "target": "お疲れさまでした。",
+       "reading": "otsukaresama deshita.",
+       "meaningMm": "ပင်ပန်းသွားပါပြီ (အလုပ်ပြီးနှုတ်ဆက်)။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "おはようございます",
+     "reading": "おはようございます",
+     "meaningMm": "မင်္ဂလာပါ (မနက်ခင်း)"
+    },
+    {
+     "word": "こんにちは",
+     "reading": "こんにちは",
+     "meaningMm": "မင်္ဂလာပါ (နေ့ခင်း)"
+    },
+    {
+     "word": "ありがとうございます",
+     "reading": "ありがとうございます",
+     "meaningMm": "ကျေးဇူးတင်ပါတယ်"
+    },
+    {
+     "word": "すみません",
+     "reading": "すみません",
+     "meaningMm": "ခွင့်လွှတ်ပါ/တောင်းပန်ပါတယ်"
+    },
+    {
+     "word": "お願いします",
+     "reading": "おねがいします",
+     "meaningMm": "ကျေးဇူးပြု၍"
+    },
+    {
+     "word": "はじめまして",
+     "reading": "はじめまして",
+     "meaningMm": "တွေ့ရတာ ဝမ်းသာပါတယ်"
+    },
+    {
+     "word": "よろしく",
+     "reading": "よろしく",
+     "meaningMm": "ကျေးဇူးပြု၍ စောင့်ရှောက်ပေးပါ"
+    },
+    {
+     "word": "名前",
+     "reading": "なまえ",
+     "meaningMm": "အမည်"
+    },
+    {
+     "word": "国",
+     "reading": "くに",
+     "meaningMm": "နိုင်ငံ"
+    },
+    {
+     "word": "会社員",
+     "reading": "かいしゃいん",
+     "meaningMm": "ကုမ္ပဏီဝန်ထမ်း"
+    },
+    {
+     "word": "みなさん",
+     "reading": "みなさん",
+     "meaningMm": "အားလုံး"
+    },
+    {
+     "word": "誰",
+     "reading": "だれ",
+     "meaningMm": "ဘယ်သူ"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "はじめまして。アウンです。ミャンマーから来ました。",
+     "reading": "hajimemashite. Aun desu. Myanmaa kara kimashita.",
+     "meaningMm": "တွေ့ရတာ ဝမ်းသာပါတယ်။ အောင်ပါ။ မြန်မာက လာပါတယ်။"
+    },
+    {
+     "speaker": "B",
+     "target": "はじめまして。田中です。よろしくお願いします。",
+     "reading": "hajimemashite. Tanaka desu. yoroshiku onegai shimasu.",
+     "meaningMm": "တွေ့ရတာ ဝမ်းသာပါတယ်။ Tanaka ပါ။ ကျေးဇူးပြု၍ စောင့်ရှောက်ပေးပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "工場で働きます。日本語を勉強しています。",
+     "reading": "koujou de hatarakimasu. nihongo o benkyou shite imasu.",
+     "meaningMm": "စက်ရုံတွင် အလုပ်လုပ်ပါမည်။ ဂျပန်စာ လေ့လာနေပါတယ်။"
+    },
+    {
+     "speaker": "B",
+     "target": "頑張ってくださいね。",
+     "reading": "ganbatte kudasai ne.",
+     "meaningMm": "ကြိုးစားပါနော်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "ပထမဆုံး တွေ့သောအခါ မည်သည့်စကားဖြင့် စတင်သနည်း။",
+     "options": [
+      "こんばんは",
+      "はじめまして",
+      "さようなら",
+      "おやすみなさい"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "ပထမတွေ့ဆုံမှုတွင် はじめまして ဟု ပြောသည်။"
+    },
+    {
+     "prompt": "「ミャンマーから来ました」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "မြန်မာသို့ သွားမည်",
+      "မြန်မာက လာပါတယ်",
+      "မြန်မာတွင် နေသည်",
+      "မြန်မာစာ သင်သည်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "から သည် 'မှ' ဖြစ်ပြီး 来ました သည် 'လာခဲ့သည်' ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「おはようございます」の意味として正しいものはどれですか。(«おはようございます» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ခွင့်လွှတ်ပါ/တောင်းပန်ပါတယ်",
+      "ကျေးဇူးပြု၍ စောင့်ရှောက်ပေးပါ",
+      "မင်္ဂလာပါ (မနက်ခင်း)",
+      "ကုမ္ပဏီဝန်ထမ်း"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「おはようございます」(おはようございます) သည် «မင်္ဂလာပါ (မနက်ခင်း)» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「こんにちは」の読み方として正しいものはどれですか。(«こんにちは» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "おねがいします",
+      "なまえ",
+      "みなさん",
+      "こんにちは"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「こんにちは」ကို «こんにちは» ဟု ဖတ်ပြီး «မင်္ဂလာပါ (နေ့ခင်း)» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「ありがとうございます」の意味として正しいものはどれですか。(«ありがとうございます» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ကျေးဇူးတင်ပါတယ်",
+      "တွေ့ရတာ ဝမ်းသာပါတယ်",
+      "နိုင်ငံ",
+      "ဘယ်သူ"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「ありがとうございます」(ありがとうございます) သည် «ကျေးဇူးတင်ပါတယ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "kana & greetings"
+   ]
+  },
+  {
+   "id": "jp-jft-l04",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M1: Kana & Greetings",
+   "order": 379,
+   "title": "Numbers, Time and Prices",
+   "titleMm": "ကိန်းဂဏန်း၊ အချိန်နှင့် ဈေးနှုန်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Numbers, Time and Prices» (ကိန်းဂဏန်း၊ အချိန်နှင့် ဈေးနှုန်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "အချိန်ပြောရာတွင် 〜時 (နာရီ)၊ 〜分 (မိနစ်) သုံးသည်။ 4時=よじ、7時=しちじ、9時=くじ တို့မှာ အထူးအသံထွက်များ ဖြစ်သည်။ ဈေးနှုန်းကို 〜円 ဖြင့် ပြောပြီး いくらですか ဟု မေးသည်။",
+     "examples": [
+      {
+       "target": "今、何時ですか。",
+       "reading": "ima, nanji desu ka.",
+       "meaningMm": "ယခု ဘယ်နှစ်နာရီ ရှိပြီလဲ။"
+      },
+      {
+       "target": "7時半に起きます。",
+       "reading": "shichiji han ni okimasu.",
+       "meaningMm": "ခုနစ်နာရီခွဲတွင် ထသည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ဖုန်းနံပါတ်နှင့် ဈေးနှုန်းကို တစ်လုံးချင်း ရှင်းရှင်း ပြောပါ။ 300=さんびゃく、600=ろっぴゃく、800=はっぴゃく စသော ပြောင်းလဲမှုများကို သတိပြုပါ။",
+     "examples": [
+      {
+       "target": "全部で1000円です。",
+       "reading": "zenbu de sen en desu.",
+       "meaningMm": "အားလုံး ယန်း ၁၀၀၀ ဖြစ်သည်။"
+      },
+      {
+       "target": "値段はいくらですか。",
+       "reading": "nedan wa ikura desu ka.",
+       "meaningMm": "ဈေးနှုန်း ဘယ်လောက်လဲ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကိုယ့်ဖုန်းနံပါတ်နှင့် ယနေ့ အလုပ်စချိန်ကို ဂျပန်လို ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "5分待ってください。",
+       "reading": "gofun matte kudasai.",
+       "meaningMm": "ငါးမိနစ် စောင့်ပါ။"
+      },
+      {
+       "target": "午前9時に始まります。",
+       "reading": "gozen kuji ni hajimarimasu.",
+       "meaningMm": "မနက် ကိုးနာရီတွင် စသည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "今日",
+     "reading": "きょう",
+     "meaningMm": "ယနေ့"
+    },
+    {
+     "word": "明日",
+     "reading": "あした",
+     "meaningMm": "မနက်ဖြန်"
+    },
+    {
+     "word": "昨日",
+     "reading": "きのう",
+     "meaningMm": "မနေ့က"
+    },
+    {
+     "word": "今",
+     "reading": "いま",
+     "meaningMm": "ယခု"
+    },
+    {
+     "word": "午前",
+     "reading": "ごぜん",
+     "meaningMm": "မွန်းမတည့်မီ"
+    },
+    {
+     "word": "午後",
+     "reading": "ごご",
+     "meaningMm": "မွန်းလွဲပိုင်း"
+    },
+    {
+     "word": "時間",
+     "reading": "じかん",
+     "meaningMm": "အချိန်"
+    },
+    {
+     "word": "分",
+     "reading": "ふん",
+     "meaningMm": "မိနစ်"
+    },
+    {
+     "word": "半",
+     "reading": "はん",
+     "meaningMm": "တစ်ဝက်"
+    },
+    {
+     "word": "値段",
+     "reading": "ねだん",
+     "meaningMm": "ဈေးနှုန်း"
+    },
+    {
+     "word": "円",
+     "reading": "えん",
+     "meaningMm": "ယန်း"
+    },
+    {
+     "word": "番号",
+     "reading": "ばんごう",
+     "meaningMm": "နံပါတ်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "すみません、今何時ですか。",
+     "reading": "sumimasen, ima nanji desu ka.",
+     "meaningMm": "ခွင့်လွှတ်ပါ၊ ယခု ဘယ်နှစ်နာရီ ရှိပြီလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "8時15分です。",
+     "reading": "hachiji juugofun desu.",
+     "meaningMm": "ရှစ်နာရီ ဆယ့်ငါးမိနစ် ဖြစ်သည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "仕事は9時からですね。",
+     "reading": "shigoto wa kuji kara desu ne.",
+     "meaningMm": "အလုပ်က ကိုးနာရီမှ စတယ်နော်။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、そうです。",
+     "reading": "hai, sou desu.",
+     "meaningMm": "ဟုတ်ကဲ့၊ ဟုတ်ပါတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "9時 ၏ အသံထွက်မှာ အဘယ်နည်း။",
+     "options": [
+      "きゅうじ",
+      "くじ",
+      "ここのじ",
+      "きゅじ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "9時 သည် くじ ဟု ဖတ်ရသည်။"
+    },
+    {
+     "prompt": "「全部で1000円です」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "တစ်ခု ယန်း ၁၀၀၀",
+      "အားလုံး ယန်း ၁၀၀၀",
+      "ယန်း ၁၀၀၀ လျှော့ပေးသည်",
+      "ယန်း ၁၀၀၀ ကျန်သည်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "全部で သည် 'အားလုံး' ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「今日」の意味として正しいものはどれですか。(«今日» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ယခု",
+      "အချိန်",
+      "ဈေးနှုန်း",
+      "ယနေ့"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「今日」(きょう) သည် «ယနေ့» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「明日」の読み方として正しいものはどれですか。(«明日» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "あした",
+      "ごぜん",
+      "ふん",
+      "えん"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「明日」ကို «あした» ဟု ဖတ်ပြီး «မနက်ဖြန်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「昨日」の意味として正しいものはどれですか。(«昨日» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "မွန်းလွဲပိုင်း",
+      "မနေ့က",
+      "တစ်ဝက်",
+      "နံပါတ်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「昨日」(きのう) သည် «မနေ့က» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "kana & greetings"
+   ]
+  },
+  {
+   "id": "jp-jft-l05",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M1: Kana & Greetings",
+   "order": 380,
+   "title": "Days, Dates and Schedules",
+   "titleMm": "နေ့ရက်၊ ရက်စွဲနှင့် အစီအစဉ်",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Days, Dates and Schedules» (နေ့ရက်၊ ရက်စွဲနှင့် အစီအစဉ်) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "နေ့ရက်များကို 月火水木金土日 ဖြင့် မှတ်ပါ။ ရက်စွဲတွင် 〜月〜日 သုံးပြီး 1日=ついたち、2日=ふつか、3日=みっか စသော အထူးဖတ်ပုံများ ရှိသည်။ အစီအစဉ်ပြောရာတွင် 〜に အချိန်ပြပုဒ် ထည့်သည်။",
+     "examples": [
+      {
+       "target": "月曜日は仕事です。",
+       "reading": "getsuyoubi wa shigoto desu.",
+       "meaningMm": "တနင်္လာနေ့က အလုပ်နေ့ ဖြစ်သည်။"
+      },
+      {
+       "target": "明日は休みです。",
+       "reading": "ashita wa yasumi desu.",
+       "meaningMm": "မနက်ဖြန် နားရက် ဖြစ်သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အလုပ်အလှည့်ဇယား (シフト) ကို ဖတ်ရာတွင် နေ့ရက်နှင့် အချိန်ကို အရင် စစ်ပါ။ 休み (နားရက်) နှင့် 残業 (အချိန်ပို) စကားလုံးများကို အထူးမှတ်ပါ။",
+     "examples": [
+      {
+       "target": "会議は3時からです。",
+       "reading": "kaigi wa sanji kara desu.",
+       "meaningMm": "အစည်းအဝေးက သုံးနာရီမှ စသည်။"
+      },
+      {
+       "target": "来週、病院へ行きます。",
+       "reading": "raishuu, byouin e ikimasu.",
+       "meaningMm": "နောက်အပတ် ဆေးရုံသို့ သွားမည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "လာမည့်အပတ် ကိုယ့်အလုပ်ဇယားကို ဂျပန်လို ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "誕生日は5月です。",
+       "reading": "tanjoubi wa gogatsu desu.",
+       "meaningMm": "မွေးနေ့က မေလတွင် ဖြစ်သည်။"
+      },
+      {
+       "target": "毎日日本語を勉強します。",
+       "reading": "mainichi nihongo o benkyou shimasu.",
+       "meaningMm": "နေ့တိုင်း ဂျပန်စာ လေ့လာသည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "毎日",
+     "reading": "まいにち",
+     "meaningMm": "နေ့တိုင်း"
+    },
+    {
+     "word": "週",
+     "reading": "しゅう",
+     "meaningMm": "ရက်သတ္တပတ်"
+    },
+    {
+     "word": "月曜日",
+     "reading": "げつようび",
+     "meaningMm": "တနင်္လာနေ့"
+    },
+    {
+     "word": "火曜日",
+     "reading": "かようび",
+     "meaningMm": "အင်္ဂါနေ့"
+    },
+    {
+     "word": "水曜日",
+     "reading": "すいようび",
+     "meaningMm": "ဗုဒ္ဓဟူးနေ့"
+    },
+    {
+     "word": "木曜日",
+     "reading": "もくようび",
+     "meaningMm": "ကြာသပတေးနေ့"
+    },
+    {
+     "word": "金曜日",
+     "reading": "きんようび",
+     "meaningMm": "သောကြာနေ့"
+    },
+    {
+     "word": "土曜日",
+     "reading": "どようび",
+     "meaningMm": "စနေနေ့"
+    },
+    {
+     "word": "日曜日",
+     "reading": "にちようび",
+     "meaningMm": "တနင်္ဂနွေနေ့"
+    },
+    {
+     "word": "今年",
+     "reading": "ことし",
+     "meaningMm": "ယခုနှစ်"
+    },
+    {
+     "word": "誕生日",
+     "reading": "たんじょうび",
+     "meaningMm": "မွေးနေ့"
+    },
+    {
+     "word": "休み",
+     "reading": "やすみ",
+     "meaningMm": "နားရက်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "日曜日は休みですか。",
+     "reading": "nichiyoubi wa yasumi desu ka.",
+     "meaningMm": "တနင်္ဂနွေနေ့က နားရက်လား။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、休みです。家族に電話します。",
+     "reading": "hai, yasumi desu. kazoku ni denwa shimasu.",
+     "meaningMm": "ဟုတ်ကဲ့ နားရက်ပါ။ မိသားစုထံ ဖုန်းဆက်မည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "月曜日は残業がありますか。",
+     "reading": "getsuyoubi wa zangyou ga arimasu ka.",
+     "meaningMm": "တနင်္လာနေ့တွင် အချိန်ပို ရှိပါသလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "いいえ、ありません。",
+     "reading": "iie, arimasen.",
+     "meaningMm": "မဟုတ်ပါ၊ မရှိပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「来週」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "ပြီးခဲ့သောအပတ်",
+      "နောက်အပတ်",
+      "ယခုအပတ်",
+      "နေ့တိုင်း"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "来週 သည် နောက်အပတ် ဖြစ်သည်။"
+    },
+    {
+     "prompt": "အစည်းအဝေး သုံးနာရီမှ စသည်ကို မည်သို့ ပြောသနည်း။",
+     "options": [
+      "会議は3時までです",
+      "会議は3時からです",
+      "会議は3時です",
+      "会議は3時にです"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "から သည် 'မှ စတင်' ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「毎日」の意味として正しいものはどれですか。(«毎日» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "နေ့တိုင်း",
+      "အင်္ဂါနေ့",
+      "သောကြာနေ့",
+      "ယခုနှစ်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「毎日」(まいにち) သည် «နေ့တိုင်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「週」の読み方として正しいものはどれですか。(«週» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "すいようび",
+      "しゅう",
+      "どようび",
+      "たんじょうび"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「週」ကို «しゅう» ဟု ဖတ်ပြီး «ရက်သတ္တပတ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「月曜日」の意味として正しいものはどれですか。(«月曜日» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ကြာသပတေးနေ့",
+      "တနင်္ဂနွေနေ့",
+      "တနင်္လာနေ့",
+      "နားရက်"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「月曜日」(げつようび) သည် «တနင်္လာနေ့» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "kana & greetings"
+   ]
+  },
+  {
+   "id": "jp-jft-l06",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M2: Core Grammar",
+   "order": 381,
+   "title": "X wa Y desu: Saying What Things Are",
+   "titleMm": "XはYです — အရာများကို ဖော်ပြခြင်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«X wa Y desu: Saying What Things Are» (XはYです — အရာများကို ဖော်ပြခြင်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "「AはBです」သည် 'A သည် B ဖြစ်သည်' ဟူသော အခြေခံဝါကျ ဖြစ်သည်။ は ကို 'wa' ဟု ဖတ်သည်။ ငြင်းလျှင် ではありません၊ မေးလျှင် ですか တပ်သည်။",
+     "examples": [
+      {
+       "target": "私は学生です。",
+       "reading": "watashi wa gakusei desu.",
+       "meaningMm": "ကျွန်တော်က ကျောင်းသား ဖြစ်သည်။"
+      },
+      {
+       "target": "ここは食堂です。",
+       "reading": "koko wa shokudou desu.",
+       "meaningMm": "ဤနေရာက စားသောက်ခန်း ဖြစ်သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အလုပ်နှင့် နေရာပြောရာတွင် အသုံးများသည်။ 「私はミャンマー人です」「ここは食堂です」စသည်ဖြင့် နေ့တိုင်း သုံးနိုင်သည်။",
+     "examples": [
+      {
+       "target": "あの人は先生です。",
+       "reading": "ano hito wa sensei desu.",
+       "meaningMm": "ထိုလူက ဆရာ ဖြစ်သည်။"
+      },
+      {
+       "target": "今日は暑いです。",
+       "reading": "kyou wa atsui desu.",
+       "meaningMm": "ယနေ့ ပူသည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကိုယ့်အလုပ်၊ နေရာ၊ အကြိုက်ကို は...です ပုံစံဖြင့် သုံးကြောင်း ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "これは私のかばんではありません。",
+       "reading": "kore wa watashi no kaban dewa arimasen.",
+       "meaningMm": "ဒါက ကျွန်တော့်အိတ် မဟုတ်ပါ။"
+      },
+      {
+       "target": "トイレはどこですか。",
+       "reading": "toire wa doko desu ka.",
+       "meaningMm": "အိမ်သာက ဘယ်မှာလဲ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "私",
+     "reading": "わたし",
+     "meaningMm": "ကျွန်တော်/ကျွန်မ"
+    },
+    {
+     "word": "あなた",
+     "reading": "あなた",
+     "meaningMm": "သင်"
+    },
+    {
+     "word": "名前",
+     "reading": "なまえ",
+     "meaningMm": "အမည်"
+    },
+    {
+     "word": "先生",
+     "reading": "せんせい",
+     "meaningMm": "ဆရာ/ဆရာမ"
+    },
+    {
+     "word": "学生",
+     "reading": "がくせい",
+     "meaningMm": "ကျောင်းသား"
+    },
+    {
+     "word": "会社員",
+     "reading": "かいしゃいん",
+     "meaningMm": "ကုမ္ပဏီဝန်ထမ်း"
+    },
+    {
+     "word": "店員",
+     "reading": "てんいん",
+     "meaningMm": "ဆိုင်ဝန်ထမ်း"
+    },
+    {
+     "word": "医者",
+     "reading": "いしゃ",
+     "meaningMm": "ဆရာဝန်"
+    },
+    {
+     "word": "警察",
+     "reading": "けいさつ",
+     "meaningMm": "ရဲ"
+    },
+    {
+     "word": "食堂",
+     "reading": "しょくどう",
+     "meaningMm": "စားသောက်ခန်း"
+    },
+    {
+     "word": "会社",
+     "reading": "かいしゃ",
+     "meaningMm": "ကုမ္ပဏီ"
+    },
+    {
+     "word": "工場",
+     "reading": "こうじょう",
+     "meaningMm": "စက်ရုံ"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "あの人は誰ですか。",
+     "reading": "ano hito wa dare desu ka.",
+     "meaningMm": "ထိုလူက ဘယ်သူလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "山田さんです。私たちの上司です。",
+     "reading": "Yamada san desu. watashitachi no joushi desu.",
+     "meaningMm": "Yamada ပါ။ ကျွန်တော်တို့၏ အထက်အရာရှိ ဖြစ်သည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "ここは会議室ですか。",
+     "reading": "koko wa kaigishitsu desu ka.",
+     "meaningMm": "ဤနေရာက အစည်းအဝေးခန်းလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "いいえ、食堂です。",
+     "reading": "iie, shokudou desu.",
+     "meaningMm": "မဟုတ်ပါ၊ စားသောက်ခန်း ဖြစ်သည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「私は学生です」တွင် は ကို မည်သို့ ဖတ်သနည်း။",
+     "options": [
+      "ha",
+      "wa",
+      "ba",
+      "pa"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "အကြောင်းအရာပြပုဒ် は ကို wa ဟု ဖတ်သည်။"
+    },
+    {
+     "prompt": "ငြင်းပုံစံ မှန်သောအရာမှာ အဘယ်နည်း။",
+     "options": [
+      "学生ですない",
+      "学生ではありません",
+      "学生じゃです",
+      "学生ないです"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "ではありません သည် ယဉ်ကျေးသော ငြင်းပုံစံ ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「あなた」の意味として正しいものはどれですか。(«あなた» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ကျောင်းသား",
+      "သင်",
+      "ဆရာဝန်",
+      "ကုမ္ပဏီ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「あなた」(あなた) သည် «သင်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「私」の読み方として正しいものはどれですか。(«私» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "せんせい",
+      "てんいん",
+      "わたし",
+      "しょくどう"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「私」ကို «わたし» ဟု ဖတ်ပြီး «ကျွန်တော်/ကျွန်မ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「名前」の意味として正しいものはどれですか。(«名前» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ကုမ္ပဏီဝန်ထမ်း",
+      "ရဲ",
+      "စက်ရုံ",
+      "အမည်"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「名前」(なまえ) သည် «အမည်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "core grammar"
+   ]
+  },
+  {
+   "id": "jp-jft-l07",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M2: Core Grammar",
+   "order": 382,
+   "title": "Kore, Sore, Are: This and That",
+   "titleMm": "これ・それ・あれ — ဒါ၊ အဲဒါ၊ ဟိုဟာ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Kore, Sore, Are: This and That» (これ・それ・あれ — ဒါ၊ အဲဒါ၊ ဟိုဟာ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ကိုယ့်အနီးက အရာကို これ、နားထောင်သူ အနီးက အရာကို それ、နှစ်ဦးလုံးနှင့် ဝေးသော အရာကို あれ ဟု ပြောသည်။ နာမ်ရှေ့တွင် この/その/あの သုံးသည်။",
+     "examples": [
+      {
+       "target": "これは私の本です。",
+       "reading": "kore wa watashi no hon desu.",
+       "meaningMm": "ဒါက ကျွန်တော့်စာအုပ် ဖြစ်သည်။"
+      },
+      {
+       "target": "それは何ですか。",
+       "reading": "sore wa nan desu ka.",
+       "meaningMm": "အဲဒါက ဘာလဲ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ဈေးဝယ်ရာနှင့် အလုပ်ခွင်တွင် ပစ္စည်းညွှန်ပြရန် အသုံးဝင်သည်။ 「これをください」「あの箱を運んでください」စသည်ဖြင့် သုံးပါ။",
+     "examples": [
+      {
+       "target": "あれは駅です。",
+       "reading": "are wa eki desu.",
+       "meaningMm": "ဟိုဟာက ဘူတာ ဖြစ်သည်။"
+      },
+      {
+       "target": "この靴は高いです。",
+       "reading": "kono kutsu wa takai desu.",
+       "meaningMm": "ဤဖိနပ်က ဈေးကြီးသည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "အခန်းထဲက ပစ္စည်းသုံးခုကို これ/それ/あれ ဖြင့် ညွှန်ပြ ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "あの箱を運んでください。",
+       "reading": "ano hako o hakonde kudasai.",
+       "meaningMm": "ဟိုပုံးကို သယ်ပေးပါ။"
+      },
+      {
+       "target": "これをください。",
+       "reading": "kore o kudasai.",
+       "meaningMm": "ဒါကို ပေးပါ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "本",
+     "reading": "ほん",
+     "meaningMm": "စာအုပ်"
+    },
+    {
+     "word": "かばん",
+     "reading": "かばん",
+     "meaningMm": "အိတ်"
+    },
+    {
+     "word": "靴",
+     "reading": "くつ",
+     "meaningMm": "ဖိနပ်"
+    },
+    {
+     "word": "傘",
+     "reading": "かさ",
+     "meaningMm": "ထီး"
+    },
+    {
+     "word": "眼鏡",
+     "reading": "めがね",
+     "meaningMm": "မျက်မှန်"
+    },
+    {
+     "word": "時計",
+     "reading": "とけい",
+     "meaningMm": "နာရီ"
+    },
+    {
+     "word": "箱",
+     "reading": "はこ",
+     "meaningMm": "ပုံး"
+    },
+    {
+     "word": "道具",
+     "reading": "どうぐ",
+     "meaningMm": "ကိရိယာ"
+    },
+    {
+     "word": "機械",
+     "reading": "きかい",
+     "meaningMm": "စက်"
+    },
+    {
+     "word": "荷物",
+     "reading": "にもつ",
+     "meaningMm": "ပစ္စည်း/အထုပ်"
+    },
+    {
+     "word": "袋",
+     "reading": "ふくろ",
+     "meaningMm": "အိတ် (ထည့်ရန်)"
+    },
+    {
+     "word": "財布",
+     "reading": "さいふ",
+     "meaningMm": "ပိုက်ဆံအိတ်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "すみません、それは何ですか。",
+     "reading": "sumimasen, sore wa nan desu ka.",
+     "meaningMm": "ခွင့်လွှတ်ပါ၊ အဲဒါက ဘာလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "これは安全の道具です。",
+     "reading": "kore wa anzen no dougu desu.",
+     "meaningMm": "ဒါက လုံခြုံရေးကိရိယာ ဖြစ်သည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "あの箱もですか。",
+     "reading": "ano hako mo desu ka.",
+     "meaningMm": "ဟိုပုံးလည်း ဖြစ်ပါသလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "いいえ、あれは部品です。",
+     "reading": "iie, are wa buhin desu.",
+     "meaningMm": "မဟုတ်ပါ၊ ဟိုဟာက အစိတ်အပိုင်းများ ဖြစ်သည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "နားထောင်သူ အနီးက အရာကို မည်သို့ ပြောသနည်း။",
+     "options": [
+      "これ",
+      "それ",
+      "あれ",
+      "どれ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "နားထောင်သူ အနီးက အရာမှာ それ ဖြစ်သည်။"
+    },
+    {
+     "prompt": "နာမ်ရှေ့တွင် သုံးသော ပုံစံမှာ အဘယ်နည်း။",
+     "options": [
+      "これ本",
+      "この本",
+      "これの本",
+      "このは本"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "この + နာမ် ပုံစံကို သုံးသည်။"
+    },
+    {
+     "prompt": "「本」の意味として正しいものはどれですか。(«本» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ထီး",
+      "ပုံး",
+      "စာအုပ်",
+      "ပစ္စည်း/အထုပ်"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「本」(ほん) သည် «စာအုပ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「かばん」の読み方として正しいものはどれですか。(«かばん» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "めがね",
+      "どうぐ",
+      "ふくろ",
+      "かばん"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「かばん」ကို «かばん» ဟု ဖတ်ပြီး «အိတ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「靴」の意味として正しいものはどれですか。(«靴» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ဖိနပ်",
+      "နာရီ",
+      "စက်",
+      "ပိုက်ဆံအိတ်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「靴」(くつ) သည် «ဖိနပ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "core grammar"
+   ]
+  },
+  {
+   "id": "jp-jft-l08",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M2: Core Grammar",
+   "order": 383,
+   "title": "Particles wa, ga, o, ni, e",
+   "titleMm": "ပုဒ် は・が・を・に・へ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Particles wa, ga, o, ni, e» (ပုဒ် は・が・を・に・へ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "は သည် အကြောင်းအရာ၊ が သည် အသစ်သော သတင်း/ပိုင်ရှင်၊ を သည် လုပ်ဆောင်ခံရသော အရာ၊ に သည် အချိန်/ရောက်ရာနေရာ၊ へ သည် ဦးတည်ရာကို ပြသည်။ ဥပမာ 「7時に会社へ行きます」။",
+     "examples": [
+      {
+       "target": "水を飲みます。",
+       "reading": "mizu o nomimasu.",
+       "meaningMm": "ရေ သောက်သည်။"
+      },
+      {
+       "target": "7時に起きます。",
+       "reading": "shichiji ni okimasu.",
+       "meaningMm": "ခုနစ်နာရီတွင် ထသည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ပုဒ်မှားလျှင် အဓိပ္ပာယ် ပြောင်းနိုင်သည်။ 「水が飲みたい」(ရေ သောက်ချင်သည်) နှင့် 「水を飲みます」(ရေ သောက်သည်) ကို ခွဲမှတ်ပါ။",
+     "examples": [
+      {
+       "target": "会社へ行きます。",
+       "reading": "kaisha e ikimasu.",
+       "meaningMm": "ကုမ္ပဏီသို့ သွားသည်။"
+      },
+      {
+       "target": "日本語が分かります。",
+       "reading": "nihongo ga wakarimasu.",
+       "meaningMm": "ဂျပန်စာ နားလည်သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "အောက်ပါ ဝါကျများတွင် ပုဒ်များကို အသံထွက် ဖတ်ပြီး အခန်းကဏ္ဍကို စဉ်းစားပါ။",
+     "examples": [
+      {
+       "target": "友達に会いました。",
+       "reading": "tomodachi ni aimashita.",
+       "meaningMm": "သူငယ်ချင်းနှင့် တွေ့ခဲ့သည်။"
+      },
+      {
+       "target": "部屋に机があります。",
+       "reading": "heya ni tsukue ga arimasu.",
+       "meaningMm": "အခန်းထဲတွင် စားပွဲ ရှိသည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "水",
+     "reading": "みず",
+     "meaningMm": "ရေ"
+    },
+    {
+     "word": "ご飯",
+     "reading": "ごはん",
+     "meaningMm": "ထမင်း/အစာ"
+    },
+    {
+     "word": "会社",
+     "reading": "かいしゃ",
+     "meaningMm": "ကုမ္ပဏီ"
+    },
+    {
+     "word": "家",
+     "reading": "いえ",
+     "meaningMm": "အိမ်"
+    },
+    {
+     "word": "駅",
+     "reading": "えき",
+     "meaningMm": "ဘူတာ"
+    },
+    {
+     "word": "学校",
+     "reading": "がっこう",
+     "meaningMm": "ကျောင်း"
+    },
+    {
+     "word": "病院",
+     "reading": "びょういん",
+     "meaningMm": "ဆေးရုံ"
+    },
+    {
+     "word": "銀行",
+     "reading": "ぎんこう",
+     "meaningMm": "ဘဏ်"
+    },
+    {
+     "word": "公園",
+     "reading": "こうえん",
+     "meaningMm": "ပန်းခြံ"
+    },
+    {
+     "word": "図書館",
+     "reading": "としょかん",
+     "meaningMm": "စာကြည့်တိုက်"
+    },
+    {
+     "word": "食堂",
+     "reading": "しょくどう",
+     "meaningMm": "စားသောက်ခန်း"
+    },
+    {
+     "word": "部屋",
+     "reading": "へや",
+     "meaningMm": "အခန်း"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "何時に会社へ行きますか。",
+     "reading": "nanji ni kaisha e ikimasu ka.",
+     "meaningMm": "ဘယ်နှစ်နာရီတွင် ကုမ္ပဏီသို့ သွားသလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "8時に家を出ます。バスで行きます。",
+     "reading": "hachiji ni ie o demasu. basu de ikimasu.",
+     "meaningMm": "ရှစ်နာရီတွင် အိမ်မှ ထွက်သည်။ ဘတ်စ်ကားဖြင့် သွားသည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "昼ごはんは食堂で食べますか。",
+     "reading": "hirugohan wa shokudou de tabemasu ka.",
+     "meaningMm": "နေ့လယ်စာကို စားသောက်ခန်းတွင် စားပါသလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、そうです。",
+     "reading": "hai, sou desu.",
+     "meaningMm": "ဟုတ်ကဲ့၊ ဟုတ်ပါတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「水___飲みます」တွင် မှန်သောပုဒ်မှာ အဘယ်နည်း။",
+     "options": [
+      "が",
+      "を",
+      "へ",
+      "は"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "လုပ်ဆောင်ခံရသော အရာနောက်တွင် を သုံးသည်။"
+    },
+    {
+     "prompt": "အချိန်နောက်တွင် သုံးသောပုဒ်မှာ အဘယ်နည်း။",
+     "options": [
+      "を",
+      "に",
+      "が",
+      "も"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "အချိန်အတိအကျနောက်တွင် に သုံးသည်။"
+    },
+    {
+     "prompt": "「水」の意味として正しいものはどれですか。(«水» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "အိမ်",
+      "ဆေးရုံ",
+      "စာကြည့်တိုက်",
+      "ရေ"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「水」(みず) သည် «ရေ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「ご飯」の読み方として正しいものはどれですか。(«ご飯» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "ごはん",
+      "えき",
+      "ぎんこう",
+      "しょくどう"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「ご飯」ကို «ごはん» ဟု ဖတ်ပြီး «ထမင်း/အစာ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「会社」の意味として正しいものはどれですか。(«会社» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ကျောင်း",
+      "ကုမ္ပဏီ",
+      "ပန်းခြံ",
+      "အခန်း"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「会社」(かいしゃ) သည် «ကုမ္ပဏီ» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "core grammar"
+   ]
+  },
+  {
+   "id": "jp-jft-l09",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M2: Core Grammar",
+   "order": 384,
+   "title": "Verb Masu Form: Daily Actions",
+   "titleMm": "ကြိယာ ます ပုံစံ — နေ့စဉ်လုပ်ဆောင်ချက်များ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Verb Masu Form: Daily Actions» (ကြိယာ ます ပုံစံ — နေ့စဉ်လုပ်ဆောင်ချက်များ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ယဉ်ကျေးသော ကြိယာပုံစံမှာ 〜ます ဖြစ်သည်။ 行きます、食べます、見ます စသည်တို့ကို အခြေခံအဖြစ် မှတ်ပါ။ လုပ်ဆောင်ချိန်ကို 〜に၊ နည်းလမ်းကို 〜で (バスで) ဖြင့် ထည့်နိုင်သည်။",
+     "examples": [
+      {
+       "target": "毎朝6時に起きます。",
+       "reading": "maiasa rokuji ni okimasu.",
+       "meaningMm": "မနက်တိုင်း ခြောက်နာရီတွင် ထသည်။"
+      },
+      {
+       "target": "バスで会社へ行きます。",
+       "reading": "basu de kaisha e ikimasu.",
+       "meaningMm": "ဘတ်စ်ကားဖြင့် ကုမ္ပဏီသို့ သွားသည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အလုပ်ခွင်နှင့် လူကြီးများနှင့် ပြောရာတွင် ます ပုံစံကို သုံးပါ။ အဘိဓာန်ပုံစံ (行く) ကို သူငယ်ချင်းများနှင့် သာ သုံးလေ့ ရှိသည်။",
+     "examples": [
+      {
+       "target": "食堂で昼ごはんを食べます。",
+       "reading": "shokudou de hirugohan o tabemasu.",
+       "meaningMm": "စားသောက်ခန်းတွင် နေ့လယ်စာ စားသည်။"
+      },
+      {
+       "target": "夜、日本語を勉強します。",
+       "reading": "yoru, nihongo o benkyou shimasu.",
+       "meaningMm": "ညတွင် ဂျပန်စာ လေ့လာသည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကိုယ့်တစ်နေ့တာ လုပ်ဆောင်ချက် ငါးခုကို ます ပုံစံဖြင့် ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "11時に寝ます。",
+       "reading": "juuichiji ni nemasu.",
+       "meaningMm": "ဆယ့်တစ်နာရီတွင် အိပ်သည်။"
+      },
+      {
+       "target": "友達と話します。",
+       "reading": "tomodachi to hanashimasu.",
+       "meaningMm": "သူငယ်ချင်းနှင့် စကားပြောသည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "行く",
+     "reading": "いく",
+     "meaningMm": "သွားသည်"
+    },
+    {
+     "word": "来る",
+     "reading": "くる",
+     "meaningMm": "လာသည်"
+    },
+    {
+     "word": "帰る",
+     "reading": "かえる",
+     "meaningMm": "ပြန်သည်"
+    },
+    {
+     "word": "起きる",
+     "reading": "おきる",
+     "meaningMm": "ထသည်/နိုးသည်"
+    },
+    {
+     "word": "寝る",
+     "reading": "ねる",
+     "meaningMm": "အိပ်သည်"
+    },
+    {
+     "word": "食べる",
+     "reading": "たべる",
+     "meaningMm": "စားသည်"
+    },
+    {
+     "word": "飲む",
+     "reading": "のむ",
+     "meaningMm": "သောက်သည်"
+    },
+    {
+     "word": "見る",
+     "reading": "みる",
+     "meaningMm": "ကြည့်သည်"
+    },
+    {
+     "word": "聞く",
+     "reading": "きく",
+     "meaningMm": "ကြားသည်/မေးသည်"
+    },
+    {
+     "word": "話す",
+     "reading": "はなす",
+     "meaningMm": "ပြောသည်"
+    },
+    {
+     "word": "読む",
+     "reading": "よむ",
+     "meaningMm": "ဖတ်သည်"
+    },
+    {
+     "word": "書く",
+     "reading": "かく",
+     "meaningMm": "ရေးသည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "毎日何時に起きますか。",
+     "reading": "mainichi nanji ni okimasu ka.",
+     "meaningMm": "နေ့တိုင်း ဘယ်နှစ်နာရီတွင် ထသလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "6時に起きます。朝ごはんを食べて、会社へ行きます。",
+     "reading": "rokuji ni okimasu. asagohan o tabete, kaisha e ikimasu.",
+     "meaningMm": "ခြောက်နာရီတွင် ထသည်။ မနက်စာ စားပြီး ကုမ္ပဏီသို့ သွားသည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "夜は何をしますか。",
+     "reading": "yoru wa nani o shimasu ka.",
+     "meaningMm": "ညတွင် ဘာလုပ်သလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "日本語を勉強します。",
+     "reading": "nihongo o benkyou shimasu.",
+     "meaningMm": "ဂျပန်စာ လေ့လာသည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「行く」၏ ます ပုံစံမှာ အဘယ်နည်း။",
+     "options": [
+      "行きます",
+      "行くます",
+      "行きです",
+      "行ってます"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "行く ၏ ယဉ်ကျေးပုံစံမှာ 行きます ဖြစ်သည်။"
+    },
+    {
+     "prompt": "နည်းလမ်းကို ပြသောပုဒ်မှာ အဘယ်နည်း။ (バス___行きます)",
+     "options": [
+      "に",
+      "で",
+      "を",
+      "が"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "နည်းလမ်း/ယာဉ်နောက်တွင် で သုံးသည်။"
+    },
+    {
+     "prompt": "「行く」の意味として正しいものはどれですか。(«行く» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "သွားသည်",
+      "ထသည်/နိုးသည်",
+      "သောက်သည်",
+      "ပြောသည်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「行く」(いく) သည် «သွားသည်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「来る」の読み方として正しいものはどれですか。(«来る» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "ねる",
+      "くる",
+      "みる",
+      "よむ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「来る」ကို «くる» ဟု ဖတ်ပြီး «လာသည်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「帰る」の意味として正しいものはどれですか。(«帰る» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "စားသည်",
+      "ကြားသည်/မေးသည်",
+      "ပြန်သည်",
+      "ရေးသည်"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「帰る」(かえる) သည် «ပြန်သည်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "core grammar"
+   ]
+  },
+  {
+   "id": "jp-jft-l10",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M2: Core Grammar",
+   "order": 385,
+   "title": "Past and Negative Forms",
+   "titleMm": "အတိတ်နှင့် ငြင်းပုံစံများ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Past and Negative Forms» (အတိတ်နှင့် ငြင်းပုံစံများ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "အတိတ်ပုံစံမှာ 〜ました၊ ငြင်းပုံစံမှာ 〜ません၊ အတိတ်ငြင်းမှာ 〜ませんでした ဖြစ်သည်။ နာမဝိသေသနတွင်လည်း 暑かったです (ပူခဲ့သည်)၊ 暑くなかったです (မပူခဲ့ပါ) ဟု ပြောင်းသည်။",
+     "examples": [
+      {
+       "target": "昨日、映画を見ました。",
+       "reading": "kinou, eiga o mimashita.",
+       "meaningMm": "မနေ့က ရုပ်ရှင် ကြည့်ခဲ့သည်။"
+      },
+      {
+       "target": "朝ごはんを食べませんでした。",
+       "reading": "asagohan o tabemasen deshita.",
+       "meaningMm": "မနက်စာ မစားခဲ့ပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အစီရင်ခံရာတွင် အတိတ်ပုံစံ အသုံးများသည်။ 「昨日、残業しました」「問題は ありませんでした」စသည်ဖြင့် ပြောတတ်အောင် လေ့ကျင့်ပါ။",
+     "examples": [
+      {
+       "target": "問題は ありませんでした。",
+       "reading": "mondai wa arimasen deshita.",
+       "meaningMm": "ပြဿနာ မရှိခဲ့ပါ။"
+      },
+      {
+       "target": "昨日は暑かったです。",
+       "reading": "kinou wa atsukatta desu.",
+       "meaningMm": "မနေ့က ပူခဲ့သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "မနေ့က လုပ်ခဲ့သော အရာသုံးခုကို 〜ました ပုံစံဖြင့် ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "バスは来ませんでした。",
+       "reading": "basu wa kimasen deshita.",
+       "meaningMm": "ဘတ်စ်ကား မလာခဲ့ပါ။"
+      },
+      {
+       "target": "よく眠れました。",
+       "reading": "yoku nemuremashita.",
+       "meaningMm": "ကောင်းကောင်း အိပ်ပျော်ခဲ့သည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "昨日",
+     "reading": "きのう",
+     "meaningMm": "မနေ့က"
+    },
+    {
+     "word": "今日",
+     "reading": "きょう",
+     "meaningMm": "ယနေ့"
+    },
+    {
+     "word": "明日",
+     "reading": "あした",
+     "meaningMm": "မနက်ဖြန်"
+    },
+    {
+     "word": "本",
+     "reading": "ほん",
+     "meaningMm": "စာအုပ်"
+    },
+    {
+     "word": "店",
+     "reading": "みせ",
+     "meaningMm": "ဆိုင်"
+    },
+    {
+     "word": "家族",
+     "reading": "かぞく",
+     "meaningMm": "မိသားစု"
+    },
+    {
+     "word": "電話",
+     "reading": "でんわ",
+     "meaningMm": "ဖုန်း"
+    },
+    {
+     "word": "休む",
+     "reading": "やすむ",
+     "meaningMm": "နားသည်"
+    },
+    {
+     "word": "働く",
+     "reading": "はたらく",
+     "meaningMm": "အလုပ်လုပ်သည်"
+    },
+    {
+     "word": "勉強する",
+     "reading": "べんきょうする",
+     "meaningMm": "လေ့လာသည်"
+    },
+    {
+     "word": "会う",
+     "reading": "あう",
+     "meaningMm": "တွေ့သည်"
+    },
+    {
+     "word": "買う",
+     "reading": "かう",
+     "meaningMm": "ဝယ်သည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "昨日、何をしましたか。",
+     "reading": "kinou, nani o shimashita ka.",
+     "meaningMm": "မနေ့က ဘာလုပ်ခဲ့သလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "家で休みました。家族に電話しました。",
+     "reading": "ie de yasumimashita. kazoku ni denwa shimashita.",
+     "meaningMm": "အိမ်တွင် နားခဲ့သည်။ မိသားစုထံ ဖုန်းဆက်ခဲ့သည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "買い物はしましたか。",
+     "reading": "kaimono wa shimashita ka.",
+     "meaningMm": "ဈေးဝယ်ခဲ့ပါသလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "いいえ、しませんでした。",
+     "reading": "iie, shimasen deshita.",
+     "meaningMm": "မဟုတ်ပါ၊ မလုပ်ခဲ့ပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「食べます」၏ အတိတ်ငြင်းပုံစံမှာ အဘယ်နည်း။",
+     "options": [
+      "食べましたない",
+      "食べませんでした",
+      "食べないでした",
+      "食べませんです"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "〜ませんでした သည် အတိတ်ငြင်း ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「暑い」၏ အတိတ်ပုံစံမှာ အဘယ်နည်း။",
+     "options": [
+      "暑いでした",
+      "暑かったです",
+      "暑くです",
+      "暑いかった"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "い-နာမဝိသေသန အတိတ်မှာ 〜かったです ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「明日」の意味として正しいものはどれですか。(«明日» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "မိသားစု",
+      "မနက်ဖြန်",
+      "အလုပ်လုပ်သည်",
+      "ဝယ်သည်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「明日」(あした) သည် «မနက်ဖြန်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「昨日」の読み方として正しいものはどれですか。(«昨日» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "ほん",
+      "でんわ",
+      "きのう",
+      "べんきょうする"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「昨日」ကို «きのう» ဟု ဖတ်ပြီး «မနေ့က» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「店」の意味として正しいものはどれですか。(«店» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "နားသည်",
+      "တွေ့သည်",
+      "ယနေ့",
+      "ဆိုင်"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「店」(みせ) သည် «ဆိုင်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "core grammar"
+   ]
+  },
+  {
+   "id": "jp-jft-l11",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M3: Daily Life",
+   "order": 386,
+   "title": "Shopping: Asking Prices and Paying",
+   "titleMm": "ဈေးဝယ်ခြင်း — ဈေးမေးခြင်းနှင့် ပေးချေခြင်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Shopping: Asking Prices and Paying» (ဈေးဝယ်ခြင်း — ဈေးမေးခြင်းနှင့် ပေးချေခြင်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ဈေးမေးရာတွင် 「いくらですか」、ပစ္စည်းတောင်းရာတွင် 「〜をください」ဟု ပြောသည်။ အရေအတွက်ရေတွက်ပုဒ်များ: ယေဘုယျ 〜つ၊ စာရွက်/အဝတ် 〜枚၊ စာအုပ် 〜冊 တို့ကို အခြေခံမှတ်ပါ။",
+     "examples": [
+      {
+       "target": "これはいくらですか。",
+       "reading": "kore wa ikura desu ka.",
+       "meaningMm": "ဒါက ဘယ်လောက်လဲ။"
+      },
+      {
+       "target": "卵を3つください。",
+       "reading": "tamago o mittsu kudasai.",
+       "meaningMm": "ကြက်ဥ သုံးလုံး ပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ငွေရှင်းကောင်တာတွင် 袋は要りますか (အိတ် လိုပါသလား) ဟု မေးလေ့ ရှိသည်။ မလိုလျှင် 「大丈夫です」ဟု ဖြေနိုင်သည်။ レシート ကို သိမ်းထားပါ။",
+     "examples": [
+      {
+       "target": "全部で850円です。",
+       "reading": "zenbu de happyaku gojuu en desu.",
+       "meaningMm": "အားလုံး ယန်း ၈၅၀ ဖြစ်သည်။"
+      },
+      {
+       "target": "袋は要りません。",
+       "reading": "fukuro wa irimasen.",
+       "meaningMm": "အိတ် မလိုပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ဆိုင်တွင် ပစ္စည်းနှစ်ခု ဝယ်သော စကားပြောကို အသံထွက် လေ့ကျင့်ပါ။",
+     "examples": [
+      {
+       "target": "レシートをください。",
+       "reading": "reshiito o kudasai.",
+       "meaningMm": "ပြေစာ ပေးပါ။"
+      },
+      {
+       "target": "カードで払えますか。",
+       "reading": "kaado de haraemasu ka.",
+       "meaningMm": "ကတ်ဖြင့် ပေးချေနိုင်ပါသလား။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "店",
+     "reading": "みせ",
+     "meaningMm": "ဆိုင်"
+    },
+    {
+     "word": "スーパー",
+     "reading": "スーパー",
+     "meaningMm": "စူပါမားကတ်"
+    },
+    {
+     "word": "コンビニ",
+     "reading": "コンビニ",
+     "meaningMm": "အဆင်ပြေဆိုင်"
+    },
+    {
+     "word": "値段",
+     "reading": "ねだん",
+     "meaningMm": "ဈေးနှုန်း"
+    },
+    {
+     "word": "高い",
+     "reading": "たかい",
+     "meaningMm": "ဈေးကြီးသော/မြင့်သော"
+    },
+    {
+     "word": "安い",
+     "reading": "やすい",
+     "meaningMm": "ဈေးပေါသော"
+    },
+    {
+     "word": "円",
+     "reading": "えん",
+     "meaningMm": "ယန်း"
+    },
+    {
+     "word": "レシート",
+     "reading": "レシート",
+     "meaningMm": "ပြေစာ"
+    },
+    {
+     "word": "袋",
+     "reading": "ふくろ",
+     "meaningMm": "အိတ် (ထည့်ရန်)"
+    },
+    {
+     "word": "卵",
+     "reading": "たまご",
+     "meaningMm": "ကြက်ဥ"
+    },
+    {
+     "word": "靴",
+     "reading": "くつ",
+     "meaningMm": "ဖိနပ်"
+    },
+    {
+     "word": "服",
+     "reading": "ふく",
+     "meaningMm": "အဝတ်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "すみません、この靴はいくらですか。",
+     "reading": "sumimasen, kono kutsu wa ikura desu ka.",
+     "meaningMm": "ခွင့်လွှတ်ပါ၊ ဤဖိနပ်က ဘယ်လောက်လဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "4500円です。",
+     "reading": "yonsen gohyaku en desu.",
+     "meaningMm": "ယန်း ၄၅၀၀ ဖြစ်သည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "少し高いですね。安いのはありますか。",
+     "reading": "sukoshi takai desu ne. yasui no wa arimasu ka.",
+     "meaningMm": "အနည်းငယ် ဈေးကြီးတယ်နော်။ ဈေးပေါတာ ရှိပါသလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "こちらは3000円です。",
+     "reading": "kochira wa sanzen en desu.",
+     "meaningMm": "ဒီဘက်ကတော့ ယန်း ၃၀၀၀ ဖြစ်သည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「いくらですか」သည် မည်သည့်အခါ သုံးသနည်း။",
+     "options": [
+      "အချိန်မေးရန်",
+      "ဈေးနှုန်းမေးရန်",
+      "နေရာမေးရန်",
+      "အမည်မေးရန်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "ဈေးနှုန်းမေးရာတွင် သုံးသည်။"
+    },
+    {
+     "prompt": "ကြက်ဥ သုံးလုံးတောင်းသော ဝါကျမှာ အဘယ်နည်း။",
+     "options": [
+      "卵を3枚ください",
+      "卵を3つください",
+      "卵を3冊ください",
+      "卵を3人ください"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "အသေးအဖွဲ ပစ္စည်းအတွက် 〜つ သုံးသည်။"
+    },
+    {
+     "prompt": "「スーパー」の意味として正しいものはどれですか。(«スーパー» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ဈေးကြီးသော/မြင့်သော",
+      "ပြေစာ",
+      "စူပါမားကတ်",
+      "ဖိနပ်"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「スーパー」(スーパー) သည် «စူပါမားကတ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「店」の読み方として正しいものはどれですか。(«店» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "ねだん",
+      "えん",
+      "たまご",
+      "みせ"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「店」ကို «みせ» ဟု ဖတ်ပြီး «ဆိုင်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「コンビニ」の意味として正しいものはどれですか。(«コンビニ» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "အဆင်ပြေဆိုင်",
+      "ဈေးပေါသော",
+      "အိတ် (ထည့်ရန်)",
+      "အဝတ်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「コンビニ」(コンビニ) သည် «အဆင်ပြေဆိုင်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "daily life"
+   ]
+  },
+  {
+   "id": "jp-jft-l12",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M3: Daily Life",
+   "order": 387,
+   "title": "Eating Out: Ordering Food",
+   "titleMm": "အပြင်စားခြင်း — အစားအစာ မှာယူခြင်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Eating Out: Ordering Food» (အပြင်စားခြင်း — အစားအစာ မှာယူခြင်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "စားသောက်ဆိုင်တွင် 「注文をお願いします」ဟု ခေါ်ပြီး 「〜をください」ဖြင့် မှာသည်။ မစားနိုင်သော အရာရှိလျှင် 「〜は食べられません」၊ အစပ်လျှော့လိုလျှင် 「辛くしないでください」ဟု ပြောပါ။",
+     "examples": [
+      {
+       "target": "注文をお願いします。",
+       "reading": "chuumon o onegai shimasu.",
+       "meaningMm": "မှာယူပါရစေ။"
+      },
+      {
+       "target": "ラーメンを一つください。",
+       "reading": "raamen o hitotsu kudasai.",
+       "meaningMm": "ရာမင် တစ်ပွဲ ပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "စားပြီးလျှင် 「ごちそうさまでした」ဟု ကျေးဇူးတင်စကား ပြောရသည်။ ငွေရှင်းရာတွင် 「お会計をお願いします」ဟု ပြောပါ။",
+     "examples": [
+      {
+       "target": "辛くしないでください。",
+       "reading": "karaku shinaide kudasai.",
+       "meaningMm": "မစပ်အောင် လုပ်ပေးပါ။"
+      },
+      {
+       "target": "水をください。",
+       "reading": "mizu o kudasai.",
+       "meaningMm": "ရေ ပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကိုယ်ကြိုက်သော ဟင်းတစ်မျိုး မှာယူသော စကားပြောကို လေ့ကျင့်ပါ။",
+     "examples": [
+      {
+       "target": "お会計をお願いします。",
+       "reading": "okaikei o onegai shimasu.",
+       "meaningMm": "ငွေရှင်းပါရစေ။"
+      },
+      {
+       "target": "ごちそうさまでした。",
+       "reading": "gochisousama deshita.",
+       "meaningMm": "အရသာရှိစွာ စားခဲ့ရပါတယ် (ကျေးဇူးတင်)။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "ご飯",
+     "reading": "ごはん",
+     "meaningMm": "ထမင်း/အစာ"
+    },
+    {
+     "word": "肉",
+     "reading": "にく",
+     "meaningMm": "အသား"
+    },
+    {
+     "word": "魚",
+     "reading": "さかな",
+     "meaningMm": "ငါး"
+    },
+    {
+     "word": "野菜",
+     "reading": "やさい",
+     "meaningMm": "ဟင်းသီးဟင်းရွက်"
+    },
+    {
+     "word": "卵",
+     "reading": "たまご",
+     "meaningMm": "ကြက်ဥ"
+    },
+    {
+     "word": "お茶",
+     "reading": "おちゃ",
+     "meaningMm": "လက်ဖက်ရည်"
+    },
+    {
+     "word": "コーヒー",
+     "reading": "コーヒー",
+     "meaningMm": "ကော်ဖီ"
+    },
+    {
+     "word": "水",
+     "reading": "みず",
+     "meaningMm": "ရေ"
+    },
+    {
+     "word": "辛い",
+     "reading": "からい",
+     "meaningMm": "စပ်သော"
+    },
+    {
+     "word": "甘い",
+     "reading": "あまい",
+     "meaningMm": "ချိုသော"
+    },
+    {
+     "word": "美味しい",
+     "reading": "おいしい",
+     "meaningMm": "အရသာရှိသော"
+    },
+    {
+     "word": "食堂",
+     "reading": "しょくどう",
+     "meaningMm": "စားသောက်ခန်း"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "いらっしゃいませ。注文はお決まりですか。",
+     "reading": "irasshaimase. chuumon wa okimari desu ka.",
+     "meaningMm": "ကြိုဆိုပါတယ်။ မှာယူရန် ဆုံးဖြတ်ပြီးပြီလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、魚の定食をください。",
+     "reading": "hai, sakana no teishoku o kudasai.",
+     "meaningMm": "ဟုတ်ကဲ့၊ ငါးအစုံဟင်း ပေးပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "飲み物はいかがですか。",
+     "reading": "nomimono wa ikaga desu ka.",
+     "meaningMm": "အချိုရည်ရော ဘယ်လိုလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "お茶をください。",
+     "reading": "ocha o kudasai.",
+     "meaningMm": "လက်ဖက်ရည် ပေးပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "ငွေရှင်းလိုသောအခါ မည်သို့ ပြောသနည်း။",
+     "options": [
+      "注文をお願いします",
+      "お会計をお願いします",
+      "ごちそうさまです",
+      "いらっしゃいませ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "お会計をお願いします ဟု ပြောသည်။"
+    },
+    {
+     "prompt": "「辛くしないでください」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "ပိုစပ်ပေးပါ",
+      "မစပ်အောင် လုပ်ပေးပါ",
+      "ဆား ထည့်ပေးပါ",
+      "မြန်မြန် လုပ်ပေးပါ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "အစပ် မထည့်ရန် တောင်းဆိုခြင်း ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「ご飯」の意味として正しいものはどれですか。(«ご飯» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ဟင်းသီးဟင်းရွက်",
+      "ကော်ဖီ",
+      "ချိုသော",
+      "ထမင်း/အစာ"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「ご飯」(ごはん) သည် «ထမင်း/အစာ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「肉」の読み方として正しいものはどれですか。(«肉» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "にく",
+      "たまご",
+      "みず",
+      "おいしい"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「肉」ကို «にく» ဟု ဖတ်ပြီး «အသား» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「魚」の意味として正しいものはどれですか。(«魚» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "လက်ဖက်ရည်",
+      "ငါး",
+      "စပ်သော",
+      "စားသောက်ခန်း"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「魚」(さかな) သည် «ငါး» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "daily life"
+   ]
+  },
+  {
+   "id": "jp-jft-l13",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M3: Daily Life",
+   "order": 388,
+   "title": "Home: Rooms, Rent and Rules",
+   "titleMm": "အိမ် — အခန်း၊ အိမ်လခနှင့် စည်းကမ်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Home: Rooms, Rent and Rules» (အိမ် — အခန်း၊ အိမ်လခနှင့် စည်းကမ်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "အိမ်ငှားရာတွင် 家賃 (အိမ်လခ)၊ 部屋 (အခန်း)၊ 鍵 (သော့) စကားလုံးများ အရေးကြီးသည်။ အမှိုက်ထုတ်ရက်နှင့် ဆူညံမှုစည်းကမ်းကို လိုက်နာရသည်။ ပျက်စီးမှုရှိလျှင် အိမ်ရှင်/စီမံခန့်ခွဲသူထံ အကြောင်းကြားပါ။",
+     "examples": [
+      {
+       "target": "部屋は小さいですが、きれいです。",
+       "reading": "heya wa chiisai desu ga, kirei desu.",
+       "meaningMm": "အခန်းက သေးသော်လည်း သန့်ရှင်းသည်။"
+      },
+      {
+       "target": "鍵を忘れました。",
+       "reading": "kagi o wasuremashita.",
+       "meaningMm": "သော့ မေ့ခဲ့သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ညအချိန် အသံကျယ်ကျယ် မပြောရ၊ အမှိုက်ကို ခွဲခြား၍ သတ်မှတ်ရက်တွင် ထုတ်ရသည်။ エアコン ပျက်လျှင် 「エアコンが壊れました」ဟု အစီရင်ခံပါ။",
+     "examples": [
+      {
+       "target": "エアコンが壊れました。",
+       "reading": "eakon ga kowaremashita.",
+       "meaningMm": "အဲကွန်း ပျက်သွားသည်။"
+      },
+      {
+       "target": "ごみを出してください。",
+       "reading": "gomi o dashite kudasai.",
+       "meaningMm": "အမှိုက် ထုတ်ပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကိုယ့်အခန်း ပျက်စီးမှုတစ်ခုကို အစီရင်ခံသော ဝါကျ ရေးကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "電気をつけてください。",
+       "reading": "denki o tsukete kudasai.",
+       "meaningMm": "မီး ဖွင့်ပါ။"
+      },
+      {
+       "target": "部屋を掃除します。",
+       "reading": "heya o souji shimasu.",
+       "meaningMm": "အခန်းကို သန့်ရှင်းရေး လုပ်သည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "家",
+     "reading": "いえ",
+     "meaningMm": "အိမ်"
+    },
+    {
+     "word": "部屋",
+     "reading": "へや",
+     "meaningMm": "အခန်း"
+    },
+    {
+     "word": "台所",
+     "reading": "だいどころ",
+     "meaningMm": "မီးဖိုချောင်"
+    },
+    {
+     "word": "トイレ",
+     "reading": "トイレ",
+     "meaningMm": "အိမ်သာ"
+    },
+    {
+     "word": "お風呂",
+     "reading": "おふろ",
+     "meaningMm": "ရေချိုးခန်း/ရေချိုးကန်"
+    },
+    {
+     "word": "ドア",
+     "reading": "ドア",
+     "meaningMm": "တံခါး"
+    },
+    {
+     "word": "窓",
+     "reading": "まど",
+     "meaningMm": "ပြတင်းပေါက်"
+    },
+    {
+     "word": "鍵",
+     "reading": "かぎ",
+     "meaningMm": "သော့"
+    },
+    {
+     "word": "電気",
+     "reading": "でんき",
+     "meaningMm": "လျှပ်စစ်/မီး"
+    },
+    {
+     "word": "エアコン",
+     "reading": "エアコン",
+     "meaningMm": "အဲကွန်း"
+    },
+    {
+     "word": "冷蔵庫",
+     "reading": "れいぞうこ",
+     "meaningMm": "ရေခဲသေတ္တာ"
+    },
+    {
+     "word": "ごみ",
+     "reading": "ごみ",
+     "meaningMm": "အမှိုက်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "すみません、エアコンが壊れました。",
+     "reading": "sumimasen, eakon ga kowaremashita.",
+     "meaningMm": "ခွင့်လွှတ်ပါ၊ အဲကွန်း ပျက်သွားပါတယ်။"
+    },
+    {
+     "speaker": "B",
+     "target": "分かりました。明日、見に行きます。",
+     "reading": "wakarimashita. ashita, mi ni ikimasu.",
+     "meaningMm": "နားလည်ပါတယ်။ မနက်ဖြန် လာကြည့်ပါမည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "何時ごろですか。",
+     "reading": "nanji goro desu ka.",
+     "meaningMm": "ဘယ်နှစ်နာရီလောက် ဖြစ်မလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "午後3時ごろです。",
+     "reading": "gogo sanji goro desu.",
+     "meaningMm": "မွန်းလွဲ သုံးနာရီလောက် ဖြစ်သည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「エアコンが壊れました」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "အဲကွန်း အသစ် ဝယ်ခဲ့သည်",
+      "အဲကွန်း ပျက်သွားသည်",
+      "အဲကွန်း ဖွင့်ထားသည်",
+      "အဲကွန်း မရှိပါ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "壊れました သည် 'ပျက်သွားသည်' ဖြစ်သည်။"
+    },
+    {
+     "prompt": "အမှိုက်ကို ဂျပန်လို မည်သို့ ခေါ်သနည်း။",
+     "options": [
+      "ごみ",
+      "かぎ",
+      "へや",
+      "でんき"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "ごみ သည် အမှိုက် ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「家」の意味として正しいものはどれですか。(«家» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "အိမ်",
+      "အိမ်သာ",
+      "ပြတင်းပေါက်",
+      "အဲကွန်း"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「家」(いえ) သည် «အိမ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「部屋」の読み方として正しいものはどれですか。(«部屋» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "おふろ",
+      "へや",
+      "かぎ",
+      "れいぞうこ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「部屋」ကို «へや» ဟု ဖတ်ပြီး «အခန်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「台所」の意味として正しいものはどれですか。(«台所» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "တံခါး",
+      "လျှပ်စစ်/မီး",
+      "မီးဖိုချောင်",
+      "အမှိုက်"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「台所」(だいどころ) သည် «မီးဖိုချောင်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "daily life"
+   ]
+  },
+  {
+   "id": "jp-jft-l14",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M3: Daily Life",
+   "order": 389,
+   "title": "Transport and Directions",
+   "titleMm": "သယ်ယူပို့ဆောင်ရေးနှင့် လမ်းညွှန်",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Transport and Directions» (သယ်ယူပို့ဆောင်ရေးနှင့် လမ်းညွှန်) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "လမ်းမေးရာတွင် 「〜はどこですか」၊ ဦးတည်ချက်တွင် 右 (ညာ)၊ 左 (ဘယ်)၊ まっすぐ (တည့်တည့်) သုံးသည်။ ရထားစီးရာတွင် 〜番線 (ပလက်ဖောင်းနံပါတ်) ကို စစ်ပါ။",
+     "examples": [
+      {
+       "target": "駅はどこですか。",
+       "reading": "eki wa doko desu ka.",
+       "meaningMm": "ဘူတာက ဘယ်မှာလဲ။"
+      },
+      {
+       "target": "右に曲がってください。",
+       "reading": "migi ni magatte kudasai.",
+       "meaningMm": "ညာဘက် ကွေ့ပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ဘတ်စ်ကားနှင့် ရထားတွင် ဖုန်းဖြင့် ကျယ်ကျယ် မပြောရ၊ ဦးစားပေးထိုင်ခုံ (優先席) ကို လိုအပ်သူများအတွက် ချန်ထားရသည်။",
+     "examples": [
+      {
+       "target": "まっすぐ行ってください。",
+       "reading": "massugu itte kudasai.",
+       "meaningMm": "တည့်တည့် သွားပါ။"
+      },
+      {
+       "target": "電車で会社へ行きます。",
+       "reading": "densha de kaisha e ikimasu.",
+       "meaningMm": "ရထားဖြင့် ကုမ္ပဏီသို့ သွားသည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ဘူတာမှ ကိုယ့်အိမ်သို့ လမ်းညွှန်ကို ဂျပန်လို ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "切符を買いました。",
+       "reading": "kippu o kaimashita.",
+       "meaningMm": "လက်မှတ် ဝယ်ခဲ့သည်။"
+      },
+      {
+       "target": "交差点を渡ります。",
+       "reading": "kousaten o watarimasu.",
+       "meaningMm": "လမ်းဆုံကို ဖြတ်ကူးသည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "駅",
+     "reading": "えき",
+     "meaningMm": "ဘူတာ"
+    },
+    {
+     "word": "電車",
+     "reading": "でんしゃ",
+     "meaningMm": "ရထား (လျှပ်စစ်)"
+    },
+    {
+     "word": "バス",
+     "reading": "バス",
+     "meaningMm": "ဘတ်စ်ကား"
+    },
+    {
+     "word": "自転車",
+     "reading": "じてんしゃ",
+     "meaningMm": "စက်ဘီး"
+    },
+    {
+     "word": "車",
+     "reading": "くるま",
+     "meaningMm": "ကား"
+    },
+    {
+     "word": "道",
+     "reading": "みち",
+     "meaningMm": "လမ်း"
+    },
+    {
+     "word": "橋",
+     "reading": "はし",
+     "meaningMm": "တံတား"
+    },
+    {
+     "word": "右",
+     "reading": "みぎ",
+     "meaningMm": "ညာဘက်"
+    },
+    {
+     "word": "左",
+     "reading": "ひだり",
+     "meaningMm": "ဘယ်ဘက်"
+    },
+    {
+     "word": "前",
+     "reading": "まえ",
+     "meaningMm": "ရှေ့"
+    },
+    {
+     "word": "近く",
+     "reading": "ちかく",
+     "meaningMm": "အနီး"
+    },
+    {
+     "word": "切符",
+     "reading": "きっぷ",
+     "meaningMm": "လက်မှတ်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "すみません、郵便局はどこですか。",
+     "reading": "sumimasen, yuubinkyoku wa doko desu ka.",
+     "meaningMm": "ခွင့်လွှတ်ပါ၊ စာတိုက်က ဘယ်မှာလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "まっすぐ行って、交差点を左に曲がってください。",
+     "reading": "massugu itte, kousaten o hidari ni magatte kudasai.",
+     "meaningMm": "တည့်တည့် သွားပြီး လမ်းဆုံတွင် ဘယ်ဘက် ကွေ့ပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "銀行の近くですか。",
+     "reading": "ginkou no chikaku desu ka.",
+     "meaningMm": "ဘဏ်အနီးမှာလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、銀行のとなりです。",
+     "reading": "hai, ginkou no tonari desu.",
+     "meaningMm": "ဟုတ်ကဲ့၊ ဘဏ်ဘေးတွင် ဖြစ်သည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「左」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "ညာဘက်",
+      "ဘယ်ဘက်",
+      "ရှေ့",
+      "နောက်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "左 သည် ဘယ်ဘက် ဖြစ်သည်။"
+    },
+    {
+     "prompt": "တည့်တည့်သွားရန် မည်သို့ ပြောသနည်း။",
+     "options": [
+      "まっすぐ行ってください",
+      "右に曲がってください",
+      "止まってください",
+      "戻ってください"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "まっすぐ သည် တည့်တည့် ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「駅」の意味として正しいものはどれですか。(«駅» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "စက်ဘီး",
+      "ဘူတာ",
+      "တံတား",
+      "ရှေ့"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「駅」(えき) သည် «ဘူတာ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「電車」の読み方として正しいものはどれですか。(«電車» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "くるま",
+      "みぎ",
+      "でんしゃ",
+      "ちかく"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「電車」ကို «でんしゃ» ဟု ဖတ်ပြီး «ရထား (လျှပ်စစ်)» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「自転車」の意味として正しいものはどれですか。(«自転車» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "တံတား",
+      "ရှေ့",
+      "ဘူတာ",
+      "စက်ဘီး"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「自転車」(じてんしゃ) သည် «စက်ဘီး» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "daily life"
+   ]
+  },
+  {
+   "id": "jp-jft-l15",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M3: Daily Life",
+   "order": 390,
+   "title": "Weather and Seasons",
+   "titleMm": "ရာသီဥတုနှင့် ရာသီများ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Weather and Seasons» (ရာသီဥတုနှင့် ရာသီများ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ရာသီဥတုပြောရာတွင် 暑い (ပူ)၊ 寒い (အေး)၊ 雨 (မိုး)၊ 雪 (နှင်း) သုံးသည်။ ဂျပန်တွင် ရာသီလေးခု ရှိပြီး မိုးရာသီ (梅雨) တွင် စိုစွတ်မှု များသည်။",
+     "examples": [
+      {
+       "target": "今日は暑いです。",
+       "reading": "kyou wa atsui desu.",
+       "meaningMm": "ယနေ့ ပူသည်။"
+      },
+      {
+       "target": "雨が降っています。",
+       "reading": "ame ga futte imasu.",
+       "meaningMm": "မိုး ရွာနေသည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အလုပ်မသွားမီ ရာသီဥတုကို စစ်ပြီး ထီး/အနွေးထည် ပြင်ဆင်ပါ။ နှင်းကျသောနေ့တွင် လမ်းချော်နိုင်သောကြောင့် သတိထားပါ။",
+     "examples": [
+      {
+       "target": "冬は寒いです。",
+       "reading": "fuyu wa samui desu.",
+       "meaningMm": "ဆောင်းရာသီတွင် အေးသည်။"
+      },
+      {
+       "target": "雪が降りました。",
+       "reading": "yuki ga furimashita.",
+       "meaningMm": "နှင်း ကျခဲ့သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ယနေ့ ရာသီဥတုကို ဂျပန်လို နှစ်ကြောင်း ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "傘を持って行きます。",
+       "reading": "kasa o motte ikimasu.",
+       "meaningMm": "ထီး ယူသွားမည်။"
+      },
+      {
+       "target": "天気はいいです。",
+       "reading": "tenki wa ii desu.",
+       "meaningMm": "ရာသီဥတု ကောင်းသည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "天気",
+     "reading": "てんき",
+     "meaningMm": "ရာသီဥတု"
+    },
+    {
+     "word": "雨",
+     "reading": "あめ",
+     "meaningMm": "မိုး"
+    },
+    {
+     "word": "雪",
+     "reading": "ゆき",
+     "meaningMm": "နှင်း"
+    },
+    {
+     "word": "暑い",
+     "reading": "あつい",
+     "meaningMm": "ပူသော (ရာသီဥတု)"
+    },
+    {
+     "word": "寒い",
+     "reading": "さむい",
+     "meaningMm": "အေးသော (ရာသီဥတု)"
+    },
+    {
+     "word": "傘",
+     "reading": "かさ",
+     "meaningMm": "ထီး"
+    },
+    {
+     "word": "今日",
+     "reading": "きょう",
+     "meaningMm": "ယနေ့"
+    },
+    {
+     "word": "明日",
+     "reading": "あした",
+     "meaningMm": "မနက်ဖြန်"
+    },
+    {
+     "word": "朝",
+     "reading": "あさ",
+     "meaningMm": "မနက်ခင်း"
+    },
+    {
+     "word": "夜",
+     "reading": "よる",
+     "meaningMm": "ည"
+    },
+    {
+     "word": "服",
+     "reading": "ふく",
+     "meaningMm": "အဝတ်"
+    },
+    {
+     "word": "靴",
+     "reading": "くつ",
+     "meaningMm": "ဖိနပ်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "今日の天気はどうですか。",
+     "reading": "kyou no tenki wa dou desu ka.",
+     "meaningMm": "ယနေ့ ရာသီဥတု ဘယ်လိုလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "午後から雨です。傘を持って行ってください。",
+     "reading": "gogo kara ame desu. kasa o motte itte kudasai.",
+     "meaningMm": "မွန်းလွဲမှ မိုးရွာမည်။ ထီး ယူသွားပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "寒いですか。",
+     "reading": "samui desu ka.",
+     "meaningMm": "အေးပါသလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "いいえ、暑いです。",
+     "reading": "iie, atsui desu.",
+     "meaningMm": "မဟုတ်ပါ၊ ပူပါတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「雨が降っています」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "မိုး ရပ်သွားပြီ",
+      "မိုး ရွာနေသည်",
+      "နှင်း ကျနေသည်",
+      "လေ တိုက်နေသည်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "降っています သည် ရွာနေဆဲ ဖြစ်သည်။"
+    },
+    {
+     "prompt": "ဆောင်းရာသီ အေးသည်ကို မည်သို့ ပြောသနည်း။",
+     "options": [
+      "冬は暑いです",
+      "冬は寒いです",
+      "冬は雨です",
+      "冬は雪です"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "寒い သည် အေးသော ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「天気」の意味として正しいものはどれですか。(«天気» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ပူသော (ရာသီဥတု)",
+      "ယနေ့",
+      "ရာသီဥတု",
+      "ည"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「天気」(てんき) သည် «ရာသီဥတု» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「雨」の読み方として正しいものはどれですか。(«雨» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "さむい",
+      "あした",
+      "ふく",
+      "あめ"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「雨」ကို «あめ» ဟု ဖတ်ပြီး «မိုး» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「雪」の意味として正しいものはどれですか。(«雪» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "နှင်း",
+      "ထီး",
+      "မနက်ခင်း",
+      "ဖိနပ်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「雪」(ゆき) သည် «နှင်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "daily life"
+   ]
+  },
+  {
+   "id": "jp-jft-l16",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M4: Work",
+   "order": 391,
+   "title": "Workplace Greetings and Reporting",
+   "titleMm": "အလုပ်ခွင် နှုတ်ဆက်ခြင်းနှင့် အစီရင်ခံခြင်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Workplace Greetings and Reporting» (အလုပ်ခွင် နှုတ်ဆက်ခြင်းနှင့် အစီရင်ခံခြင်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "အလုပ်စလျှင် おはようございます၊ ပြီးလျှင် お疲れさまでした ဟု နှုတ်ဆက်သည်။ အလုပ်ပြီးစီးမှုကို 「終わりました」၊ ပြဿနာကို 「問題があります」ဟု အထက်အရာရှိထံ ချက်ချင်း အစီရင်ခံပါ။",
+     "examples": [
+      {
+       "target": "おはようございます。",
+       "reading": "ohayou gozaimasu.",
+       "meaningMm": "မင်္ဂလာပါ (မနက်ခင်း)။"
+      },
+      {
+       "target": "作業が終わりました。",
+       "reading": "sagyou ga owarimashita.",
+       "meaningMm": "အလုပ် ပြီးသွားပါပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "နားမလည်လျှင် 「もう一度言ってください」ဟု မေးခြင်းက အမှားလုပ်ခြင်းထက် ကောင်းသည်။ အစီရင်ခံ-ဆက်သွယ်-တိုင်ပင် (報告・連絡・相談) ကို မှတ်ထားပါ။",
+     "examples": [
+      {
+       "target": "問題があります。",
+       "reading": "mondai ga arimasu.",
+       "meaningMm": "ပြဿနာ ရှိပါတယ်။"
+      },
+      {
+       "target": "もう一度言ってください。",
+       "reading": "mou ichido itte kudasai.",
+       "meaningMm": "နောက်တစ်ကြိမ် ပြောပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "အလုပ်ပြီးစီးမှုနှင့် ပြဿနာတစ်ခုကို အစီရင်ခံသော ဝါကျ ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "確認をお願いします。",
+       "reading": "kakunin o onegai shimasu.",
+       "meaningMm": "အတည်ပြုပေးပါ။"
+      },
+      {
+       "target": "お疲れさまでした。",
+       "reading": "otsukaresama deshita.",
+       "meaningMm": "ပင်ပန်းသွားပါပြီ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "仕事",
+     "reading": "しごと",
+     "meaningMm": "အလုပ်"
+    },
+    {
+     "word": "会社",
+     "reading": "かいしゃ",
+     "meaningMm": "ကုမ္ပဏီ"
+    },
+    {
+     "word": "工場",
+     "reading": "こうじょう",
+     "meaningMm": "စက်ရုံ"
+    },
+    {
+     "word": "職場",
+     "reading": "しょくば",
+     "meaningMm": "အလုပ်ခွင်"
+    },
+    {
+     "word": "上司",
+     "reading": "じょうし",
+     "meaningMm": "အထက်အရာရှိ"
+    },
+    {
+     "word": "同僚",
+     "reading": "どうりょう",
+     "meaningMm": "လုပ်ဖော်ကိုင်ဖက်"
+    },
+    {
+     "word": "会議",
+     "reading": "かいぎ",
+     "meaningMm": "အစည်းအဝေး"
+    },
+    {
+     "word": "確認",
+     "reading": "かくにん",
+     "meaningMm": "အတည်ပြုခြင်း"
+    },
+    {
+     "word": "報告",
+     "reading": "ほうこく",
+     "meaningMm": "အစီရင်ခံခြင်း"
+    },
+    {
+     "word": "連絡",
+     "reading": "れんらく",
+     "meaningMm": "ဆက်သွယ်ခြင်း"
+    },
+    {
+     "word": "相談",
+     "reading": "そうだん",
+     "meaningMm": "တိုင်ပင်ခြင်း"
+    },
+    {
+     "word": "もう一度",
+     "reading": "もういちど",
+     "meaningMm": "နောက်တစ်ကြိမ်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "田中さん、作業が終わりました。",
+     "reading": "Tanaka san, sagyou ga owarimashita.",
+     "meaningMm": "Tanaka ရေ၊ အလုပ် ပြီးသွားပါပြီ။"
+    },
+    {
+     "speaker": "B",
+     "target": "ありがとう。確認しますね。",
+     "reading": "arigatou. kakunin shimasu ne.",
+     "meaningMm": "ကျေးဇူးပါ။ အတည်ပြုပါမည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "箱が一つ足りません。",
+     "reading": "hako ga hitotsu tarimasen.",
+     "meaningMm": "ပုံး တစ်ပုံး လိုနေပါတယ်။"
+    },
+    {
+     "speaker": "B",
+     "target": "分かりました。調べます。",
+     "reading": "wakarimashita. shirabemasu.",
+     "meaningMm": "နားလည်ပါတယ်။ စစ်ဆေးပါမည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "အလုပ်ပြီးသောအခါ နှုတ်ဆက်စကားမှာ အဘယ်နည်း။",
+     "options": [
+      "おはようございます",
+      "お疲れさまでした",
+      "いらっしゃいませ",
+      "いただきます"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "အလုပ်ပြီးလျှင် お疲れさまでした ဟု ပြောသည်။"
+    },
+    {
+     "prompt": "「問題があります」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "အလုပ် ပြီးပြီ",
+      "ပြဿနာ ရှိသည်",
+      "နားချိန် ဖြစ်သည်",
+      "အစည်းအဝေး ရှိသည်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "問題 သည် ပြဿနာ ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「仕事」の意味として正しいものはどれですか。(«仕事» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "အလုပ်ခွင်",
+      "အစည်းအဝေး",
+      "ဆက်သွယ်ခြင်း",
+      "အလုပ်"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「仕事」(しごと) သည် «အလုပ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「会社」の読み方として正しいものはどれですか。(«会社» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "かいしゃ",
+      "じょうし",
+      "かくにん",
+      "そうだん"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「会社」ကို «かいしゃ» ဟု ဖတ်ပြီး «ကုမ္ပဏီ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「工場」の意味として正しいものはどれですか。(«工場» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "လုပ်ဖော်ကိုင်ဖက်",
+      "စက်ရုံ",
+      "အစီရင်ခံခြင်း",
+      "နောက်တစ်ကြိမ်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「工場」(こうじょう) သည် «စက်ရုံ» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "work"
+   ]
+  },
+  {
+   "id": "jp-jft-l17",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M4: Work",
+   "order": 392,
+   "title": "Safety Rules at Work",
+   "titleMm": "အလုပ်ခွင် လုံခြုံရေးစည်းကမ်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Safety Rules at Work» (အလုပ်ခွင် လုံခြုံရေးစည်းကမ်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "လုံခြုံရေးက အရေးအကြီးဆုံး ဖြစ်သည်။ ヘルメット (ဦးထုပ်)၊ 手袋 (လက်အိတ်) ဝတ်ဆင်ပြီး 危険 (အန္တရာယ်) ဆိုင်းဘုတ်ကို လိုက်နာပါ။ စက်လည်နေစဉ် လက် မထည့်ရပါ။",
+     "examples": [
+      {
+       "target": "安全が一番大切です。",
+       "reading": "anzen ga ichiban taisetsu desu.",
+       "meaningMm": "လုံခြုံရေးက အရေးအကြီးဆုံး ဖြစ်သည်။"
+      },
+      {
+       "target": "ヘルメットをかぶってください。",
+       "reading": "herumetto o kabutte kudasai.",
+       "meaningMm": "လုံခြုံရေးဦးထုပ် ဆောင်းပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ဒဏ်ရာရလျှင် ချက်ချင်း အထက်အရာရှိထံ အစီရင်ခံပြီး ဆေးကုသမှု ခံယူပါ။ 「怪我をしました」「救急車を呼んでください」ဝါကျများကို အလွတ်ရအောင် လုပ်ပါ။",
+     "examples": [
+      {
+       "target": "ここは危険です。",
+       "reading": "koko wa kiken desu.",
+       "meaningMm": "ဤနေရာက အန္တရာယ် ရှိသည်။"
+      },
+      {
+       "target": "足元に注意してください。",
+       "reading": "ashimoto ni chuui shite kudasai.",
+       "meaningMm": "ခြေထောက်အောက်ကို သတိပြုပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "လုံခြုံရေးစည်းကမ်း သုံးခုကို ဂျပန်လို ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "機械を止めました。",
+       "reading": "kikai o tomemashita.",
+       "meaningMm": "စက်ကို ရပ်ခဲ့သည်။"
+      },
+      {
+       "target": "怪我をしました。",
+       "reading": "kega o shimashita.",
+       "meaningMm": "ဒဏ်ရာ ရခဲ့သည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "安全",
+     "reading": "あんぜん",
+     "meaningMm": "လုံခြုံရေး"
+    },
+    {
+     "word": "危険",
+     "reading": "きけん",
+     "meaningMm": "အန္တရာယ်"
+    },
+    {
+     "word": "注意",
+     "reading": "ちゅうい",
+     "meaningMm": "သတိပြုခြင်း"
+    },
+    {
+     "word": "ヘルメット",
+     "reading": "ヘルメット",
+     "meaningMm": "လုံခြုံရေးဦးထုပ်"
+    },
+    {
+     "word": "手袋",
+     "reading": "てぶくろ",
+     "meaningMm": "လက်အိတ်"
+    },
+    {
+     "word": "機械",
+     "reading": "きかい",
+     "meaningMm": "စက်"
+    },
+    {
+     "word": "道具",
+     "reading": "どうぐ",
+     "meaningMm": "ကိရိယာ"
+    },
+    {
+     "word": "壊れる",
+     "reading": "こわれる",
+     "meaningMm": "ပျက်သည်"
+    },
+    {
+     "word": "直す",
+     "reading": "なおす",
+     "meaningMm": "ပြင်သည်"
+    },
+    {
+     "word": "怪我",
+     "reading": "けが",
+     "meaningMm": "ဒဏ်ရာ"
+    },
+    {
+     "word": "救急車",
+     "reading": "きゅうきゅうしゃ",
+     "meaningMm": "လူနာတင်ယာဉ်"
+    },
+    {
+     "word": "確認",
+     "reading": "かくにん",
+     "meaningMm": "အတည်ပြုခြင်း"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "作業の前に、ヘルメットと手袋をつけてください。",
+     "reading": "sagyou no mae ni, herumetto to tebukuro o tsukete kudasai.",
+     "meaningMm": "အလုပ်မစမီ ဦးထုပ်နှင့် လက်အိတ် ဝတ်ပါ။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、分かりました。",
+     "reading": "hai, wakarimashita.",
+     "meaningMm": "ဟုတ်ကဲ့၊ နားလည်ပါတယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "機械が動いている時は、手を入れないでください。",
+     "reading": "kikai ga ugoite iru toki wa, te o irenaide kudasai.",
+     "meaningMm": "စက် လည်နေစဉ် လက် မထည့်ပါနှင့်။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、注意します。",
+     "reading": "hai, chuui shimasu.",
+     "meaningMm": "ဟုတ်ကဲ့၊ သတိထားပါမည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「危険」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "လုံခြုံမှု",
+      "အန္တရာယ်",
+      "အနားယူချိန်",
+      "အစည်းအဝေး"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "危険 သည် အန္တရာယ် ဖြစ်သည်။"
+    },
+    {
+     "prompt": "ဒဏ်ရာရသောအခါ ပထမဆုံး လုပ်ရမည့်အရာမှာ အဘယ်နည်း။",
+     "options": [
+      "အိမ်ပြန်ရန်",
+      "အထက်အရာရှိထံ အစီရင်ခံရန်",
+      "ဆက်အလုပ်လုပ်ရန်",
+      "ဘာမှမပြောရန်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "ချက်ချင်း အစီရင်ခံပြီး ဆေးကုသမှု ခံယူရမည်။"
+    },
+    {
+     "prompt": "「安全」の意味として正しいものはどれですか。(«安全» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "လုံခြုံရေး",
+      "လုံခြုံရေးဦးထုပ်",
+      "ကိရိယာ",
+      "ဒဏ်ရာ"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「安全」(あんぜん) သည် «လုံခြုံရေး» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「危険」の読み方として正しいものはどれですか。(«危険» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "てぶくろ",
+      "きけん",
+      "こわれる",
+      "きゅうきゅうしゃ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「危険」ကို «きけん» ဟု ဖတ်ပြီး «အန္တရာယ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「注意」の意味として正しいものはどれですか。(«注意» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "စက်",
+      "ပြင်သည်",
+      "သတိပြုခြင်း",
+      "အတည်ပြုခြင်း"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「注意」(ちゅうい) သည် «သတိပြုခြင်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "work"
+   ]
+  },
+  {
+   "id": "jp-jft-l18",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M4: Work",
+   "order": 393,
+   "title": "Tools and Instructions",
+   "titleMm": "ကိရိယာများနှင့် ညွှန်ကြားချက်များ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Tools and Instructions» (ကိရိယာများနှင့် ညွှန်ကြားချက်များ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ညွှန်ကြားချက်များတွင် 〜てください (ကျေးဇူးပြု၍ လုပ်ပါ)၊ 〜ないでください (မလုပ်ပါနှင့်) ပုံစံများ အသုံးများသည်။ ပစ္စည်းအမည်နှင့် အရေအတွက်ကို တိတိကျကျ နားထောင်ပါ။",
+     "examples": [
+      {
+       "target": "この箱を運んでください。",
+       "reading": "kono hako o hakonde kudasai.",
+       "meaningMm": "ဤပုံးကို သယ်ပေးပါ။"
+      },
+      {
+       "target": "道具を片付けてください。",
+       "reading": "dougu o katazukete kudasai.",
+       "meaningMm": "ကိရိယာများကို သိမ်းပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ညွှန်ကြားချက် နားမလည်လျှင် ပြန်မေးပါ။ အလုပ်ပြီးလျှင် ကိရိယာများကို မူလနေရာတွင် ပြန်ထားပါ (片付ける)။",
+     "examples": [
+      {
+       "target": "ここに置かないでください。",
+       "reading": "koko ni okanaide kudasai.",
+       "meaningMm": "ဤနေရာတွင် မထားပါနှင့်။"
+      },
+      {
+       "target": "この機械を使ってください。",
+       "reading": "kono kikai o tsukatte kudasai.",
+       "meaningMm": "ဤစက်ကို သုံးပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ညွှန်ကြားချက် သုံးခုကို နားထောင်ပြီး လုပ်ဆောင်ပုံကို ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "部品を作っています。",
+       "reading": "buhin o tsukutte imasu.",
+       "meaningMm": "အစိတ်အပိုင်းများ ထုတ်လုပ်နေသည်။"
+      },
+      {
+       "target": "荷物が重いです。",
+       "reading": "nimotsu ga omoi desu.",
+       "meaningMm": "ပစ္စည်းက လေးသည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "道具",
+     "reading": "どうぐ",
+     "meaningMm": "ကိရိယာ"
+    },
+    {
+     "word": "機械",
+     "reading": "きかい",
+     "meaningMm": "စက်"
+    },
+    {
+     "word": "箱",
+     "reading": "はこ",
+     "meaningMm": "ပုံး"
+    },
+    {
+     "word": "荷物",
+     "reading": "にもつ",
+     "meaningMm": "ပစ္စည်း/အထုပ်"
+    },
+    {
+     "word": "重い",
+     "reading": "おもい",
+     "meaningMm": "လေးသော"
+    },
+    {
+     "word": "軽い",
+     "reading": "かるい",
+     "meaningMm": "ပေါ့သော"
+    },
+    {
+     "word": "使う",
+     "reading": "つかう",
+     "meaningMm": "သုံးသည်"
+    },
+    {
+     "word": "作る",
+     "reading": "つくる",
+     "meaningMm": "လုပ်သည်/ထုတ်လုပ်သည်"
+    },
+    {
+     "word": "運ぶ",
+     "reading": "はこぶ",
+     "meaningMm": "သယ်သည်"
+    },
+    {
+     "word": "壊れる",
+     "reading": "こわれる",
+     "meaningMm": "ပျက်သည်"
+    },
+    {
+     "word": "直す",
+     "reading": "なおす",
+     "meaningMm": "ပြင်သည်"
+    },
+    {
+     "word": "手袋",
+     "reading": "てぶくろ",
+     "meaningMm": "လက်အိတ်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "この箱をあそこへ運んでください。",
+     "reading": "kono hako o asoko e hakonde kudasai.",
+     "meaningMm": "ဤပုံးကို ဟိုနေရာသို့ သယ်ပေးပါ။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい。重いですね。手伝ってください。",
+     "reading": "hai. omoi desu ne. tetsudatte kudasai.",
+     "meaningMm": "ဟုတ်ကဲ့။ လေးတယ်နော်။ ကူညီပေးပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "いいですよ。一緒に運びましょう。",
+     "reading": "ii desu yo. issho ni hakobimashou.",
+     "meaningMm": "ရပါတယ်။ အတူတူ သယ်ကြစို့။"
+    },
+    {
+     "speaker": "B",
+     "target": "ありがとうございます。",
+     "reading": "arigatou gozaimasu.",
+     "meaningMm": "ကျေးဇူးတင်ပါတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「〜ないでください」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "လုပ်ပေးပါ",
+      "မလုပ်ပါနှင့်",
+      "လုပ်ပြီးပြီ",
+      "လုပ်ချင်သည်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "တားမြစ်ညွှန်ကြားချက် ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「片付ける」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "ပစ်ချသည်",
+      "သိမ်းဆည်းသည်",
+      "ဝယ်သည်",
+      "ပြင်သည်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "片付ける သည် သိမ်းဆည်းခြင်း ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「道具」の意味として正しいものはどれですか。(«道具» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ပစ္စည်း/အထုပ်",
+      "ကိရိယာ",
+      "သုံးသည်",
+      "ပျက်သည်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「道具」(どうぐ) သည် «ကိရိယာ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「機械」の読み方として正しいものはどれですか。(«機械» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "おもい",
+      "つくる",
+      "きかい",
+      "なおす"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「機械」ကို «きかい» ဟု ဖတ်ပြီး «စက်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「箱」の意味として正しいものはどれですか。(«箱» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ပေါ့သော",
+      "သယ်သည်",
+      "လက်အိတ်",
+      "ပုံး"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「箱」(はこ) သည် «ပုံး» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "work"
+   ]
+  },
+  {
+   "id": "jp-jft-l19",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M4: Work",
+   "order": 394,
+   "title": "Shifts, Overtime and Leave",
+   "titleMm": "အလှည့်၊ အချိန်ပိုနှင့် ခွင့်",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Shifts, Overtime and Leave» (အလှည့်၊ အချိန်ပိုနှင့် ခွင့်) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "အလုပ်အလှည့် (シフト)၊ အချိန်ပို (残業)၊ ခွင့် (休み) အကြောင်း ပြောတတ်ရမည်။ ခွင့်တောင်းရာတွင် အကြောင်းပြချက်နှင့် ရက်ကို ကြိုတင် ပြောပါ။ နေမကောင်းလျှင် အလုပ်မစမီ ဖုန်းဆက်ပါ။",
+     "examples": [
+      {
+       "target": "今日は残業があります。",
+       "reading": "kyou wa zangyou ga arimasu.",
+       "meaningMm": "ယနေ့ အချိန်ပို ရှိသည်။"
+      },
+      {
+       "target": "明日、休んでもいいですか。",
+       "reading": "ashita, yasunde mo ii desu ka.",
+       "meaningMm": "မနက်ဖြန် နားလို့ ရပါသလား။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "「明日、休んでもいいですか」(မနက်ဖြန် နားလို့ ရပါသလား) ဟု ခွင့်တောင်းနိုင်သည်။ လစာ (給料) ရက်နှင့် နားချိန် (休憩) ကိုလည်း သိထားပါ။",
+     "examples": [
+      {
+       "target": "熱があります。今日は休みます。",
+       "reading": "netsu ga arimasu. kyou wa yasumimasu.",
+       "meaningMm": "အဖျား ရှိပါတယ်။ ယနေ့ နားပါမည်။"
+      },
+      {
+       "target": "休憩は15分です。",
+       "reading": "kyuukei wa juugofun desu.",
+       "meaningMm": "အနားယူချိန်က ဆယ့်ငါးမိနစ် ဖြစ်သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ခွင့်တစ်ရက် တောင်းသော စကားပြောကို လေ့ကျင့်ပါ။",
+     "examples": [
+      {
+       "target": "給料は月末です。",
+       "reading": "kyuuryou wa getsumatsu desu.",
+       "meaningMm": "လစာက လကုန်တွင် ရသည်။"
+      },
+      {
+       "target": "シフトを確認しました。",
+       "reading": "shifuto o kakunin shimashita.",
+       "meaningMm": "အလှည့်ဇယားကို အတည်ပြုခဲ့သည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "仕事",
+     "reading": "しごと",
+     "meaningMm": "အလုပ်"
+    },
+    {
+     "word": "残業",
+     "reading": "ざんぎょう",
+     "meaningMm": "အချိန်ပိုအလုပ်"
+    },
+    {
+     "word": "給料",
+     "reading": "きゅうりょう",
+     "meaningMm": "လစာ"
+    },
+    {
+     "word": "休憩",
+     "reading": "きゅうけい",
+     "meaningMm": "အနားယူချိန်"
+    },
+    {
+     "word": "休み",
+     "reading": "やすみ",
+     "meaningMm": "နားရက်"
+    },
+    {
+     "word": "休む",
+     "reading": "やすむ",
+     "meaningMm": "နားသည်"
+    },
+    {
+     "word": "熱",
+     "reading": "ねつ",
+     "meaningMm": "အဖျား"
+    },
+    {
+     "word": "風邪",
+     "reading": "かぜ",
+     "meaningMm": "အအေးမိခြင်း"
+    },
+    {
+     "word": "市役所",
+     "reading": "しやくしょ",
+     "meaningMm": "မြို့တော်ခန်းမ"
+    },
+    {
+     "word": "確認",
+     "reading": "かくにん",
+     "meaningMm": "အတည်ပြုခြင်း"
+    },
+    {
+     "word": "連絡",
+     "reading": "れんらく",
+     "meaningMm": "ဆက်သွယ်ခြင်း"
+    },
+    {
+     "word": "上司",
+     "reading": "じょうし",
+     "meaningMm": "အထက်အရာရှိ"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "すみません、明日休んでもいいですか。",
+     "reading": "sumimasen, ashita yasunde mo ii desu ka.",
+     "meaningMm": "ခွင့်လွှတ်ပါ၊ မနက်ဖြန် နားလို့ ရပါသလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "どうしてですか。",
+     "reading": "doushite desu ka.",
+     "meaningMm": "ဘာကြောင့်လဲ။"
+    },
+    {
+     "speaker": "A",
+     "target": "市役所へ行きます。",
+     "reading": "shiyakusho e ikimasu.",
+     "meaningMm": "မြို့တော်ခန်းမသို့ သွားပါမည်။"
+    },
+    {
+     "speaker": "B",
+     "target": "分かりました。気をつけて。",
+     "reading": "wakarimashita. ki o tsukete.",
+     "meaningMm": "နားလည်ပါတယ်။ သတိထားသွားပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「残業」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "နားရက်",
+      "အချိန်ပိုအလုပ်",
+      "လစာ",
+      "အစည်းအဝေး"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "残業 သည် အချိန်ပိုအလုပ် ဖြစ်သည်။"
+    },
+    {
+     "prompt": "ခွင့်တောင်းသော ဝါကျမှာ အဘယ်နည်း။",
+     "options": [
+      "休みますか",
+      "休んでもいいですか",
+      "休んでください",
+      "休みたいです"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "〜てもいいですか သည် ခွင့်တောင်းပုံစံ ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「残業」の意味として正しいものはどれですか。(«残業» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "နားရက်",
+      "အအေးမိခြင်း",
+      "အချိန်ပိုအလုပ်",
+      "ဆက်သွယ်ခြင်း"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「残業」(ざんぎょう) သည် «အချိန်ပိုအလုပ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「仕事」の読み方として正しいものはどれですか。(«仕事» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "きゅうけい",
+      "ねつ",
+      "かくにん",
+      "しごと"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「仕事」ကို «しごと» ဟု ဖတ်ပြီး «အလုပ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「給料」の意味として正しいものはどれですか。(«給料» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "လစာ",
+      "နားသည်",
+      "မြို့တော်ခန်းမ",
+      "အထက်အရာရှိ"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「給料」(きゅうりょう) သည် «လစာ» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "work"
+   ]
+  },
+  {
+   "id": "jp-jft-l20",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M4: Work",
+   "order": 395,
+   "title": "Asking Your Supervisor",
+   "titleMm": "အထက်အရာရှိကို မေးမြန်းခြင်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Asking Your Supervisor» (အထက်အရာရှိကို မေးမြန်းခြင်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "မေးခွန်းမေးရာတွင် 「すみません」ဖြင့် စတင်ပြီး ယဉ်ကျေးစွာ မေးပါ။ 「〜はどこですか」「〜はどうしますか」「手伝ってください」စသော ပုံစံများကို သုံးနိုင်သည်။",
+     "examples": [
+      {
+       "target": "すみません、質問があります。",
+       "reading": "sumimasen, shitsumon ga arimasu.",
+       "meaningMm": "ခွင့်လွှတ်ပါ၊ မေးခွန်း ရှိပါတယ်။"
+      },
+      {
+       "target": "これはどう使いますか。",
+       "reading": "kore wa dou tsukaimasu ka.",
+       "meaningMm": "ဒါကို ဘယ်လို သုံးရမလဲ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အဖြေကို မှတ်စုရေးထားပါ။ နားမလည်လျှင် 「もう一度お願いします」「ゆっくり話してください」ဟု တောင်းဆိုပါ။",
+     "examples": [
+      {
+       "target": "手伝ってください。",
+       "reading": "tetsudatte kudasai.",
+       "meaningMm": "ကူညီပေးပါ။"
+      },
+      {
+       "target": "ゆっくり話してください。",
+       "reading": "yukkuri hanashite kudasai.",
+       "meaningMm": "ဖြည်းဖြည်း ပြောပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "အလုပ်ခွင် မေးခွန်းသုံးခုကို ယဉ်ကျေးစွာ မေးကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "分かりました。ありがとうございます。",
+       "reading": "wakarimashita. arigatou gozaimasu.",
+       "meaningMm": "နားလည်ပါတယ်။ ကျေးဇူးတင်ပါတယ်။"
+      },
+      {
+       "target": "後で連絡します。",
+       "reading": "ato de renraku shimasu.",
+       "meaningMm": "နောက်မှ ဆက်သွယ်ပါမည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "質問",
+     "reading": "しつもん",
+     "meaningMm": "မေးခွန်း"
+    },
+    {
+     "word": "答え",
+     "reading": "こたえ",
+     "meaningMm": "အဖြေ"
+    },
+    {
+     "word": "意味",
+     "reading": "いみ",
+     "meaningMm": "အဓိပ္ပာယ်"
+    },
+    {
+     "word": "言葉",
+     "reading": "ことば",
+     "meaningMm": "စကားလုံး"
+    },
+    {
+     "word": "もう一度",
+     "reading": "もういちど",
+     "meaningMm": "နောက်တစ်ကြိမ်"
+    },
+    {
+     "word": "ゆっくり",
+     "reading": "ゆっくり",
+     "meaningMm": "ဖြည်းဖြည်း"
+    },
+    {
+     "word": "相談",
+     "reading": "そうだん",
+     "meaningMm": "တိုင်ပင်ခြင်း"
+    },
+    {
+     "word": "連絡",
+     "reading": "れんらく",
+     "meaningMm": "ဆက်သွယ်ခြင်း"
+    },
+    {
+     "word": "確認",
+     "reading": "かくにん",
+     "meaningMm": "အတည်ပြုခြင်း"
+    },
+    {
+     "word": "上司",
+     "reading": "じょうし",
+     "meaningMm": "အထက်အရာရှိ"
+    },
+    {
+     "word": "機械",
+     "reading": "きかい",
+     "meaningMm": "စက်"
+    },
+    {
+     "word": "道具",
+     "reading": "どうぐ",
+     "meaningMm": "ကိရိယာ"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "すみません、この機械はどう使いますか。",
+     "reading": "sumimasen, kono kikai wa dou tsukaimasu ka.",
+     "meaningMm": "ခွင့်လွှတ်ပါ၊ ဤစက်ကို ဘယ်လို သုံးရမလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "まず、ここを押してください。",
+     "reading": "mazu, koko o oshite kudasai.",
+     "meaningMm": "အရင် ဤနေရာကို နှိပ်ပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "分かりました。次はどうしますか。",
+     "reading": "wakarimashita. tsugi wa dou shimasu ka.",
+     "meaningMm": "နားလည်ပါတယ်။ နောက်တစ်ဆင့် ဘာလုပ်ရမလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "緑のボタンを押してください。",
+     "reading": "midori no botan o oshite kudasai.",
+     "meaningMm": "အစိမ်းရောင် ခလုတ်ကို နှိပ်ပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "မေးခွန်းစတင်ရာတွင် ယဉ်ကျေးသော စကားမှာ အဘယ်နည်း။",
+     "options": [
+      "ねえ",
+      "すみません",
+      "ちょっと",
+      "おい"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "すみません ဖြင့် စတင်ခြင်းက ယဉ်ကျေးသည်။"
+    },
+    {
+     "prompt": "「ゆっくり話してください」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "ကျယ်ကျယ် ပြောပါ",
+      "ဖြည်းဖြည်း ပြောပါ",
+      "မြန်မြန် ပြောပါ",
+      "မပြောပါနှင့်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "ゆっくり သည် ဖြည်းဖြည်း ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「質問」の意味として正しいものはどれですか。(«質問» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "စကားလုံး",
+      "တိုင်ပင်ခြင်း",
+      "အထက်အရာရှိ",
+      "မေးခွန်း"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「質問」(しつもん) သည် «မေးခွန်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「答え」の読み方として正しいものはどれですか。(«答え» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "こたえ",
+      "もういちど",
+      "れんらく",
+      "きかい"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「答え」ကို «こたえ» ဟု ဖတ်ပြီး «အဖြေ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「意味」の意味として正しいものはどれですか。(«意味» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ဖြည်းဖြည်း",
+      "အဓိပ္ပာယ်",
+      "အတည်ပြုခြင်း",
+      "ကိရိယာ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「意味」(いみ) သည် «အဓိပ္ပာယ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "work"
+   ]
+  },
+  {
+   "id": "jp-jft-l21",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M5: Services",
+   "order": 396,
+   "title": "City Office and Forms",
+   "titleMm": "မြို့တော်ခန်းမနှင့် ဖောင်များ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«City Office and Forms» (မြို့တော်ခန်းမနှင့် ဖောင်များ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "မြို့တော်ခန်းမ (市役所) တွင် လိပ်စာပြောင်းခြင်း၊ အာမခံ စသော လုပ်ငန်းများ လုပ်ရသည်။ 在留カード (နေထိုင်ခွင့်ကတ်) နှင့် ပတ်စ်ပို့ကို ယူသွားပါ။ ဖောင်တွင် အမည်၊ လိပ်စာ၊ မွေးသက္ကရာဇ် ဖြည့်ရသည်။",
+     "examples": [
+      {
+       "target": "市役所へ行きました。",
+       "reading": "shiyakusho e ikimashita.",
+       "meaningMm": "မြို့တော်ခန်းမသို့ သွားခဲ့သည်။"
+      },
+      {
+       "target": "申込書に記入してください。",
+       "reading": "moushikomisho ni kinyuu shite kudasai.",
+       "meaningMm": "လျှောက်လွှာတွင် ဖြည့်ပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ဖောင်ဖြည့်ရာတွင် ကာတာကာနာဖြင့် အမည် ရေးလေ့ ရှိသည်။ နားမလည်လျှင် 「書き方を教えてください」ဟု မေးပါ။",
+     "examples": [
+      {
+       "target": "在留カードを見せてください。",
+       "reading": "zairyuu kaado o misete kudasai.",
+       "meaningMm": "နေထိုင်ခွင့်ကတ် ပြပါ။"
+      },
+      {
+       "target": "住所を変更しました。",
+       "reading": "juusho o henkou shimashita.",
+       "meaningMm": "လိပ်စာ ပြောင်းခဲ့သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကိုယ့်အမည်၊ လိပ်စာ၊ မွေးသက္ကရာဇ်ကို ဂျပန်လို ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "ここにサインしてください。",
+       "reading": "koko ni sain shite kudasai.",
+       "meaningMm": "ဤနေရာတွင် လက်မှတ် ထိုးပါ။"
+      },
+      {
+       "target": "書き方を教えてください。",
+       "reading": "kakikata o oshiete kudasai.",
+       "meaningMm": "ရေးပုံ ပြောပြပေးပါ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "市役所",
+     "reading": "しやくしょ",
+     "meaningMm": "မြို့တော်ခန်းမ"
+    },
+    {
+     "word": "書類",
+     "reading": "しょるい",
+     "meaningMm": "စာရွက်စာတမ်း"
+    },
+    {
+     "word": "申込書",
+     "reading": "もうしこみしょ",
+     "meaningMm": "လျှောက်လွှာ"
+    },
+    {
+     "word": "記入",
+     "reading": "きにゅう",
+     "meaningMm": "ဖြည့်စွက်ခြင်း"
+    },
+    {
+     "word": "サイン",
+     "reading": "サイン",
+     "meaningMm": "လက်မှတ်"
+    },
+    {
+     "word": "パスポート",
+     "reading": "パスポート",
+     "meaningMm": "ပတ်စ်ပို့"
+    },
+    {
+     "word": "在留カード",
+     "reading": "ざいりゅうカード",
+     "meaningMm": "နေထိုင်ခွင့်ကတ်"
+    },
+    {
+     "word": "変更",
+     "reading": "へんこう",
+     "meaningMm": "ပြောင်းလဲခြင်း"
+    },
+    {
+     "word": "生年月日",
+     "reading": "せいねんがっぴ",
+     "meaningMm": "မွေးသက္ကရာဇ်"
+    },
+    {
+     "word": "国籍",
+     "reading": "こくせき",
+     "meaningMm": "နိုင်ငံသား"
+    },
+    {
+     "word": "職業",
+     "reading": "しょくぎょう",
+     "meaningMm": "အလုပ်အကိုင်"
+    },
+    {
+     "word": "住所",
+     "reading": "じゅうしょ",
+     "meaningMm": "လိပ်စာ"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "すみません、住所の変更をお願いします。",
+     "reading": "sumimasen, juusho no henkou o onegai shimasu.",
+     "meaningMm": "ခွင့်လွှတ်ပါ၊ လိပ်စာပြောင်းခြင်း လုပ်ပေးပါ။"
+    },
+    {
+     "speaker": "B",
+     "target": "在留カードを見せてください。",
+     "reading": "zairyuu kaado o misete kudasai.",
+     "meaningMm": "နေထိုင်ခွင့်ကတ် ပြပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "はい、どうぞ。",
+     "reading": "hai, douzo.",
+     "meaningMm": "ဟုတ်ကဲ့၊ ရော့ပါ။"
+    },
+    {
+     "speaker": "B",
+     "target": "この書類に新しい住所を書いてください。",
+     "reading": "kono shorui ni atarashii juusho o kaite kudasai.",
+     "meaningMm": "ဤစာရွက်တွင် လိပ်စာအသစ် ရေးပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「在留カード」သည် အဘယ်နည်း။",
+     "options": [
+      "ဘဏ်ကတ်",
+      "နေထိုင်ခွင့်ကတ်",
+      "အာမခံကတ်",
+      "စာကြည့်တိုက်ကတ်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "在留カード သည် နေထိုင်ခွင့်ကတ် ဖြစ်သည်။"
+    },
+    {
+     "prompt": "ဖောင်ဖြည့်ခြင်းကို မည်သို့ ခေါ်သနည်း။",
+     "options": [
+      "記入",
+      "禁止",
+      "無料",
+      "案内"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "記入 သည် ဖြည့်စွက်ခြင်း ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「市役所」の意味として正しいものはどれですか。(«市役所» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "မြို့တော်ခန်းမ",
+      "ဖြည့်စွက်ခြင်း",
+      "နေထိုင်ခွင့်ကတ်",
+      "နိုင်ငံသား"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「市役所」(しやくしょ) သည် «မြို့တော်ခန်းမ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「書類」の読み方として正しいものはどれですか。(«書類» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "サイン",
+      "しょるい",
+      "へんこう",
+      "しょくぎょう"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「書類」ကို «しょるい» ဟု ဖတ်ပြီး «စာရွက်စာတမ်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「申込書」の意味として正しいものはどれですか。(«申込書» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ပတ်စ်ပို့",
+      "မွေးသက္ကရာဇ်",
+      "လျှောက်လွှာ",
+      "လိပ်စာ"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「申込書」(もうしこみしょ) သည် «လျှောက်လွှာ» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "services"
+   ]
+  },
+  {
+   "id": "jp-jft-l22",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M5: Services",
+   "order": 397,
+   "title": "Bank and Post Office",
+   "titleMm": "ဘဏ်နှင့် စာတိုက်",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Bank and Post Office» (ဘဏ်နှင့် စာတိုက်) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ဘဏ်တွင် အကောင့်ဖွင့်ခြင်း၊ ငွေလွှဲခြင်း (送金) လုပ်နိုင်သည်။ စာတိုက်တွင် ပစ္စည်းပို့ခြင်း၊ မိသားစုထံ ငွေပို့ခြင်း လုပ်နိုင်သည်။ မှတ်ပုံတင်ကတ်များ ယူသွားပါ။",
+     "examples": [
+      {
+       "target": "銀行でお金を下ろしました。",
+       "reading": "ginkou de okane o oroshimashita.",
+       "meaningMm": "ဘဏ်တွင် ငွေ ထုတ်ခဲ့သည်။"
+      },
+      {
+       "target": "郵便局で荷物を送りました。",
+       "reading": "yuubinkyoku de nimotsu o okurimashita.",
+       "meaningMm": "စာတိုက်တွင် ပစ္စည်း ပို့ခဲ့သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ငွေလွှဲရာတွင် လက်ခံသူအမည်၊ အကောင့်နံပါတ်ကို တိတိကျကျ စစ်ပါ။ ပြေစာကို သိမ်းထားပါ။",
+     "examples": [
+      {
+       "target": "家族にお金を送ります。",
+       "reading": "kazoku ni okane o okurimasu.",
+       "meaningMm": "မိသားစုထံ ငွေ ပို့သည်။"
+      },
+      {
+       "target": "口座を作りたいです。",
+       "reading": "kouza o tsukuritai desu.",
+       "meaningMm": "အကောင့် ဖွင့်ချင်ပါတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ပစ္စည်းပို့သော စကားပြောကို လေ့ကျင့်ပါ။",
+     "examples": [
+      {
+       "target": "手数料はいくらですか。",
+       "reading": "tesuuryou wa ikura desu ka.",
+       "meaningMm": "ဝန်ဆောင်ခ ဘယ်လောက်လဲ။"
+      },
+      {
+       "target": "レシートをください。",
+       "reading": "reshiito o kudasai.",
+       "meaningMm": "ပြေစာ ပေးပါ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "銀行",
+     "reading": "ぎんこう",
+     "meaningMm": "ဘဏ်"
+    },
+    {
+     "word": "郵便局",
+     "reading": "ゆうびんきょく",
+     "meaningMm": "စာတိုက်"
+    },
+    {
+     "word": "お金",
+     "reading": "おかね",
+     "meaningMm": "ငွေ"
+    },
+    {
+     "word": "財布",
+     "reading": "さいふ",
+     "meaningMm": "ပိုက်ဆံအိတ်"
+    },
+    {
+     "word": "荷物",
+     "reading": "にもつ",
+     "meaningMm": "ပစ္စည်း/အထုပ်"
+    },
+    {
+     "word": "家族",
+     "reading": "かぞく",
+     "meaningMm": "မိသားစု"
+    },
+    {
+     "word": "住所",
+     "reading": "じゅうしょ",
+     "meaningMm": "လိပ်စာ"
+    },
+    {
+     "word": "番号",
+     "reading": "ばんごう",
+     "meaningMm": "နံပါတ်"
+    },
+    {
+     "word": "レシート",
+     "reading": "レシート",
+     "meaningMm": "ပြေစာ"
+    },
+    {
+     "word": "書類",
+     "reading": "しょるい",
+     "meaningMm": "စာရွက်စာတမ်း"
+    },
+    {
+     "word": "パスポート",
+     "reading": "パスポート",
+     "meaningMm": "ပတ်စ်ပို့"
+    },
+    {
+     "word": "在留カード",
+     "reading": "ざいりゅうカード",
+     "meaningMm": "နေထိုင်ခွင့်ကတ်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "ミャンマーへ荷物を送りたいです。",
+     "reading": "Myanmaa e nimotsu o okuritai desu.",
+     "meaningMm": "မြန်မာသို့ ပစ္စည်း ပို့ချင်ပါတယ်။"
+    },
+    {
+     "speaker": "B",
+     "target": "重さはどのくらいですか。",
+     "reading": "omosa wa dono kurai desu ka.",
+     "meaningMm": "အလေးချိန် ဘယ်လောက် ရှိသလဲ။"
+    },
+    {
+     "speaker": "A",
+     "target": "3キロです。いくらですか。",
+     "reading": "san kiro desu. ikura desu ka.",
+     "meaningMm": "သုံးကီလို ဖြစ်သည်။ ဘယ်လောက်လဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "4500円です。",
+     "reading": "yonsen gohyaku en desu.",
+     "meaningMm": "ယန်း ၄၅၀၀ ဖြစ်သည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「送金」နှင့် ဆက်စပ်သော လုပ်ငန်းမှာ အဘယ်နည်း။",
+     "options": [
+      "ငွေလွှဲခြင်း",
+      "စာအုပ်ငှားခြင်း",
+      "ဆေးစစ်ခြင်း",
+      "လက်မှတ်ဝယ်ခြင်း"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "送金 သည် ငွေလွှဲခြင်း ဖြစ်သည်။"
+    },
+    {
+     "prompt": "စာတိုက်ကို ဂျပန်လို မည်သို့ ခေါ်သနည်း။",
+     "options": [
+      "銀行",
+      "郵便局",
+      "市役所",
+      "図書館"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "郵便局 သည် စာတိုက် ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「銀行」の意味として正しいものはどれですか。(«銀行» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ပိုက်ဆံအိတ်",
+      "ဘဏ်",
+      "လိပ်စာ",
+      "စာရွက်စာတမ်း"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「銀行」(ぎんこう) သည် «ဘဏ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「郵便局」の読み方として正しいものはどれですか。(«郵便局» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "にもつ",
+      "ばんごう",
+      "ゆうびんきょく",
+      "パスポート"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「郵便局」ကို «ゆうびんきょく» ဟု ဖတ်ပြီး «စာတိုက်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「お金」の意味として正しいものはどれですか。(«お金» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "မိသားစု",
+      "ပြေစာ",
+      "နေထိုင်ခွင့်ကတ်",
+      "ငွေ"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「お金」(おかね) သည် «ငွေ» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "services"
+   ]
+  },
+  {
+   "id": "jp-jft-l23",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M5: Services",
+   "order": 398,
+   "title": "At the Clinic",
+   "titleMm": "ဆေးခန်းတွင်",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«At the Clinic» (ဆေးခန်းတွင်) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "နေမကောင်းလျှင် ဆေးခန်း/ဆေးရုံတွင် လက္ခဏာကို ပြောတတ်ရမည်။ 「熱があります」「頭が痛いです」「咳が出ます」စသော ဝါကျများ အသုံးဝင်သည်။ အာမခံကတ် ယူသွားပါ။",
+     "examples": [
+      {
+       "target": "熱があります。",
+       "reading": "netsu ga arimasu.",
+       "meaningMm": "အဖျား ရှိပါတယ်။"
+      },
+      {
+       "target": "頭が痛いです。",
+       "reading": "atama ga itai desu.",
+       "meaningMm": "ဦးခေါင်း ကိုက်ပါတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "ဆေးသောက်ပုံကို သေချာ နားထောင်ပါ။ တစ်နေ့ သုံးကြိမ် အစာစားပြီးနောက် စသည်ဖြင့် မှာလေ့ ရှိသည်။ နားမလည်လျှင် ပြန်မေးပါ။",
+     "examples": [
+      {
+       "target": "咳が出ます。",
+       "reading": "seki ga demasu.",
+       "meaningMm": "ချောင်း ဆိုးပါတယ်။"
+      },
+      {
+       "target": "薬を飲んでください。",
+       "reading": "kusuri o nonde kudasai.",
+       "meaningMm": "ဆေး သောက်ပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကိုယ့်လက္ခဏာ နှစ်ခုကို ဂျပန်လို ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "保険証を持って来てください。",
+       "reading": "hokenshou o motte kite kudasai.",
+       "meaningMm": "အာမခံကတ် ယူလာပါ။"
+      },
+      {
+       "target": "病院の予約をしました。",
+       "reading": "byouin no yoyaku o shimashita.",
+       "meaningMm": "ဆေးရုံ ကြိုတင်မှာယူခဲ့သည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "病院",
+     "reading": "びょういん",
+     "meaningMm": "ဆေးရုံ"
+    },
+    {
+     "word": "薬",
+     "reading": "くすり",
+     "meaningMm": "ဆေး"
+    },
+    {
+     "word": "熱",
+     "reading": "ねつ",
+     "meaningMm": "အဖျား"
+    },
+    {
+     "word": "頭",
+     "reading": "あたま",
+     "meaningMm": "ဦးခေါင်း"
+    },
+    {
+     "word": "お腹",
+     "reading": "おなか",
+     "meaningMm": "ဗိုက်"
+    },
+    {
+     "word": "喉",
+     "reading": "のど",
+     "meaningMm": "လည်ချောင်း"
+    },
+    {
+     "word": "咳",
+     "reading": "せき",
+     "meaningMm": "ချောင်းဆိုး"
+    },
+    {
+     "word": "風邪",
+     "reading": "かぜ",
+     "meaningMm": "အအေးမိခြင်း"
+    },
+    {
+     "word": "痛い",
+     "reading": "いたい",
+     "meaningMm": "နာသော"
+    },
+    {
+     "word": "保険",
+     "reading": "ほけん",
+     "meaningMm": "အာမခံ"
+    },
+    {
+     "word": "予約",
+     "reading": "よやく",
+     "meaningMm": "ကြိုတင်မှာယူခြင်း"
+    },
+    {
+     "word": "診察",
+     "reading": "しんさつ",
+     "meaningMm": "ဆေးစစ်ခြင်း"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "どうしましたか。",
+     "reading": "dou shimashita ka.",
+     "meaningMm": "ဘာဖြစ်လာသလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "昨日から熱があります。喉も痛いです。",
+     "reading": "kinou kara netsu ga arimasu. nodo mo itai desu.",
+     "meaningMm": "မနေ့ကတည်းက အဖျား ရှိပါတယ်။ လည်ချောင်းလည်း နာပါတယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "口を開けてください。風邪ですね。",
+     "reading": "kuchi o akete kudasai. kaze desu ne.",
+     "meaningMm": "ပါးစပ် ဖွင့်ပါ။ အအေးမိတာပါ။"
+    },
+    {
+     "speaker": "B",
+     "target": "薬をお願いします。",
+     "reading": "kusuri o onegai shimasu.",
+     "meaningMm": "ဆေး ပေးပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「喉が痛いです」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "ဗိုက် နာသည်",
+      "လည်ချောင်း နာသည်",
+      "ခေါင်း ကိုက်သည်",
+      "ခြေထောက် နာသည်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "喉 သည် လည်ချောင်း ဖြစ်သည်။"
+    },
+    {
+     "prompt": "ဆေးခန်းသွားလျှင် ယူသွားရမည့်အရာမှာ အဘယ်နည်း။",
+     "options": [
+      "အာမခံကတ်",
+      "စာအုပ်",
+      "ထီး",
+      "လက်မှတ်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "保険証 (အာမခံကတ်) ယူသွားရမည်။"
+    },
+    {
+     "prompt": "「病院」の意味として正しいものはどれですか。(«病院» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ဦးခေါင်း",
+      "ချောင်းဆိုး",
+      "ဆေးရုံ",
+      "အာမခံ"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「病院」(びょういん) သည် «ဆေးရုံ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「薬」の読み方として正しいものはどれですか。(«薬» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "おなか",
+      "かぜ",
+      "よやく",
+      "くすり"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「薬」ကို «くすり» ဟု ဖတ်ပြီး «ဆေး» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「熱」の意味として正しいものはどれですか。(«熱» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "အဖျား",
+      "လည်ချောင်း",
+      "နာသော",
+      "ဆေးစစ်ခြင်း"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「熱」(ねつ) သည် «အဖျား» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "services"
+   ]
+  },
+  {
+   "id": "jp-jft-l24",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M5: Services",
+   "order": 399,
+   "title": "Phone Calls and Messages",
+   "titleMm": "ဖုန်းခေါ်ခြင်းနှင့် မက်ဆေ့ချ်များ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Phone Calls and Messages» (ဖုန်းခေါ်ခြင်းနှင့် မက်ဆေ့ချ်များ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ဖုန်းပြောရာတွင် ကိုယ့်အမည်ကို အရင် ပြောပါ။ 「〜さんをお願いします」(〜ကို ခေါ်ပေးပါ)၊ 「後で電話します」(နောက်မှ ဖုန်းဆက်မည်) စသော ပုံစံများ သုံးသည်။",
+     "examples": [
+      {
+       "target": "もしもし、アウンです。",
+       "reading": "moshimoshi, Aun desu.",
+       "meaningMm": "ဟယ်လို၊ အောင် ဖြစ်ပါတယ်။"
+      },
+      {
+       "target": "田中さんをお願いします。",
+       "reading": "Tanaka san o onegai shimasu.",
+       "meaningMm": "Tanaka ကို ခေါ်ပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အရေးကြီးသော အချက်များကို မက်ဆေ့ချ်ဖြင့် ပို့လျှင် အမှား နည်းသည်။ နံပါတ်ကို တစ်လုံးချင်း အတည်ပြုပါ။",
+     "examples": [
+      {
+       "target": "後で電話します。",
+       "reading": "ato de denwa shimasu.",
+       "meaningMm": "နောက်မှ ဖုန်းဆက်ပါမည်။"
+      },
+      {
+       "target": "電話番号を教えてください。",
+       "reading": "denwa bangou o oshiete kudasai.",
+       "meaningMm": "ဖုန်းနံပါတ် ပြောပြပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "နေမကောင်း၍ အလုပ်ခွင့်တောင်းသော ဖုန်းစကားပြောကို လေ့ကျင့်ပါ။",
+     "examples": [
+      {
+       "target": "メッセージを送りました。",
+       "reading": "messeeji o okurimashita.",
+       "meaningMm": "မက်ဆေ့ချ် ပို့ခဲ့သည်။"
+      },
+      {
+       "target": "連絡先を教えてください。",
+       "reading": "renrakusaki o oshiete kudasai.",
+       "meaningMm": "ဆက်သွယ်ရန် ပြောပြပေးပါ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "電話",
+     "reading": "でんわ",
+     "meaningMm": "ဖုန်း"
+    },
+    {
+     "word": "携帯",
+     "reading": "けいたい",
+     "meaningMm": "လက်ကိုင်ဖုန်း"
+    },
+    {
+     "word": "番号",
+     "reading": "ばんごう",
+     "meaningMm": "နံပါတ်"
+    },
+    {
+     "word": "連絡",
+     "reading": "れんらく",
+     "meaningMm": "ဆက်သွယ်ခြင်း"
+    },
+    {
+     "word": "連絡先",
+     "reading": "れんらくさき",
+     "meaningMm": "ဆက်သွယ်ရန်လိပ်စာ"
+    },
+    {
+     "word": "緊急",
+     "reading": "きんきゅう",
+     "meaningMm": "အရေးပေါ်"
+    },
+    {
+     "word": "熱",
+     "reading": "ねつ",
+     "meaningMm": "အဖျား"
+    },
+    {
+     "word": "休む",
+     "reading": "やすむ",
+     "meaningMm": "နားသည်"
+    },
+    {
+     "word": "明日",
+     "reading": "あした",
+     "meaningMm": "မနက်ဖြန်"
+    },
+    {
+     "word": "今日",
+     "reading": "きょう",
+     "meaningMm": "ယနေ့"
+    },
+    {
+     "word": "名前",
+     "reading": "なまえ",
+     "meaningMm": "အမည်"
+    },
+    {
+     "word": "上司",
+     "reading": "じょうし",
+     "meaningMm": "အထက်အရာရှိ"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "もしもし、アウンです。熱があるので、今日は休みます。",
+     "reading": "moshimoshi, Aun desu. netsu ga aru node, kyou wa yasumimasu.",
+     "meaningMm": "ဟယ်လို၊ အောင်ပါ။ အဖျားရှိသောကြောင့် ယနေ့ နားပါမည်။"
+    },
+    {
+     "speaker": "B",
+     "target": "分かりました。お大事に。",
+     "reading": "wakarimashita. odaiji ni.",
+     "meaningMm": "နားလည်ပါတယ်။ ဂရုစိုက်ပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "ありがとうございます。明日、連絡します。",
+     "reading": "arigatou gozaimasu. ashita, renraku shimasu.",
+     "meaningMm": "ကျေးဇူးတင်ပါတယ်။ မနက်ဖြန် ဆက်သွယ်ပါမည်။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、お願いします。",
+     "reading": "hai, onegai shimasu.",
+     "meaningMm": "ဟုတ်ကဲ့၊ ကျေးဇူးပြုပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "ဖုန်းစပြောရာတွင် သုံးသောစကားမှာ အဘယ်နည်း။",
+     "options": [
+      "こんばんは",
+      "もしもし",
+      "いただきます",
+      "いらっしゃいませ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "もしもし ဖြင့် ဖုန်း စပြောသည်။"
+    },
+    {
+     "prompt": "「お大事に」သည် မည်သည့်အခါ ပြောသနည်း။",
+     "options": [
+      "နေမကောင်းသူအား",
+      "ဈေးဝယ်သူအား",
+      "ဧည့်သည်အား",
+      "ဆရာအား"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "နေမကောင်းသူအား ဂရုစိုက်ရန် ပြောသော စကား ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「電話」の意味として正しいものはどれですか。(«電話» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ဆက်သွယ်ခြင်း",
+      "အဖျား",
+      "ယနေ့",
+      "ဖုန်း"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「電話」(でんわ) သည် «ဖုန်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「携帯」の読み方として正しいものはどれですか。(«携帯» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "けいたい",
+      "れんらくさき",
+      "やすむ",
+      "なまえ"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「携帯」ကို «けいたい» ဟု ဖတ်ပြီး «လက်ကိုင်ဖုန်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「番号」の意味として正しいものはどれですか。(«番号» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "အရေးပေါ်",
+      "နံပါတ်",
+      "မနက်ဖြန်",
+      "အထက်အရာရှိ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「番号」(ばんごう) သည် «နံပါတ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "services"
+   ]
+  },
+  {
+   "id": "jp-jft-l25",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M5: Services",
+   "order": 400,
+   "title": "Housing and Neighbourhood Rules",
+   "titleMm": "နေအိမ်နှင့် ရပ်ကွက်စည်းကမ်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Housing and Neighbourhood Rules» (နေအိမ်နှင့် ရပ်ကွက်စည်းကမ်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ရပ်ကွက်စည်းကမ်းများတွင် အမှိုက်ခွဲခြားခြင်း၊ ဆူညံမှုရှောင်ခြင်း၊ စက်ဘီးရပ်နားခြင်း ပါဝင်သည်။ ဆိုင်းဘုတ်များတွင် 禁止 (တားမြစ်)၊ 注意 (သတိ) စကားလုံးများကို ဖတ်တတ်ရမည်။",
+     "examples": [
+      {
+       "target": "ごみを分けてください。",
+       "reading": "gomi o wakete kudasai.",
+       "meaningMm": "အမှိုက်ကို ခွဲခြားပေးပါ။"
+      },
+      {
+       "target": "ここは喫煙禁止です。",
+       "reading": "koko wa kitsuen kinshi desu.",
+       "meaningMm": "ဤနေရာတွင် ဆေးလိပ်သောက်ခြင်း တားမြစ်သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အိမ်နီးချင်းများနှင့် နှုတ်ဆက်ခြင်းက ကောင်းသော ဆက်ဆံရေး ဖြစ်စေသည်။ ပြဿနာရှိလျှင် စီမံခန့်ခွဲသူထံ တိုင်ပင်ပါ။",
+     "examples": [
+      {
+       "target": "夜は静かにしてください。",
+       "reading": "yoru wa shizuka ni shite kudasai.",
+       "meaningMm": "ညတွင် တိတ်ဆိတ်စွာ နေပေးပါ။"
+      },
+      {
+       "target": "自転車はここに置いてください。",
+       "reading": "jitensha wa koko ni oite kudasai.",
+       "meaningMm": "စက်ဘီးကို ဤနေရာတွင် ထားပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကိုယ့်ရပ်ကွက် စည်းကမ်းနှစ်ခုကို ဂျပန်လို ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "案内を見てください。",
+       "reading": "annai o mite kudasai.",
+       "meaningMm": "လမ်းညွှန် ကြည့်ပါ။"
+      },
+      {
+       "target": "注意書きを読んでください。",
+       "reading": "chuuigaki o yonde kudasai.",
+       "meaningMm": "သတိပေးစာ ဖတ်ပေးပါ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "家",
+     "reading": "いえ",
+     "meaningMm": "အိမ်"
+    },
+    {
+     "word": "部屋",
+     "reading": "へや",
+     "meaningMm": "အခန်း"
+    },
+    {
+     "word": "ごみ",
+     "reading": "ごみ",
+     "meaningMm": "အမှိုက်"
+    },
+    {
+     "word": "禁止",
+     "reading": "きんし",
+     "meaningMm": "တားမြစ်ခြင်း"
+    },
+    {
+     "word": "注意書き",
+     "reading": "ちゅういがき",
+     "meaningMm": "သတိပေးစာ"
+    },
+    {
+     "word": "案内",
+     "reading": "あんない",
+     "meaningMm": "လမ်းညွှန်"
+    },
+    {
+     "word": "静か",
+     "reading": "しずか",
+     "meaningMm": "တိတ်ဆိတ်သော"
+    },
+    {
+     "word": "にぎやか",
+     "reading": "にぎやか",
+     "meaningMm": "စည်ကားသော"
+    },
+    {
+     "word": "自転車",
+     "reading": "じてんしゃ",
+     "meaningMm": "စက်ဘီး"
+    },
+    {
+     "word": "近く",
+     "reading": "ちかく",
+     "meaningMm": "အနီး"
+    },
+    {
+     "word": "公園",
+     "reading": "こうえん",
+     "meaningMm": "ပန်းခြံ"
+    },
+    {
+     "word": "夜",
+     "reading": "よる",
+     "meaningMm": "ည"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "すみません、ごみはいつ出しますか。",
+     "reading": "sumimasen, gomi wa itsu dashimasu ka.",
+     "meaningMm": "ခွင့်လွှတ်ပါ၊ အမှိုက်ကို ဘယ်အချိန် ထုတ်ရမလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "火曜日と金曜日の朝です。",
+     "reading": "kayoubi to kinyoubi no asa desu.",
+     "meaningMm": "အင်္ဂါနှင့် သောကြာနေ့ မနက် ဖြစ်သည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "分かりました。ありがとうございます。",
+     "reading": "wakarimashita. arigatou gozaimasu.",
+     "meaningMm": "နားလည်ပါတယ်။ ကျေးဇူးတင်ပါတယ်။"
+    },
+    {
+     "speaker": "B",
+     "target": "いいえ、どういたしまして。",
+     "reading": "iie, dou itashimashite.",
+     "meaningMm": "ရပါတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「禁止」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "အခမဲ့",
+      "တားမြစ်ခြင်း",
+      "လမ်းညွှန်",
+      "ဖွင့်ချိန်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "禁止 သည် တားမြစ်ခြင်း ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「静かにしてください」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "ကျယ်ကျယ် ပြောပါ",
+      "တိတ်ဆိတ်စွာ နေပေးပါ",
+      "မြန်မြန် လုပ်ပါ",
+      "စောင့်ပေးပါ"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "静か သည် တိတ်ဆိတ်သော ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「部屋」の意味として正しいものはどれですか。(«部屋» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "အခန်း",
+      "သတိပေးစာ",
+      "စည်ကားသော",
+      "ပန်းခြံ"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「部屋」(へや) သည် «အခန်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「家」の読み方として正しいものはどれですか。(«家» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "きんし",
+      "いえ",
+      "しずか",
+      "ちかく"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「家」ကို «いえ» ဟု ဖတ်ပြီး «အိမ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「ごみ」の意味として正しいものはどれですか。(«ごみ» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "လမ်းညွှန်",
+      "စက်ဘီး",
+      "အမှိုက်",
+      "ည"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「ごみ」(ごみ) သည် «အမှိုက်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "services"
+   ]
+  },
+  {
+   "id": "jp-jft-l26",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M6: Exam Prep",
+   "order": 401,
+   "title": "Exam Prep: Script and Vocabulary",
+   "titleMm": "စာမေးပွဲပြင်ဆင်မှု — အက္ခရာနှင့် ဝေါဟာရ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Exam Prep: Script and Vocabulary» (စာမေးပွဲပြင်ဆင်မှု — အက္ခရာနှင့် ဝေါဟာရ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "JFT-Basic တွင် အက္ခရာနှင့် ဝေါဟာရအပိုင်းတွင် ခန်းဂျီးဖတ်ပုံနှင့် အဓိပ္ပာယ်ကို မေးသည်။ နေ့စဉ်သုံး ခန်းဂျီး (日、月、山、川、人、力) ကို အရင် မှတ်ပါ။ မသိသော စကားလုံးကို အဆက်အစပ်မှ ခန့်မှန်းပါ။",
+     "examples": [
+      {
+       "target": "漢字を勉強しています。",
+       "reading": "kanji o benkyou shite imasu.",
+       "meaningMm": "ခန်းဂျီး လေ့လာနေသည်။"
+      },
+      {
+       "target": "この言葉の意味は何ですか。",
+       "reading": "kono kotoba no imi wa nan desu ka.",
+       "meaningMm": "ဤစကားလုံး၏ အဓိပ္ပာယ်က ဘာလဲ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အချိန်ကို ခွဲဝေသုံးပါ။ တစ်မေးခွန်းတွင် ကြာကြာ မရပ်ပါနှင့်။ ရွေးချယ်စရာအားလုံးကို ဖတ်ပြီးမှ ဖြေပါ။",
+     "examples": [
+      {
+       "target": "ひらがなが読めます。",
+       "reading": "hiragana ga yomemasu.",
+       "meaningMm": "ဟီရာဂါနာ ဖတ်နိုင်သည်။"
+      },
+      {
+       "target": "カタカナで書いてください。",
+       "reading": "katakana de kaite kudasai.",
+       "meaningMm": "ကာတာကာနာဖြင့် ရေးပေးပါ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ခန်းဂျီး ဆယ်လုံး၏ ဖတ်ပုံနှင့် အဓိပ္ပာယ်ကို ပြန်လည်လေ့ကျင့်ပါ။",
+     "examples": [
+      {
+       "target": "新しい言葉を覚えます。",
+       "reading": "atarashii kotoba o oboemasu.",
+       "meaningMm": "စကားလုံးအသစ်များ မှတ်မိအောင် လုပ်သည်။"
+      },
+      {
+       "target": "質問に答えてください。",
+       "reading": "shitsumon ni kotaete kudasai.",
+       "meaningMm": "မေးခွန်းကို ဖြေပေးပါ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "漢字",
+     "reading": "かんじ",
+     "meaningMm": "ခန်းဂျီး"
+    },
+    {
+     "word": "ひらがな",
+     "reading": "ひらがな",
+     "meaningMm": "ဟီရာဂါနာ"
+    },
+    {
+     "word": "カタカナ",
+     "reading": "カタカナ",
+     "meaningMm": "ကာတာကာနာ"
+    },
+    {
+     "word": "言葉",
+     "reading": "ことば",
+     "meaningMm": "စကားလုံး"
+    },
+    {
+     "word": "意味",
+     "reading": "いみ",
+     "meaningMm": "အဓိပ္ပာယ်"
+    },
+    {
+     "word": "質問",
+     "reading": "しつもん",
+     "meaningMm": "မေးခွန်း"
+    },
+    {
+     "word": "答え",
+     "reading": "こたえ",
+     "meaningMm": "အဖြေ"
+    },
+    {
+     "word": "安全",
+     "reading": "あんぜん",
+     "meaningMm": "လုံခြုံရေး"
+    },
+    {
+     "word": "危険",
+     "reading": "きけん",
+     "meaningMm": "အန္တရာယ်"
+    },
+    {
+     "word": "注意",
+     "reading": "ちゅうい",
+     "meaningMm": "သတိပြုခြင်း"
+    },
+    {
+     "word": "勉強する",
+     "reading": "べんきょうする",
+     "meaningMm": "လေ့လာသည်"
+    },
+    {
+     "word": "覚える",
+     "reading": "おぼえる",
+     "meaningMm": "မှတ်မိသည်"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "この漢字の読み方は何ですか。",
+     "reading": "kono kanji no yomikata wa nan desu ka.",
+     "meaningMm": "ဤခန်းဂျီး၏ ဖတ်ပုံက ဘာလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "「安全」です。あんぜんと読みます。",
+     "reading": "anzen desu. anzen to yomimasu.",
+     "meaningMm": "安全 ဖြစ်သည်။ anzen ဟု ဖတ်သည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "意味は安全ですね。",
+     "reading": "imi wa anzen desu ne.",
+     "meaningMm": "အဓိပ္ပာယ်က လုံခြုံရေးနော်။"
+    },
+    {
+     "speaker": "B",
+     "target": "そうです。仕事で大切な言葉です。",
+     "reading": "sou desu. shigoto de taisetsu na kotoba desu.",
+     "meaningMm": "ဟုတ်ပါတယ်။ အလုပ်တွင် အရေးကြီးသော စကားလုံး ဖြစ်သည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「安全」၏ ဖတ်ပုံမှာ အဘယ်နည်း။",
+     "options": [
+      "あんぜん",
+      "あんしん",
+      "きけん",
+      "ちゅうい"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "安全 သည် あんぜん ဟု ဖတ်ရသည်။"
+    },
+    {
+     "prompt": "မသိသော စကားလုံးတွေ့လျှင် အကောင်းဆုံးနည်းမှာ အဘယ်နည်း။",
+     "options": [
+      "ကျော်သွားရန်",
+      "အဆက်အစပ်မှ ခန့်မှန်းရန်",
+      "အချိန်ကြာကြာ စဉ်းစားရန်",
+      "အဖြေမရွေးရန်"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "အဆက်အစပ်မှ ခန့်မှန်းပြီး ရှေ့ဆက်ရမည်။"
+    },
+    {
+     "prompt": "「漢字」の意味として正しいものはどれですか。(«漢字» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "စကားလုံး",
+      "ခန်းဂျီး",
+      "အဖြေ",
+      "သတိပြုခြင်း"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「漢字」(かんじ) သည် «ခန်းဂျီး» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「ひらがな」の読み方として正しいものはどれですか。(«ひらがな» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "いみ",
+      "あんぜん",
+      "ひらがな",
+      "べんきょうする"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「ひらがな」ကို «ひらがな» ဟု ဖတ်ပြီး «ဟီရာဂါနာ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「カタカナ」の意味として正しいものはどれですか。(«カタカナ» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "မေးခွန်း",
+      "အန္တရာယ်",
+      "မှတ်မိသည်",
+      "ကာတာကာနာ"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「カタカナ」(カタカナ) သည် «ကာတာကာနာ» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "exam prep"
+   ]
+  },
+  {
+   "id": "jp-jft-l27",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M6: Exam Prep",
+   "order": 402,
+   "title": "Exam Prep: Conversation and Expression",
+   "titleMm": "စာမေးပွဲပြင်ဆင်မှု — စကားပြောနှင့် အသုံးအနှုန်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Exam Prep: Conversation and Expression» (စာမေးပွဲပြင်ဆင်မှု — စကားပြောနှင့် အသုံးအနှုန်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "စကားပြောအပိုင်းတွင် အခြေအနေနှင့် ကိုက်ညီသော အသုံးအနှုန်းကို ရွေးရသည်။ တောင်းပန်ခြင်း၊ ခွင့်တောင်းခြင်း၊ ကျေးဇူးတင်ခြင်း ပုံစံများကို အခြေအနေအလိုက် ခွဲမှတ်ပါ။",
+     "examples": [
+      {
+       "target": "すみません、ちょっと聞いてもいいですか。",
+       "reading": "sumimasen, chotto kiite mo ii desu ka.",
+       "meaningMm": "ခွင့်လွှတ်ပါ၊ ခဏ မေးလို့ ရပါသလား။"
+      },
+      {
+       "target": "大丈夫です。ありがとうございます。",
+       "reading": "daijoubu desu. arigatou gozaimasu.",
+       "meaningMm": "ရပါတယ်။ ကျေးဇူးတင်ပါတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "「すみません」သည် တောင်းပန်ခြင်းသာမက စကားစရန်၊ လူခေါ်ရန်လည်း သုံးသည်။ 「大丈夫です」သည် အခြေအနေအလိုက် 'ရပါတယ်/မလိုပါ' နှစ်မျိုး အဓိပ္ပာယ်ရနိုင်သည်။",
+     "examples": [
+      {
+       "target": "お先に失礼します。",
+       "reading": "osaki ni shitsurei shimasu.",
+       "meaningMm": "အရင် သွားခွင့်ပြုပါ (အလုပ်ပြီးနှုတ်ဆက်)။"
+      },
+      {
+       "target": "お疲れさまでした。",
+       "reading": "otsukaresama deshita.",
+       "meaningMm": "ပင်ပန်းသွားပါပြီ။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "အခြေအနေသုံးမျိုးအတွက် သင့်တော်သော အသုံးအနှုန်းကို ပြောကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "よろしくお願いします。",
+       "reading": "yoroshiku onegai shimasu.",
+       "meaningMm": "ကျေးဇူးပြု၍ စောင့်ရှောက်ပေးပါ။"
+      },
+      {
+       "target": "もう一度お願いします。",
+       "reading": "mou ichido onegai shimasu.",
+       "meaningMm": "နောက်တစ်ကြိမ် ကျေးဇူးပြုပါ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "すみません",
+     "reading": "すみません",
+     "meaningMm": "ခွင့်လွှတ်ပါ/တောင်းပန်ပါတယ်"
+    },
+    {
+     "word": "お願いします",
+     "reading": "おねがいします",
+     "meaningMm": "ကျေးဇူးပြု၍"
+    },
+    {
+     "word": "ありがとうございます",
+     "reading": "ありがとうございます",
+     "meaningMm": "ကျေးဇူးတင်ပါတယ်"
+    },
+    {
+     "word": "大丈夫",
+     "reading": "だいじょうぶ",
+     "meaningMm": "အဆင်ပြေသည်"
+    },
+    {
+     "word": "よろしく",
+     "reading": "よろしく",
+     "meaningMm": "ကျေးဇူးပြု၍ စောင့်ရှောက်ပေးပါ"
+    },
+    {
+     "word": "もう一度",
+     "reading": "もういちど",
+     "meaningMm": "နောက်တစ်ကြိမ်"
+    },
+    {
+     "word": "ゆっくり",
+     "reading": "ゆっくり",
+     "meaningMm": "ဖြည်းဖြည်း"
+    },
+    {
+     "word": "質問",
+     "reading": "しつもん",
+     "meaningMm": "မေးခွန်း"
+    },
+    {
+     "word": "答え",
+     "reading": "こたえ",
+     "meaningMm": "အဖြေ"
+    },
+    {
+     "word": "相談",
+     "reading": "そうだん",
+     "meaningMm": "တိုင်ပင်ခြင်း"
+    },
+    {
+     "word": "連絡",
+     "reading": "れんらく",
+     "meaningMm": "ဆက်သွယ်ခြင်း"
+    },
+    {
+     "word": "確認",
+     "reading": "かくにん",
+     "meaningMm": "အတည်ပြုခြင်း"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "お先に失礼します。",
+     "reading": "osaki ni shitsurei shimasu.",
+     "meaningMm": "အရင် သွားခွင့်ပြုပါ။"
+    },
+    {
+     "speaker": "B",
+     "target": "お疲れさまでした。気をつけて帰ってください。",
+     "reading": "otsukaresama deshita. ki o tsukete kaette kudasai.",
+     "meaningMm": "ပင်ပန်းသွားပါပြီ။ သတိထားပြီး ပြန်ပါ။"
+    },
+    {
+     "speaker": "A",
+     "target": "ありがとうございます。明日もよろしくお願いします。",
+     "reading": "arigatou gozaimasu. ashita mo yoroshiku onegai shimasu.",
+     "meaningMm": "ကျေးဇူးတင်ပါတယ်။ မနက်ဖြန်လည်း ကျေးဇူးပြုပါ။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、よろしくお願いします。",
+     "reading": "hai, yoroshiku onegai shimasu.",
+     "meaningMm": "ဟုတ်ကဲ့၊ ကျေးဇူးပြုပါ။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "အလုပ်မှ အရင်ပြန်သောအခါ မည်သို့ ပြောသနည်း။",
+     "options": [
+      "おはようございます",
+      "お先に失礼します",
+      "いらっしゃいませ",
+      "いただきます"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "お先に失礼します ဟု ပြောသည်။"
+    },
+    {
+     "prompt": "ဆိုင်တွင် အိတ်မလိုသောအခါ မည်သို့ ဖြေနိုင်သနည်း။",
+     "options": [
+      "大丈夫です",
+      "お疲れさまです",
+      "はじめまして",
+      "ごちそうさまです"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "大丈夫です သည် 'မလိုပါ/ရပါတယ်' ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「すみません」の意味として正しいものはどれですか。(«すみません» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "အဆင်ပြေသည်",
+      "ဖြည်းဖြည်း",
+      "ခွင့်လွှတ်ပါ/တောင်းပန်ပါတယ်",
+      "တိုင်ပင်ခြင်း"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「すみません」(すみません) သည် «ခွင့်လွှတ်ပါ/တောင်းပန်ပါတယ်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「お願いします」の読み方として正しいものはどれですか。(«お願いします» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "よろしく",
+      "しつもん",
+      "れんらく",
+      "おねがいします"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「お願いします」ကို «おねがいします» ဟု ဖတ်ပြီး «ကျေးဇူးပြု၍» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「大丈夫」の意味として正しいものはどれですか。(«大丈夫» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "အဆင်ပြေသည်",
+      "ဖြည်းဖြည်း",
+      "တိုင်ပင်ခြင်း",
+      "ခွင့်လွှတ်ပါ/တောင်းပန်ပါတယ်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「大丈夫」(だいじょうぶ) သည် «အဆင်ပြေသည်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "exam prep"
+   ]
+  },
+  {
+   "id": "jp-jft-l28",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M6: Exam Prep",
+   "order": 403,
+   "title": "Exam Prep: Listening Strategy",
+   "titleMm": "စာမေးပွဲပြင်ဆင်မှု — နားထောင်နည်းဗျူဟာ",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Exam Prep: Listening Strategy» (စာမေးပွဲပြင်ဆင်မှု — နားထောင်နည်းဗျူဟာ) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "နားထောင်ခြင်းတွင် ကိန်းဂဏန်း၊ အချိန်၊ နေရာကို အထူးနားထောင်ပါ။ ပထမအကြိမ်တွင် အဓိကအကြောင်း၊ ဒုတိယအကြိမ်တွင် အသေးစိတ်ကို ဖမ်းယူပါ။ မှတ်စုတို ရေးထားပါ။",
+     "examples": [
+      {
+       "target": "会議は3時からです。",
+       "reading": "kaigi wa sanji kara desu.",
+       "meaningMm": "အစည်းအဝေးက သုံးနာရီမှ စသည်။"
+      },
+      {
+       "target": "駅の前で会いましょう。",
+       "reading": "eki no mae de aimashou.",
+       "meaningMm": "ဘူတာရှေ့တွင် တွေ့ကြစို့။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အသံထွက် တူသော စကားလုံးများ (橋/箸) ကို အဆက်အစပ်မှ ခွဲပါ။ မကြားလိုက်သောအပိုင်းတွင် မရပ်ဘဲ ဆက်နားထောင်ပါ။",
+     "examples": [
+      {
+       "target": "全部で2500円です。",
+       "reading": "zenbu de nisen gohyaku en desu.",
+       "meaningMm": "အားလုံး ယန်း ၂၅၀၀ ဖြစ်သည်။"
+      },
+      {
+       "target": "明日は雨です。",
+       "reading": "ashita wa ame desu.",
+       "meaningMm": "မနက်ဖြန် မိုးရွာမည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "စကားပြောနမူနာကို နားထောင်ပြီး အချိန်နှင့် နေရာကို မှတ်ပါ။",
+     "examples": [
+      {
+       "target": "バスは7時15分に来ます。",
+       "reading": "basu wa shichiji juugofun ni kimasu.",
+       "meaningMm": "ဘတ်စ်ကားက ခုနစ်နာရီ ဆယ့်ငါးမိနစ်တွင် လာမည်။"
+      },
+      {
+       "target": "部屋は2階です。",
+       "reading": "heya wa nikai desu.",
+       "meaningMm": "အခန်းက ဒုတိယထပ်တွင် ဖြစ်သည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "会議",
+     "reading": "かいぎ",
+     "meaningMm": "အစည်းအဝေး"
+    },
+    {
+     "word": "駅",
+     "reading": "えき",
+     "meaningMm": "ဘူတာ"
+    },
+    {
+     "word": "前",
+     "reading": "まえ",
+     "meaningMm": "ရှေ့"
+    },
+    {
+     "word": "明日",
+     "reading": "あした",
+     "meaningMm": "မနက်ဖြန်"
+    },
+    {
+     "word": "雨",
+     "reading": "あめ",
+     "meaningMm": "မိုး"
+    },
+    {
+     "word": "バス",
+     "reading": "バス",
+     "meaningMm": "ဘတ်စ်ကား"
+    },
+    {
+     "word": "部屋",
+     "reading": "へや",
+     "meaningMm": "အခန်း"
+    },
+    {
+     "word": "時間",
+     "reading": "じかん",
+     "meaningMm": "အချိန်"
+    },
+    {
+     "word": "分",
+     "reading": "ふん",
+     "meaningMm": "မိနစ်"
+    },
+    {
+     "word": "電話",
+     "reading": "でんわ",
+     "meaningMm": "ဖုန်း"
+    },
+    {
+     "word": "連絡",
+     "reading": "れんらく",
+     "meaningMm": "ဆက်သွယ်ခြင်း"
+    },
+    {
+     "word": "確認",
+     "reading": "かくにん",
+     "meaningMm": "အတည်ပြုခြင်း"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "明日、9時に駅の前で会いましょう。",
+     "reading": "ashita, kuji ni eki no mae de aimashou.",
+     "meaningMm": "မနက်ဖြန် ကိုးနာရီတွင် ဘူတာရှေ့တွင် တွေ့ကြစို့။"
+    },
+    {
+     "speaker": "B",
+     "target": "9時ですね。分かりました。",
+     "reading": "kuji desu ne. wakarimashita.",
+     "meaningMm": "ကိုးနာရီနော်။ နားလည်ပါတယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "雨だったら、電話してください。",
+     "reading": "ame dattara, denwa shite kudasai.",
+     "meaningMm": "မိုးရွာလျှင် ဖုန်းဆက်ပေးပါ။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、そうします。",
+     "reading": "hai, sou shimasu.",
+     "meaningMm": "ဟုတ်ကဲ့၊ ထိုသို့ လုပ်ပါမည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "နားထောင်ရာတွင် အထူးမှတ်ရမည့်အရာများမှာ အဘယ်နည်း။",
+     "options": [
+      "ကိန်းဂဏန်း၊ အချိန်၊ နေရာ",
+      "အရောင်များသာ",
+      "အမည်များသာ",
+      "ရာသီဥတုသာ"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "ကိန်းဂဏန်း၊ အချိန်၊ နေရာတို့မှာ အဖြေအချက်များ ဖြစ်သည်။"
+    },
+    {
+     "prompt": "စကားပြောနမူနာတွင် တွေ့ဆုံချိန်မှာ အဘယ်နည်း။",
+     "options": [
+      "8時",
+      "9時",
+      "10時",
+      "7時15分"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "ကိုးနာရီတွင် ဘူတာရှေ့၌ တွေ့ရန် ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「会議」の意味として正しいものはどれですか。(«会議» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "မနက်ဖြန်",
+      "အခန်း",
+      "ဖုန်း",
+      "အစည်းအဝေး"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「会議」(かいぎ) သည် «အစည်းအဝေး» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「駅」の読み方として正しいものはどれですか。(«駅» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "えき",
+      "あめ",
+      "じかん",
+      "れんらく"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「駅」ကို «えき» ဟု ဖတ်ပြီး «ဘူတာ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「前」の意味として正しいものはどれですか。(«前» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ဘတ်စ်ကား",
+      "ရှေ့",
+      "မိနစ်",
+      "အတည်ပြုခြင်း"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「前」(まえ) သည် «ရှေ့» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "exam prep"
+   ]
+  },
+  {
+   "id": "jp-jft-l29",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M6: Exam Prep",
+   "order": 404,
+   "title": "Exam Prep: Reading Notices and Messages",
+   "titleMm": "စာမေးပွဲပြင်ဆင်မှု — ကြေညာချက်နှင့် မက်ဆေ့ချ်ဖတ်ခြင်း",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Exam Prep: Reading Notices and Messages» (စာမေးပွဲပြင်ဆင်မှု — ကြေညာချက်နှင့် မက်ဆေ့ချ်ဖတ်ခြင်း) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "ဖတ်ခြင်းအပိုင်းတွင် ဆိုင်းဘုတ်၊ ကြေညာချက်၊ တိုတောင်းသော မက်ဆေ့ချ်များကို ဖတ်ရသည်။ ရက်စွဲ၊ အချိန်၊ နေရာ၊ တားမြစ်ချက်ကို အရင် ရှာပါ။ ခေါင်းစဉ်က အဓိကအကြောင်းကို ပြသည်။",
+     "examples": [
+      {
+       "target": "営業時間は9時から5時です。",
+       "reading": "eigyou jikan wa kuji kara goji desu.",
+       "meaningMm": "ဖွင့်ချိန်က ကိုးနာရီမှ ငါးနာရီအထိ ဖြစ်သည်။"
+      },
+      {
+       "target": "定休日は月曜日です。",
+       "reading": "teikyuubi wa getsuyoubi desu.",
+       "meaningMm": "ပုံမှန်ပိတ်ရက်က တနင်္လာနေ့ ဖြစ်သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "စာပိုဒ်တစ်ခုလုံးကို ဘာသာမပြန်ဘဲ မေးခွန်းနှင့် ဆိုင်သော အချက်ကို ရှာဖတ်ပါ။ 〜まで (အထိ)၊ 〜から (မှ)၊ 〜以外 (မှလွဲ၍) စသော စကားလုံးများကို သတိပြုပါ။",
+     "examples": [
+      {
+       "target": "入場は無料です。",
+       "reading": "nyuujou wa muryou desu.",
+       "meaningMm": "ဝင်ခွင့် အခမဲ့ ဖြစ်သည်။"
+      },
+      {
+       "target": "駐車場は有料です。",
+       "reading": "chuushajou wa yuuryou desu.",
+       "meaningMm": "ကားရပ်နားရာက အခကြေးငွေ ပေးရသည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကြေညာချက်နမူနာမှ ရက်၊ အချိန်၊ နေရာကို ရှာကြည့်ပါ။",
+     "examples": [
+      {
+       "target": "注意書きを読んでください。",
+       "reading": "chuuigaki o yonde kudasai.",
+       "meaningMm": "သတိပေးစာ ဖတ်ပေးပါ။"
+      },
+      {
+       "target": "案内を見てください。",
+       "reading": "annai o mite kudasai.",
+       "meaningMm": "လမ်းညွှန် ကြည့်ပေးပါ။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "営業時間",
+     "reading": "えいぎょうじかん",
+     "meaningMm": "ဖွင့်ချိန်"
+    },
+    {
+     "word": "定休日",
+     "reading": "ていきゅうび",
+     "meaningMm": "ပုံမှန်ပိတ်ရက်"
+    },
+    {
+     "word": "無料",
+     "reading": "むりょう",
+     "meaningMm": "အခမဲ့"
+    },
+    {
+     "word": "有料",
+     "reading": "ゆうりょう",
+     "meaningMm": "အခကြေးငွေပေးရသော"
+    },
+    {
+     "word": "案内",
+     "reading": "あんない",
+     "meaningMm": "လမ်းညွှန်"
+    },
+    {
+     "word": "禁止",
+     "reading": "きんし",
+     "meaningMm": "တားမြစ်ခြင်း"
+    },
+    {
+     "word": "注意書き",
+     "reading": "ちゅういがき",
+     "meaningMm": "သတိပေးစာ"
+    },
+    {
+     "word": "店",
+     "reading": "みせ",
+     "meaningMm": "ဆိုင်"
+    },
+    {
+     "word": "月曜日",
+     "reading": "げつようび",
+     "meaningMm": "တနင်္လာနေ့"
+    },
+    {
+     "word": "時間",
+     "reading": "じかん",
+     "meaningMm": "အချိန်"
+    },
+    {
+     "word": "書類",
+     "reading": "しょるい",
+     "meaningMm": "စာရွက်စာတမ်း"
+    },
+    {
+     "word": "申込書",
+     "reading": "もうしこみしょ",
+     "meaningMm": "လျှောက်လွှာ"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "この店の定休日はいつですか。",
+     "reading": "kono mise no teikyuubi wa itsu desu ka.",
+     "meaningMm": "ဤဆိုင်၏ ပုံမှန်ပိတ်ရက်က ဘယ်အချိန်လဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "月曜日です。営業時間は9時から5時です。",
+     "reading": "getsuyoubi desu. eigyou jikan wa kuji kara goji desu.",
+     "meaningMm": "တနင်္လာနေ့ ဖြစ်သည်။ ဖွင့်ချိန်က ကိုးနာရီမှ ငါးနာရီအထိ ဖြစ်သည်။"
+    },
+    {
+     "speaker": "A",
+     "target": "駐車場はありますか。",
+     "reading": "chuushajou wa arimasu ka.",
+     "meaningMm": "ကားရပ်နားရာ ရှိပါသလား။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、あります。有料です。",
+     "reading": "hai, arimasu. yuuryou desu.",
+     "meaningMm": "ဟုတ်ကဲ့ ရှိပါတယ်။ အခကြေးငွေ ပေးရပါတယ်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "「無料」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "အခကြေးငွေပေးရသော",
+      "အခမဲ့",
+      "တားမြစ်သော",
+      "ပိတ်ထားသော"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "無料 သည် အခမဲ့ ဖြစ်သည်။"
+    },
+    {
+     "prompt": "ကြေညာချက်ဖတ်ရာတွင် အရင်ရှာရမည့်အရာများမှာ အဘယ်နည်း။",
+     "options": [
+      "ရက်စွဲ၊ အချိန်၊ နေရာ",
+      "အရောင်များ",
+      "စာရေးသူအမည်",
+      "ပုံများ"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "ရက်စွဲ၊ အချိန်၊ နေရာတို့မှာ အဓိကအချက်များ ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「営業時間」の意味として正しいものはどれですか。(«営業時間» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ဖွင့်ချိန်",
+      "အခကြေးငွေပေးရသော",
+      "သတိပေးစာ",
+      "အချိန်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "「営業時間」(えいぎょうじかん) သည် «ဖွင့်ချိန်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「定休日」の読み方として正しいものはどれですか。(«定休日» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "あんない",
+      "ていきゅうび",
+      "みせ",
+      "しょるい"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「定休日」ကို «ていきゅうび» ဟု ဖတ်ပြီး «ပုံမှန်ပိတ်ရက်» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「無料」の意味として正しいものはどれですか。(«無料» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "တားမြစ်ခြင်း",
+      "တနင်္လာနေ့",
+      "အခမဲ့",
+      "လျှောက်လွှာ"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「無料」(むりょう) သည် «အခမဲ့» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "exam prep"
+   ]
+  },
+  {
+   "id": "jp-jft-l30",
+   "track": "japan",
+   "unit": "JFT-Basic",
+   "module": "M6: Exam Prep",
+   "order": 405,
+   "title": "Mock Review and Next Steps",
+   "titleMm": "မော့ခ်ပြန်လည်သုံးသပ်ခြင်းနှင့် နောက်တစ်ဆင့်",
+   "level": "JFT-Basic",
+   "objectivesMm": [
+    "«Mock Review and Next Steps» (မော့ခ်ပြန်လည်သုံးသပ်ခြင်းနှင့် နောက်တစ်ဆင့်) ကို နားလည်ပြီး ကိုယ်တိုင် ဝါကျဖွဲ့ သုံးနိုင်ရန်။",
+    "ဤသင်ခန်းစာ၏ ဝေါဟာရ ၁၂ လုံးကို အသံထွက် (reading) နှင့်တကွ မှတ်မိရန်။",
+    "စကားပြောနမူနာကို အသံထွက် လိုက်ဆိုပြီး checkpoint မေးခွန်း ၅ ခုကို ဖြေနိုင်ရန်။"
+   ],
+   "sections": [
+    {
+     "headingMm": "အဆင့် ၁ — အယူအဆနှင့် ပုံစံ",
+     "bodyMm": "မော့ခ်စာမေးပွဲဖြေပြီးလျှင် မှားသောမေးခွန်းများကို အမျိုးအစားခွဲပါ — ဝေါဟာရ၊ သဒ္ဒါ၊ နားထောင်၊ ဖတ်။ အားနည်းသောအပိုင်းကို တစ်ပတ် အထူးလေ့ကျင့်ပြီး နောက်မော့ခ်တစ်ခု ဖြေပါ။",
+     "examples": [
+      {
+       "target": "模擬試験を受けました。",
+       "reading": "mogi shiken o ukemashita.",
+       "meaningMm": "မော့ခ်စာမေးပွဲ ဖြေခဲ့သည်။"
+      },
+      {
+       "target": "間違えた問題を復習します。",
+       "reading": "machigaeta mondai o fukushuu shimasu.",
+       "meaningMm": "မှားသောမေးခွန်းများကို ပြန်လေ့ကျင့်သည်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၂ — အသုံးပြုပုံနှင့် သတိပြုရန်",
+     "bodyMm": "အချိန်စီမံခန့်ခွဲမှုကို လေ့ကျင့်ပါ။ မသိသောမေးခွန်းတွင် အချိန်မဖြုန်းဘဲ မှတ်ထားပြီး နောက်မှ ပြန်လာပါ။ စာမေးပွဲနေ့တွင် ကတ်နှင့် လိုအပ်သောပစ္စည်းများ ကြိုပြင်ပါ။",
+     "examples": [
+      {
+       "target": "毎日30分勉強します。",
+       "reading": "mainichi sanjuppun benkyou shimasu.",
+       "meaningMm": "နေ့တိုင်း မိနစ် သုံးဆယ် လေ့လာသည်။"
+      },
+      {
+       "target": "合格したいです。",
+       "reading": "goukaku shitai desu.",
+       "meaningMm": "အောင်မြင်ချင်ပါတယ်။"
+      }
+     ]
+    },
+    {
+     "headingMm": "အဆင့် ၃ — လေ့ကျင့်နည်းနှင့် စစ်ဆေးခြင်း",
+     "bodyMm": "ကိုယ့်အားနည်းချက်တစ်ခုကို ရွေးပြီး ယနေ့ လေ့ကျင့်ခန်း စီစဉ်ပါ။",
+     "examples": [
+      {
+       "target": "頑張りましょう。",
+       "reading": "ganbarimashou.",
+       "meaningMm": "ကြိုးစားကြစို့။"
+      },
+      {
+       "target": "次の目標はN4です。",
+       "reading": "tsugi no mokuhyou wa N4 desu.",
+       "meaningMm": "နောက်ပန်းတိုင်က N4 ဖြစ်သည်။"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "質問",
+     "reading": "しつもん",
+     "meaningMm": "မေးခွန်း"
+    },
+    {
+     "word": "答え",
+     "reading": "こたえ",
+     "meaningMm": "အဖြေ"
+    },
+    {
+     "word": "勉強する",
+     "reading": "べんきょうする",
+     "meaningMm": "လေ့လာသည်"
+    },
+    {
+     "word": "覚える",
+     "reading": "おぼえる",
+     "meaningMm": "မှတ်မိသည်"
+    },
+    {
+     "word": "忘れる",
+     "reading": "わすれる",
+     "meaningMm": "မေ့သည်"
+    },
+    {
+     "word": "難しい",
+     "reading": "むずかしい",
+     "meaningMm": "ခက်ခဲသော"
+    },
+    {
+     "word": "易しい",
+     "reading": "やさしい",
+     "meaningMm": "လွယ်ကူသော"
+    },
+    {
+     "word": "毎日",
+     "reading": "まいにち",
+     "meaningMm": "နေ့တိုင်း"
+    },
+    {
+     "word": "時間",
+     "reading": "じかん",
+     "meaningMm": "အချိန်"
+    },
+    {
+     "word": "確認",
+     "reading": "かくにん",
+     "meaningMm": "အတည်ပြုခြင်း"
+    },
+    {
+     "word": "相談",
+     "reading": "そうだん",
+     "meaningMm": "တိုင်ပင်ခြင်း"
+    },
+    {
+     "word": "大切",
+     "reading": "たいせつ",
+     "meaningMm": "အရေးကြီးသော"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "A",
+     "target": "模擬試験はどうでしたか。",
+     "reading": "mogi shiken wa dou deshita ka.",
+     "meaningMm": "မော့ခ်စာမေးပွဲ ဘယ်လိုလဲ။"
+    },
+    {
+     "speaker": "B",
+     "target": "聞く問題が難しかったです。",
+     "reading": "kiku mondai ga muzukashikatta desu.",
+     "meaningMm": "နားထောင်မေးခွန်းများ ခက်ခဲ့ပါတယ်။"
+    },
+    {
+     "speaker": "A",
+     "target": "毎日少しずつ聞く練習をしましょう。",
+     "reading": "mainichi sukoshi zutsu kiku renshuu o shimashou.",
+     "meaningMm": "နေ့တိုင်း အနည်းငယ်စီ နားထောင်လေ့ကျင့်ကြစို့။"
+    },
+    {
+     "speaker": "B",
+     "target": "はい、頑張ります。",
+     "reading": "hai, ganbarimasu.",
+     "meaningMm": "ဟုတ်ကဲ့၊ ကြိုးစားပါမည်။"
+    }
+   ],
+   "checkpoint": [
+    {
+     "prompt": "မော့ခ်ဖြေပြီးနောက် ပထမဆုံး လုပ်ရမည့်အရာမှာ အဘယ်နည်း။",
+     "options": [
+      "မှားသောမေးခွန်းများကို အမျိုးအစားခွဲရန်",
+      "ချက်ချင်း နောက်တစ်ခုဖြေရန်",
+      "လေ့လာမှု ရပ်ရန်",
+      "အဖြေများကို ပစ်ရန်"
+     ],
+     "answerIndex": 0,
+     "explanationMm": "မှားသောအမျိုးအစားကို သိမှ အားနည်းချက် ပြင်နိုင်သည်။"
+    },
+    {
+     "prompt": "「合格」၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+     "options": [
+      "ကျရှုံးခြင်း",
+      "အောင်မြင်ခြင်း",
+      "လေ့ကျင့်ခြင်း",
+      "စာရင်းသွင်းခြင်း"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "合格 သည် အောင်မြင်ခြင်း ဖြစ်သည်။"
+    },
+    {
+     "prompt": "「答え」の意味として正しいものはどれですか。(«答え» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "မေ့သည်",
+      "အဖြေ",
+      "နေ့တိုင်း",
+      "တိုင်ပင်ခြင်း"
+     ],
+     "answerIndex": 1,
+     "explanationMm": "「答え」(こたえ) သည် «အဖြေ» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「質問」の読み方として正しいものはどれですか。(«質問» ကို မည်သို့ ဖတ်သနည်း။)",
+     "options": [
+      "おぼえる",
+      "やさしい",
+      "しつもん",
+      "かくにん"
+     ],
+     "answerIndex": 2,
+     "explanationMm": "「質問」ကို «しつもん» ဟု ဖတ်ပြီး «မေးခွန်း» ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "prompt": "「勉強する」の意味として正しいものはどれですか。(«勉強する» ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။)",
+     "options": [
+      "ခက်ခဲသော",
+      "အချိန်",
+      "အရေးကြီးသော",
+      "လေ့လာသည်"
+     ],
+     "answerIndex": 3,
+     "explanationMm": "「勉強する」(べんきょうする) သည် «လေ့လာသည်» ဟု အဓိပ္ပာယ်ရသည်။"
+    }
+   ],
+   "lessonUrl": "https://www.atuthin.com/",
+   "relatedTopics": [
+    "jft-basic",
+    "exam prep"
    ]
   }
  ]
