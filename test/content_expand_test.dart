@@ -29,7 +29,7 @@ void main() {
   };
   const vocabCounts = {
     "korea": 5000,
-    "japan": 4000,
+    "japan": 4300,
     "english": 5000,
     "china": 4862,
   };
@@ -42,7 +42,7 @@ void main() {
   });
 
   test(
-    "bundled totals: 4053 lessons, 10480 questions, 19662 vocab, 119 mocks",
+    "bundled totals: 4053 lessons, 10480 questions, 20162 vocab, 119 mocks",
     () {
       var lessons = 0, questions = 0, vocab = 0, mocks = 0;
       for (final track in tracks) {
@@ -114,7 +114,7 @@ void main() {
     };
     const perLevel = {
       "korea": [90, 60, 60, 60, 60, 60, 60],
-      "japan": [95, 70, 70, 70, 70],
+      "japan": [95, 70, 70, 70, 70, 30],
       "english": [60, 60, 60, 60, 60, 60, 48],
       "china": [30, 60, 60, 60, 60, 60, 60],
     };
@@ -251,7 +251,7 @@ void main() {
   test("free practice: first 10 per skill-section per level", () {
     // Exact free counts over all questions and over MCQ-only practice.
     const freeAll = {"korea": 280, "japan": 220, "english": 280, "china": 260};
-    const freeMcq = {"korea": 140, "japan": 120, "english": 100, "china": 200};
+    const freeMcq = {"korea": 140, "japan": 120, "english": 140, "china": 200};
     for (final track in tracks) {
       final questions = state.questionsFor(track);
       final free = freePracticeQuestions(questions, LicenceScope.none, track);
